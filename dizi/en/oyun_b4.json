@@ -1,0 +1,980 @@
+{
+  "no": 4,
+  "ad": "The Numbered Street",
+  "kitap": [
+    "3.1",
+    "3.2",
+    "3.3",
+    "3.4"
+  ],
+  "ozet": "The trail of a program whose status code changes every night leads you to Memory Street, where Byte was born. One of the houses everyone thought was empty is not empty at all.",
+  "baslangic": "b4-01",
+  "sahneler": [
+    {
+      "id": "b4-01",
+      "yer": "bellek-sokagi",
+      "baslik": "Cold open · Numbered doors",
+      "kitapRef": "3.1",
+      "satirlar": [
+        {
+          "k": "anlatici",
+          "m": "A perfectly straight street stretching to the horizon; identical tiny houses, wall to wall."
+        },
+        {
+          "k": "anlatici",
+          "m": "A brass number on every door: 1998, 1999, 2000... Eight small windows on every front."
+        },
+        {
+          "k": "deniz",
+          "m": "This is the address in the Gatekeeper's ledger. The `tenant` program rented a house on this street.",
+          "d": "dusunceli"
+        },
+        {
+          "k": "bayt",
+          "m": "These paving stones... This is where I first lit up. Right on that corner.",
+          "d": "dusunceli",
+          "bit": "00111100"
+        },
+        {
+          "k": "sis",
+          "m": "From under the door of house number 2048, a thin, low Fog seeps out. The sign reads: `tenant`."
+        },
+        {
+          "k": "deniz",
+          "m": "The status code was 0 one night, 112 the next, 64 the night after. Same code, different results. Like in the pilot.",
+          "d": "gergin"
+        }
+      ],
+      "kod": null,
+      "secim": null,
+      "bulmaca": null,
+      "sonraki": "b4-02"
+    },
+    {
+      "id": "b4-02",
+      "yer": "bellek-sokagi",
+      "baslik": "Cold open · The house that isn't empty",
+      "kitapRef": "3.3",
+      "satirlar": [
+        {
+          "k": "anlatici",
+          "m": "Deniz pushes the door. Inside it's dark but not empty: a half-finished glass of tea on the table, a photo of a stranger on the wall, boxes on the floor."
+        },
+        {
+          "k": "deniz",
+          "m": "Someone lives here.",
+          "d": "saskin"
+        },
+        {
+          "k": "bayt",
+          "m": "No. Someone **used to** live here.",
+          "d": "gergin",
+          "bit": "00011000"
+        },
+        {
+          "k": "anlatici",
+          "m": "Opening titles: eight dots side by side; one lights up, then two, then four. C: THE MACHINE'S LANGUAGE — Episode 4: The Numbered Street."
+        }
+      ],
+      "kod": null,
+      "secim": null,
+      "bulmaca": null,
+      "sonraki": "b4-03"
+    },
+    {
+      "id": "b4-03",
+      "yer": "arsiv",
+      "baslik": "Archive · From rings to bytes",
+      "kitapRef": "3.1",
+      "satirlar": [
+        {
+          "k": "arsivci",
+          "m": "A **bit** (binary digit) is the smallest unit of information: it can be 0 or 1. From the 1950s into the 1970s, main memory was mostly built from tiny ferrite rings: magnetic core memory. Each ring held one bit."
+        },
+        {
+          "k": "arsivci",
+          "m": "The memory dump that programmers still call a \"core dump\" today takes its name from these cores."
+        },
+        {
+          "k": "arsivci",
+          "m": "In 1956, during the design of the Stretch computer at IBM, Werner Buchholz coins the word **byte** for a group of bits handled together; it is spelled with a \"y\" so that it won't be confused with \"bit\"."
+        },
+        {
+          "k": "arsivci",
+          "m": "At first, the number of bits in a byte varied from machine to machine. In 1964, IBM's System/360 family used an 8-bit byte, and 8 bits became accepted almost everywhere."
+        }
+      ],
+      "kod": null,
+      "secim": null,
+      "bulmaca": null,
+      "sonraki": "b4-04"
+    },
+    {
+      "id": "b4-04",
+      "yer": "arsiv",
+      "baslik": "Archive · B's words, C's bytes",
+      "kitapRef": "3.1",
+      "satirlar": [
+        {
+          "k": "arsivci",
+          "m": "UNIX was first written on a PDP-7. That machine's memory was made of 18-bit **words**. The B language had no types; everything was a machine word."
+        },
+        {
+          "k": "arsivci",
+          "m": "Then came the PDP-11. This machine numbered its memory byte by byte: every byte had its own address. Typeless B struggled to work with characters."
+        },
+        {
+          "k": "arsivci",
+          "m": "In 1971, Dennis Ritchie began adding a character type to B. As types were added, the language changed, and C emerged."
+        },
+        {
+          "k": "arsivci",
+          "m": "In other words, C's types were born, in part, from a machine whose bytes were numbered one by one."
+        }
+      ],
+      "kod": null,
+      "secim": null,
+      "bulmaca": null,
+      "sonraki": "b4-05"
+    },
+    {
+      "id": "b4-05",
+      "yer": "bellek-sokagi",
+      "baslik": "Act 1 · Homecoming",
+      "kitapRef": "3.1",
+      "satirlar": [
+        {
+          "k": "anlatici",
+          "m": "Byte slips out of Deniz's palm and rolls into a side street. A small house, number 1999. Eight windows on its front, blinking in time with Byte's lamps."
+        },
+        {
+          "k": "bayt",
+          "m": "This is my home. Every house on this street is one byte: eight rooms, one lamp in each room.",
+          "d": "sevinc",
+          "bit": "11111111"
+        },
+        {
+          "k": "bayt",
+          "m": "I'm not someone who lives in a house, Deniz. I am the house.",
+          "d": "sevinc",
+          "bit": "11111111"
+        },
+        {
+          "k": "deniz",
+          "m": "Welcome home.",
+          "d": "sevinc"
+        },
+        {
+          "k": "bayt",
+          "m": "Good to be home.",
+          "d": "sevinc",
+          "bit": "00111100"
+        },
+        {
+          "k": "bayt",
+          "m": "This street is the computer's memory, **RAM**. A long street of numbered boxes. Each box holds 1 byte, which is 8 bits, and has an **address**: its door number.",
+          "d": "notr",
+          "bit": "00001111"
+        },
+        {
+          "k": "deniz",
+          "m": "8 lamps, each one on or off. How many different patterns does that make?",
+          "d": "dusunceli"
+        },
+        {
+          "k": "bayt",
+          "m": "One lamp: 2 states. Two lamps: 4. Three lamps: 8. Each lamp doubles it: eight lamps give 2⁸ = 256. A byte can hold 256 different values.",
+          "d": "notr",
+          "bit": "10000000"
+        }
+      ],
+      "kod": null,
+      "secim": null,
+      "bulmaca": {
+        "tur": "bit",
+        "kitapRef": "3.1",
+        "soru": "Byte's house has 256 different light patterns; the smallest is 0. Light the lamps so they show the largest value a single byte can hold.",
+        "baslangic": "00000000",
+        "hedef": "11111111",
+        "ipucu": "If 256 values start at 0, what is the last one? The lamps are worth 128, 64, 32, 16, 8, 4, 2, 1.",
+        "aciklama": "The eight lamps are worth 128 + 64 + 32 + 16 + 8 + 4 + 2 + 1 = 255. From 0 to 255 there are 256 values in total, because 8 bits make 2⁸ = 256 different patterns.",
+        "basari": [
+          {
+            "k": "bayt",
+            "m": "This is me at my happiest, at home.",
+            "d": "sevinc",
+            "bit": "11111111"
+          },
+          {
+            "k": "deniz",
+            "m": "So: each box is 1 byte, 1 byte is 8 bits, and 8 bits give 256 different values.",
+            "d": "sevinc"
+          }
+        ]
+      },
+      "sonraki": "b4-06"
+    },
+    {
+      "id": "b4-06",
+      "yer": "bellek-sokagi",
+      "baslik": "Act 1 · A family with four houses",
+      "kitapRef": "3.1",
+      "satirlar": [
+        {
+          "k": "anlatici",
+          "m": "Four adjoining houses, 2000 to 2003, switch on their lights at the same moment. A single sign is hung across all four doors: `int age`."
+        },
+        {
+          "k": "bayt",
+          "m": "The `int` family. An `int` usually takes 4 bytes, so 4 boxes side by side.",
+          "d": "notr",
+          "bit": "00000100"
+        },
+        {
+          "k": "deniz",
+          "m": "Which door does the mail carrier leave the letter at? There are four.",
+          "d": "dusunceli"
+        },
+        {
+          "k": "bayt",
+          "m": "Always the first. A variable's address is the number of its first box: 2000. Real addresses are much bigger numbers, usually written in hexadecimal; I'm saying 2000 to keep it readable.",
+          "d": "notr",
+          "bit": "00001111"
+        },
+        {
+          "k": "bayt",
+          "m": "When you give a variable a name, the compiler pairs that name with an address. You use the name; the computer uses the address.",
+          "d": "notr",
+          "bit": "00001111"
+        },
+        {
+          "k": "bayt",
+          "m": "Beyond our topics: if `age` is 27, then on x86-64 and most ARM computers the bytes are laid out from the little end (little-endian). 27 lights up in the first house; the other three stay dark.",
+          "d": "notr",
+          "bit": "00011011"
+        },
+        {
+          "k": "deniz",
+          "m": "So: an `int` usually takes 4 boxes, and its address is the number of the first box.",
+          "d": "sevinc"
+        }
+      ],
+      "kod": "2000: 00011011   (27)\n2001: 00000000\n2002: 00000000\n2003: 00000000",
+      "secim": null,
+      "bulmaca": null,
+      "sonraki": "b4-07"
+    },
+    {
+      "id": "b4-07",
+      "yer": "bellek-sokagi",
+      "baslik": "Act 1 · A four-part ID",
+      "kitapRef": "3.1",
+      "satirlar": [
+        {
+          "k": "anlatici",
+          "m": "Next to the `age` family's door, an ID frame with four empty slots."
+        },
+        {
+          "k": "bayt",
+          "m": "Every tenant has a four-part ID. A **variable** is a box in memory that has a name.",
+          "d": "notr",
+          "bit": "00000100"
+        },
+        {
+          "k": "deniz",
+          "m": "Name, type... what else?",
+          "d": "dusunceli"
+        },
+        {
+          "k": "bayt",
+          "m": "You fill in the frame.",
+          "d": "sevinc",
+          "bit": "11110000"
+        }
+      ],
+      "kod": null,
+      "secim": null,
+      "bulmaca": {
+        "tur": "eslestir",
+        "kitapRef": "3.1",
+        "soru": "`int age = 27;` is a variable whose address is 2000. Match each part of the ID frame with what it holds.",
+        "ciftler": [
+          [
+            "name",
+            "age"
+          ],
+          [
+            "type",
+            "int"
+          ],
+          [
+            "value",
+            "27"
+          ],
+          [
+            "address",
+            "2000"
+          ]
+        ],
+        "ipucu": "One is what you use, one is what the computer uses; one is the kind of box, one is what's inside it.",
+        "aciklama": "Variable = name + type + value + address. The name is for you, the address is for the computer. The type decides how many bytes the box has and what can go inside; the value is what sits in the box at that moment.",
+        "basari": [
+          {
+            "k": "deniz",
+            "m": "So: a variable has four things: its name, its type, its value and its address.",
+            "d": "sevinc"
+          },
+          {
+            "k": "bayt",
+            "m": "Frame complete.",
+            "d": "sevinc",
+            "bit": "11111111"
+          }
+        ]
+      },
+      "sonraki": "b4-08"
+    },
+    {
+      "id": "b4-08",
+      "yer": "bellek-sokagi",
+      "baslik": "Act 2 · The lease",
+      "kitapRef": "3.2",
+      "satirlar": [
+        {
+          "k": "anlatici",
+          "m": "A small real-estate office at the top of the street. At the desk, Dilek, with contracts in front of her."
+        },
+        {
+          "k": "dilek",
+          "m": "Three kinds of paperwork come in. A **declaration**, `type name;`: it introduces the tenant and reserves a place. The sign goes up; no furniture goes in.",
+          "d": "notr"
+        },
+        {
+          "k": "dilek",
+          "m": "An **assignment**, `name = value;`: it puts furniture into an existing tenant's house.",
+          "d": "notr"
+        },
+        {
+          "k": "dilek",
+          "m": "An **initialization**, `type name = value;`: the tenant arrives with their furniture on moving day.",
+          "d": "notr"
+        },
+        {
+          "k": "deniz",
+          "m": "`int level = 3, unit = 12;` Two tenants on one sheet?",
+          "d": "saskin"
+        },
+        {
+          "k": "dilek",
+          "m": "If they're the same type, yes. You separate them with commas.",
+          "d": "notr"
+        }
+      ],
+      "kod": null,
+      "secim": null,
+      "bulmaca": {
+        "tur": "cikti",
+        "kitapRef": "3.2",
+        "soru": "What does this program, written by Deniz, print?",
+        "kod": "#include <stdio.h>\n\nint main(void)\n{\n    int age;\n    int level = 3, unit = 12;\n    age = 26;\n    age = age + 1;\n    printf(\"%d %d %d\\n\", age, level, unit);\n    return 0;\n}",
+        "secenekler": [
+          "`26 3 12`",
+          "`27 3 12`",
+          "`27 12 3`",
+          "It doesn't compile; `age = age + 1` is impossible in math."
+        ],
+        "dogru": 1,
+        "ipucu": "On the line `age = age + 1`, the right side is computed first.",
+        "aciklama": "`age` is declared first, then assigned 26. `age = age + 1` computes `age + 1` on the right (27) and puts the result into the box on the left. `level` and `unit` are initialized on one line; `printf` prints them in order: `27 3 12`.",
+        "yanlisTepki": {
+          "0": [
+            {
+              "k": "bayt",
+              "m": "26 was the first assignment. One line later, the box was updated.",
+              "d": "dusunceli",
+              "bit": "00011010"
+            }
+          ],
+          "2": [
+            {
+              "k": "dilek",
+              "m": "`printf` prints the values in the order they're written: `level` first, then `unit`.",
+              "d": "notr"
+            }
+          ],
+          "3": [
+            {
+              "k": "bayt",
+              "m": "That's the math habit of `=`. In C, `=` means \"compute the right side, put it on the left.\"",
+              "d": "dusunceli",
+              "bit": "00001111"
+            }
+          ]
+        },
+        "basari": [
+          {
+            "k": "deniz",
+            "m": "So: a declaration reserves a place, an assignment puts a value into an existing box, and an initialization does both at once.",
+            "d": "sevinc"
+          }
+        ]
+      },
+      "sonraki": "b4-09"
+    },
+    {
+      "id": "b4-09",
+      "yer": "bellek-sokagi",
+      "baslik": "Act 2 · The equals sign is an arrow",
+      "kitapRef": "3.2",
+      "satirlar": [
+        {
+          "k": "deniz",
+          "m": "`age = age + 1`. But nothing can be equal to itself plus one.",
+          "d": "saskin"
+        },
+        {
+          "k": "bayt",
+          "m": "Because `=` isn't equality, it's **assignment**. \"Compute the value on the right, put it in the box on the left.\"",
+          "d": "notr",
+          "bit": "00000110"
+        },
+        {
+          "k": "anlatici",
+          "m": "Byte demonstrates in a neighboring house: reads the 6 inside, adds one, and puts the result back into the same house."
+        },
+        {
+          "k": "bayt",
+          "m": "Six plus one. Into the same box.",
+          "d": "sevinc",
+          "bit": "00000111"
+        },
+        {
+          "k": "bayt",
+          "m": "Updating a variable based on its own old value. You'll see this a lot in C.",
+          "d": "notr",
+          "bit": "00000111"
+        }
+      ],
+      "kod": "#include <stdio.h>\n\nint main(void)\n{\n    int counter = 0;\n    counter = counter + 1;\n    counter = counter + 1;\n    printf(\"%d\\n\", counter);\n    return 0;\n}\n\n$ ./counter\n2",
+      "secim": {
+        "soru": "What does Deniz ask?",
+        "secenekler": [
+          {
+            "m": "And if I want to ask whether two things are equal?",
+            "tepki": [
+              {
+                "k": "bayt",
+                "m": "Two equals signs: `==`. That's a comparison; we'll get to it later in the course. A single `=` puts, a double `==` asks.",
+                "d": "notr",
+                "bit": "00001111"
+              }
+            ]
+          },
+          {
+            "m": "What happens underneath? Is the box empty for a moment?",
+            "tepki": [
+              {
+                "k": "bayt",
+                "m": "No. First the old value is read and the right side is computed, then the result is written into the box. The box is never empty.",
+                "d": "dusunceli",
+                "bit": "00000111"
+              }
+            ]
+          }
+        ]
+      },
+      "bulmaca": null,
+      "sonraki": "b4-10"
+    },
+    {
+      "id": "b4-10",
+      "yer": "bellek-sokagi",
+      "baslik": "Act 2 · The five on the wall",
+      "kitapRef": "3.2",
+      "satirlar": [
+        {
+          "k": "anlatici",
+          "m": "At the end of the street, a huge `5` is painted on a wall. A mover is trying to stick a box labeled `x` onto the wall."
+        },
+        {
+          "k": "bayt",
+          "m": "A contract that says `5 = x;`: \"Put the value of x inside 5.\"",
+          "d": "saskin",
+          "bit": "00000101"
+        },
+        {
+          "k": "dilek",
+          "m": "I rejected that contract.",
+          "d": "kizgin"
+        },
+        {
+          "k": "deniz",
+          "m": "Why? What's wrong with it?",
+          "d": "dusunceli"
+        }
+      ],
+      "kod": "int main(void)\n{\n    int x;\n    5 = x;\n    return 0;\n}\n\nlv.c: In function 'main':\nlv.c:4:7: error: lvalue required as left operand of assignment\n    4 |     5 = x;\n      |       ^",
+      "secim": null,
+      "bulmaca": {
+        "tur": "coktan",
+        "kitapRef": "3.2",
+        "soru": "Why did Dilek reject the `5 = x;` contract?",
+        "secenekler": [
+          "`=` means equality; 5 and x are not equal.",
+          "The left side of an assignment must be a box (a writable place); `5` is not a box, it's a value.",
+          "`x` wasn't initialized; that's the problem.",
+          "Numbers always go on the right side; it's a spelling rule."
+        ],
+        "dogru": 1,
+        "ipucu": "The word \"lvalue\" in the error message tells you what must be on the left side.",
+        "aciklama": "In an assignment, the left side must be a writable place, a box; this is called an **lvalue**. `5` has no address; nothing can be put inside it. That's why gcc says \"lvalue required as left operand of assignment\".",
+        "yanlisTepki": {
+          "0": [
+            {
+              "k": "bayt",
+              "m": "That's the math habit of `=`; a reasonable thought. But in C, `=` means put, not compare.",
+              "d": "dusunceli",
+              "bit": "00001111"
+            }
+          ],
+          "2": [
+            {
+              "k": "dilek",
+              "m": "`x` not being initialized is a separate problem. But my error message points at the left side.",
+              "d": "notr"
+            }
+          ],
+          "3": [
+            {
+              "k": "bayt",
+              "m": "`x = 5;` is fine, and so is `counter = counter + 1;`. The rule isn't about writing order; it's that there must be a box on the left.",
+              "d": "dusunceli",
+              "bit": "00001111"
+            }
+          ]
+        },
+        "basari": [
+          {
+            "k": "deniz",
+            "m": "So: the left side of an assignment has to be a box, an lvalue. A number painted on a wall isn't a house.",
+            "d": "sevinc"
+          },
+          {
+            "k": "anlatici",
+            "m": "The mover puts the box down and goes back to the truck."
+          }
+        ]
+      },
+      "sonraki": "b4-11"
+    },
+    {
+      "id": "b4-11",
+      "yer": "bellek-sokagi",
+      "baslik": "Act 3 · The previous tenant",
+      "kitapRef": "3.3",
+      "satirlar": [
+        {
+          "k": "anlatici",
+          "m": "Number 2048. Half a glass of tea on the table, a stranger's photo on the wall. The contract of the `tenant` program hangs by the door."
+        },
+        {
+          "k": "deniz",
+          "m": "`int tenant;` There's a declaration. No assignment, no initialization.",
+          "d": "dusunceli"
+        },
+        {
+          "k": "bayt",
+          "m": "The sign went up, but nobody put anything inside. And C doesn't clean the box for you.",
+          "d": "gergin",
+          "bit": "01110000"
+        },
+        {
+          "k": "deniz",
+          "m": "Then it should hold 0. An empty house.",
+          "d": "dusunceli"
+        },
+        {
+          "k": "bayt",
+          "m": "There are no empty houses on this street. Every lamp is in some state. What you think is \"empty\" is the light left over from the previous tenant: a **garbage value**.",
+          "d": "gergin",
+          "bit": "01110000"
+        }
+      ],
+      "kod": "int main(void)\n{\n    int tenant;\n    return tenant;\n}",
+      "secim": null,
+      "bulmaca": {
+        "tur": "coktan",
+        "kitapRef": "3.3",
+        "soru": "When this program finishes, which status code ends up in the Gatekeeper's ledger, that is, in the output of `echo $?`?",
+        "secenekler": [
+          "`0`, because C automatically sets every variable to 0.",
+          "It can't be predicted: reading an uninitialized variable is a mistake and can lead to undefined behavior (UB).",
+          "None; the program doesn't compile.",
+          "The same number on every run; we don't know in advance which one."
+        ],
+        "dogru": 1,
+        "ipucu": "The Gatekeeper's ledger: 0, 0, 112, 0, 64.",
+        "aciklama": "A variable declared inside a function and never given a value holds whatever was left in that box before. C doesn't clean the box. Reading that value is a mistake, and in some cases it is UB: the program may give the right result one day and the wrong one the next.",
+        "yanlisTepki": {
+          "0": [
+            {
+              "k": "bayt",
+              "m": "That's true only for global and `static` variables. The ones inside a function don't start at 0.",
+              "d": "dusunceli",
+              "bit": "00001111"
+            }
+          ],
+          "2": [
+            {
+              "k": "dilek",
+              "m": "It compiles. But with `-Wall -Wextra` I warn you. Hearing a warning isn't enough; you have to listen to it.",
+              "d": "notr"
+            }
+          ],
+          "3": [
+            {
+              "k": "deniz",
+              "m": "The ledger says 0, 112, 64. Not the same number.",
+              "d": "dusunceli"
+            }
+          ]
+        },
+        "basari": [
+          {
+            "k": "sis",
+            "m": "The Fog under the door takes a step into the room. The photo on the wall fades, and a different photo takes its place."
+          },
+          {
+            "k": "deniz",
+            "m": "The program hands the gate whatever it finds inside `tenant`. That's why the number is different every night.",
+            "d": "gergin"
+          },
+          {
+            "k": "bayt",
+            "m": "And the standard says nothing about what this will do. That is the Fog.",
+            "d": "gergin",
+            "bit": "00011000"
+          }
+        ]
+      },
+      "sonraki": "b4-12"
+    },
+    {
+      "id": "b4-12",
+      "yer": "bellek-sokagi",
+      "baslik": "Act 3 · Case closed",
+      "kitapRef": "3.3",
+      "satirlar": [
+        {
+          "k": "dilek",
+          "m": "I did warn you. If you had compiled without `-Wall -Wextra`, I wouldn't have said a word.",
+          "d": "kizgin"
+        },
+        {
+          "k": "anlatici",
+          "m": "Deniz puts the contract on the table and makes a single change: `int tenant = 0;`"
+        },
+        {
+          "k": "anlatici",
+          "m": "The house lights up all at once. The boxes, the photo, the half glass of tea evaporate. The windows: all dark, clean."
+        },
+        {
+          "k": "bayt",
+          "m": "The rule: always initialize a variable before its first use. The safest way is to give it a value when you declare it.",
+          "d": "sevinc",
+          "bit": "00000000"
+        },
+        {
+          "k": "deniz",
+          "m": "Is the Fog gone?",
+          "d": "dusunceli"
+        },
+        {
+          "k": "bayt",
+          "m": "The Fog never goes away. But it can't get into this house anymore.",
+          "d": "notr",
+          "bit": "00001111"
+        },
+        {
+          "k": "deniz",
+          "m": "So: if I initialize a variable on the line where I declare it, I choose what goes inside, not the previous tenant.",
+          "d": "sevinc"
+        }
+      ],
+      "kod": "tenant.c: In function 'main':\ntenant.c:4:12: warning: 'tenant' is used uninitialized [-Wuninitialized]\n    4 |     return tenant;\n      |            ^~~~~~\ntenant.c:3:9: note: 'tenant' was declared here\n    3 |     int tenant;\n      |         ^~~~~~\n\nint main(void)\n{\n    int tenant = 0;\n    return tenant;\n}\n\n$ ./tenant\n$ echo $?\n0",
+      "secim": null,
+      "bulmaca": null,
+      "sonraki": "b4-13"
+    },
+    {
+      "id": "b4-13",
+      "yer": "bellek-sokagi",
+      "baslik": "Act 3 · Council houses",
+      "kitapRef": "3.3",
+      "satirlar": [
+        {
+          "k": "anlatici",
+          "m": "At the top of the street, a separate row of houses. Their windows are spotless, all dark. The signs: `street_counter`, `doorbell`."
+        },
+        {
+          "k": "bayt",
+          "m": "Council houses. **Global** variables, declared outside of functions, and `static` variables automatically start at 0.",
+          "d": "notr",
+          "bit": "00000000"
+        },
+        {
+          "k": "deniz",
+          "m": "Then what if I make everything global?",
+          "d": "dusunceli"
+        },
+        {
+          "k": "bayt",
+          "m": "That has a price; it's a later topic. For now, know the exception.",
+          "d": "notr",
+          "bit": "00011000"
+        },
+        {
+          "k": "deniz",
+          "m": "So: global and `static` variables start at 0. The ones inside a function don't.",
+          "d": "sevinc"
+        }
+      ],
+      "kod": "#include <stdio.h>\n\nint street_counter;\n\nint main(void)\n{\n    static int doorbell;\n    printf(\"%d\\n\", street_counter);\n    printf(\"%d\\n\", doorbell);\n    return 0;\n}\n\n$ ./glob\n0\n0",
+      "secim": null,
+      "bulmaca": null,
+      "sonraki": "b4-14"
+    },
+    {
+      "id": "b4-14",
+      "yer": "bellek-sokagi",
+      "baslik": "Act 3 · The sign maker",
+      "kitapRef": "3.4",
+      "satirlar": [
+        {
+          "k": "anlatici",
+          "m": "Behind the real-estate office, a sign maker's workshop. Dilek stamps some of the signs with a red seal."
+        },
+        {
+          "k": "dilek",
+          "m": "The rules for signs are strict. You may use letters, digits and the underscore. A name starts with a letter or `_`; it cannot start with a digit.",
+          "d": "notr"
+        },
+        {
+          "k": "dilek",
+          "m": "Keywords (`int`, `return`, `if`, `while`) cannot be names. I read a hyphen as a minus sign; spaces aren't allowed either.",
+          "d": "notr"
+        },
+        {
+          "k": "dilek",
+          "m": "Don't use non-ASCII letters (`ç`, `ş`, `ı`, `é`). Even if some newer compilers accept them, they're not portable.",
+          "d": "notr"
+        },
+        {
+          "k": "deniz",
+          "m": "You've stamped one of the signs on this list. Which one?",
+          "d": "dusunceli"
+        }
+      ],
+      "kod": "name3.c:3:9: error: expected identifier or '(' before 'return'\n    3 |     int return = 5;\n      |         ^~~~~~\nname2.c:3:15: error: expected '=', ',', ';', 'asm' or '__attribute__' before '-' token\n    3 |     int memory-street = 5;\n      |               ^",
+      "secim": null,
+      "bulmaca": {
+        "tur": "hata",
+        "kitapRef": "3.4",
+        "soru": "Which line made Dilek stop compiling?",
+        "kod": "int main(void)\n{\n    int student_count = 30;\n    int _counter = 0;\n    int 2street = 5;\n    int level3 = 3;\n    return 0;\n}",
+        "hataSatiri": 5,
+        "secenekler": [
+          "A name cannot start with a digit; `2street` is read like a number.",
+          "A name cannot start with an underscore; the problem is `_counter`.",
+          "A name cannot contain digits; the problem is `level3`.",
+          "`student_count` is too long a name."
+        ],
+        "dogru": 0,
+        "ipucu": "Where in a name can a digit go, and where can't it?",
+        "aciklama": "Line 5: a name cannot start with a digit. gcc takes `2street` for a number and says \"invalid suffix \\\"street\\\" on integer constant\". `level3` is valid; a digit can be inside a name. `_counter` compiles too.",
+        "yanlisTepki": {
+          "1": [
+            {
+              "k": "dilek",
+              "m": "Starting with an underscore is allowed. But watch out for the gilded signs; you'll see them shortly.",
+              "d": "notr"
+            }
+          ],
+          "2": [
+            {
+              "k": "bayt",
+              "m": "A digit can be in the middle or at the end of a name. Just not at the start.",
+              "d": "dusunceli",
+              "bit": "00000011"
+            }
+          ],
+          "3": [
+            {
+              "k": "dilek",
+              "m": "It's long, but it tells you its purpose. A good sign.",
+              "d": "sevinc"
+            }
+          ]
+        },
+        "basari": [
+          {
+            "k": "deniz",
+            "m": "So: letters, digits, `_`; the first character can't be a digit; it can't be a keyword.",
+            "d": "sevinc"
+          }
+        ]
+      },
+      "sonraki": "b4-15"
+    },
+    {
+      "id": "b4-15",
+      "yer": "bellek-sokagi",
+      "baslik": "Act 3 · Royal signs",
+      "kitapRef": "3.4",
+      "satirlar": [
+        {
+          "k": "anlatici",
+          "m": "In a corner of the workshop, two gilded signs: `_Value` and `__tenant`. Dilek doesn't stamp them, but she doesn't touch them either."
+        },
+        {
+          "k": "deniz",
+          "m": "Don't these compile?",
+          "d": "dusunceli"
+        },
+        {
+          "k": "dilek",
+          "m": "They compile. They even produce output.",
+          "d": "notr"
+        },
+        {
+          "k": "bayt",
+          "m": "Names that start with an underscore followed by a capital letter (`_Value`) or with two underscores (`__value`) are **reserved** for the compiler and the standard library.",
+          "d": "gergin",
+          "bit": "00011000"
+        },
+        {
+          "k": "bayt",
+          "m": "The spot may be free today; if the library uses the same name tomorrow, two tenants will claim the same sign.",
+          "d": "gergin",
+          "bit": "00011000"
+        },
+        {
+          "k": "deniz",
+          "m": "Like the two `main`s yesterday.",
+          "d": "dusunceli"
+        },
+        {
+          "k": "bayt",
+          "m": "A similar fight. Also, don't give your variables the names of common standard functions like `printf` or `max`.",
+          "d": "notr",
+          "bit": "00001111"
+        }
+      ],
+      "kod": "#include <stdio.h>\n\nint main(void)\n{\n    int _Value = 5;\n    int __tenant = 6;\n    printf(\"%d %d\\n\", _Value, __tenant);\n    return 0;\n}\n\n$ ./royal\n5 6",
+      "secim": null,
+      "bulmaca": null,
+      "sonraki": "b4-16"
+    },
+    {
+      "id": "b4-16",
+      "yer": "bellek-sokagi",
+      "baslik": "Act 3 · A good sign",
+      "kitapRef": "3.4",
+      "satirlar": [
+        {
+          "k": "anlatici",
+          "m": "The sun is rising. The signs are tidy: `student_count`, `floor_count`, `age`. On one corner, an all-caps sign: `FLOOR_COUNT`."
+        },
+        {
+          "k": "bayt",
+          "m": "Choose a name that tells the purpose: instead of `x`, `student_count` or `studentCount`.",
+          "d": "notr",
+          "bit": "00001111"
+        },
+        {
+          "k": "deniz",
+          "m": "Which one?",
+          "d": "dusunceli"
+        },
+        {
+          "k": "bayt",
+          "m": "Pick one per project and stick with it. `snake_case` is more common in the C world. By tradition, constants and `#define` names are `UPPER_CASE`.",
+          "d": "notr",
+          "bit": "00001111"
+        },
+        {
+          "k": "bayt",
+          "m": "Short names like `i`, `j`, `n` are accepted only for short loop counters. We'll get to loops in Season 2.",
+          "d": "notr",
+          "bit": "00000011"
+        },
+        {
+          "k": "deniz",
+          "m": "So: a name should say what's in the box. Pick a style and don't switch. Constants in capitals.",
+          "d": "sevinc"
+        }
+      ],
+      "kod": null,
+      "secim": null,
+      "bulmaca": null,
+      "sonraki": "b4-17"
+    },
+    {
+      "id": "b4-17",
+      "yer": "bellek-sokagi",
+      "baslik": "Closing · Stay or go?",
+      "kitapRef": "3.1",
+      "satirlar": [
+        {
+          "k": "anlatici",
+          "m": "In front of Byte's house, 1999. Deniz is sitting on the curb; Byte is on the doorstep."
+        },
+        {
+          "k": "deniz",
+          "m": "You're home. Do you want to stay?",
+          "d": "dusunceli"
+        },
+        {
+          "k": "bayt",
+          "m": "Every byte belongs somewhere; it has an address. But it's not the address that decides who you are. It's the value inside.",
+          "d": "dusunceli",
+          "bit": "00111100"
+        },
+        {
+          "k": "bayt",
+          "m": "And my value is on the road I walk with you. I'm coming.",
+          "d": "sevinc",
+          "bit": "11111111"
+        },
+        {
+          "k": "anlatici",
+          "m": "Where the street ends, the gate of a bazaar: THE TYPE BAZAAR. The shop windows show the same bit patterns, but a different pair of glasses hangs in each window."
+        },
+        {
+          "k": "deniz",
+          "m": "The same lamps. Read differently.",
+          "d": "saskin"
+        },
+        {
+          "k": "bayt",
+          "m": "Because the type decides how the bits are read. That's the bazaar's business.",
+          "d": "notr",
+          "bit": "00001111"
+        }
+      ],
+      "kod": null,
+      "secim": null,
+      "bulmaca": null,
+      "sonraki": null
+    }
+  ],
+  "akilda": [
+    "Variable = name + type + value + address. Memory is made of numbered boxes; each box is 1 byte = 8 bits and holds 256 different values.",
+    "An `int` usually takes 4 boxes; its address is the number of the first box. You use the name; the computer uses the address.",
+    "A declaration reserves a place, an assignment puts in a value, and an initialization does both at once.",
+    "`=` is assignment (\"compute the right side, put it on the left\"); `==` is comparison. The left side of an assignment must be a box (an lvalue).",
+    "If you don't initialize a variable inside a function, it holds a garbage value; global and `static` variables start at 0.",
+    "Names start with a letter or `_`; stay away from names starting with `_Capital` or `__`. Pick one style; constants in `UPPER_CASE`."
+  ],
+  "fragman": "The Type Bazaar: the same four bytes are an integer in one shop and something else entirely in the next. A counter counts backward from 0 and wraps around to the largest number; another number falls into the Fog one step past the limit."
+}

@@ -1,0 +1,1113 @@
+{
+  "no": 2,
+  "ad": "Dört İstasyon",
+  "kitap": [
+    "1.2",
+    "1.3",
+    "1.4"
+  ],
+  "ozet": "Deniz eve bir mektup yollar ama mektup limanda kaybolur. Elinde yalnız iade fişleri vardır; her fiş, onu yazan istasyonun el yazısını taşır.",
+  "baslangic": "b2-01",
+  "sahneler": [
+    {
+      "id": "b2-01",
+      "yer": "liman",
+      "baslik": "Soğuk açılış · Şafakta liman",
+      "kitapRef": "1.3",
+      "satirlar": [
+        {
+          "k": "anlatici",
+          "m": "Mor bir şafak. Vinçler, halatlar, sandıklar; her sandığın üstünde bir dosya adı. Rıhtımda kırmızı bir posta kutusu, üstünde pirinç levha: **GELEN MEKTUPLAR — `gcc`**."
+        },
+        {
+          "k": "bayt",
+          "m": "Eve haber vermek istiyorsan mektup yaz. Liman her mektubu makinenin anlayacağı dile çevirir; çevrilen mektup çalışınca sesin dışarı ulaşır.",
+          "d": "notr",
+          "bit": "00111100"
+        },
+        {
+          "k": "deniz",
+          "m": "Annemler sabah ekranda bir satır görse yeter.",
+          "d": "dusunceli"
+        },
+        {
+          "k": "bayt",
+          "m": "Yaşını da yaz. Ekranın önünde kimin oturduğunu bilsinler.",
+          "d": "sevinc",
+          "bit": "00011010"
+        },
+        {
+          "k": "anlatici",
+          "m": "Deniz uykusuz, aceleyle yazar: `merhaba.c`. Bir selam, bir yaş, bir `return 0;`."
+        },
+        {
+          "k": "anlatici",
+          "m": "Deniz kâğıdı katlar, posta kutusuna atar. Çarklar döner, bir zil çalar. Birkaç saniye sonra kutunun ağzından kırmızı damgalı bir **iade fişi** fırlar."
+        }
+      ],
+      "kod": null,
+      "secim": null,
+      "bulmaca": null,
+      "sonraki": "b2-02"
+    },
+    {
+      "id": "b2-02",
+      "yer": "liman",
+      "baslik": "İade fişi",
+      "kitapRef": "1.3",
+      "satirlar": [
+        {
+          "k": "deniz",
+          "m": "Mektubum… nerede? Bu ne demek?",
+          "d": "saskin"
+        },
+        {
+          "k": "bayt",
+          "m": "Demek ki mektup bir yerde durdurulmuş.",
+          "d": "gergin",
+          "bit": "00000001"
+        },
+        {
+          "k": "bayt",
+          "m": "İyi haber şu: her istasyon iade fişine kendi el yazısıyla yazar. Fişi okumayı öğrenirsen, mektubun nerede kaybolduğunu bulursun.",
+          "d": "notr",
+          "bit": "00111100"
+        },
+        {
+          "k": "deniz",
+          "m": "O zaman iz sürüyoruz.",
+          "d": "dusunceli"
+        }
+      ],
+      "kod": "$ gcc merhaba.c -o merhaba\nmerhaba.c:1:10: fatal error: stdoi.h: No such file or directory\n    1 | #include <stdoi.h>\n      |          ^~~~~~~~~\ncompilation terminated.",
+      "secim": null,
+      "bulmaca": null,
+      "sonraki": "b2-03"
+    },
+    {
+      "id": "b2-03",
+      "yer": "arsiv",
+      "baslik": "Arşiv · Perdenin arkasındaki programlar",
+      "kitapRef": "1.3",
+      "satirlar": [
+        {
+          "k": "anlatici",
+          "m": "Siyah-beyaz görüntü. Yeşil harfli bir terminal, delikli kâğıt, teleks tıkırtısı."
+        },
+        {
+          "k": "arsivci",
+          "m": "İlk UNIX sistemlerinde bir C programını makineye çevirmek tek bir adım değildir. Ayrı programlar sırayla çalışır: biri `#` satırlarını işler, biri C'yi assembly'ye çevirir, biri makine koduna döker, sonuncusu parçaları birleştirir."
+        },
+        {
+          "k": "arsivci",
+          "m": "Bugün de değişmedi. En yaygın derleyiciler gcc ve clang. Sen tek kelime yazarsın, `gcc`; perdenin arkasında hâlâ sırayla ayrı programlar çalışır. Bugünkü bir Linux'ta adları `cc1` (önişlemeyi ve derlemeyi birlikte yapar), `as` ve bağlayıcıyı çağıran `collect2`."
+        },
+        {
+          "k": "arsivci",
+          "m": "Her dil böyle çalışmaz. Python gibi dillerde bir **yorumlayıcı** (interpreter) kodu çalışırken satır satır okur ve uygular. O yorumlayıcının kendisi de genelde C ile yazılmış, önceden derlenmiş bir programdır."
+        },
+        {
+          "k": "deniz",
+          "m": "Yani Python koşarken arkasında bir C programı nefes nefese çeviri yapıyor.",
+          "d": "dusunceli"
+        },
+        {
+          "k": "bayt",
+          "m": "Ve sen C yazınca o arkadaki kişi yok. Çeviri önceden bitmiş oluyor.",
+          "d": "sevinc",
+          "bit": "10101010"
+        }
+      ],
+      "kod": null,
+      "secim": null,
+      "bulmaca": null,
+      "sonraki": "b2-04"
+    },
+    {
+      "id": "b2-04",
+      "yer": "liman",
+      "baslik": "İki tercüman kulübesi",
+      "kitapRef": "1.2",
+      "satirlar": [
+        {
+          "k": "anlatici",
+          "m": "Rıhtımın girişinde yan yana iki kulübe: **KİTAP ÇEVİRMENİ** ve **SİMULTANE TERCÜMAN**. Birinde sessizlik ve ciltlenmiş bir kitap; ötekinde kulaklık, mikrofon, kırmızı bir \"CANLI\" lambası."
+        },
+        {
+          "k": "deniz",
+          "m": "Bunu biliyorum. Bir gece internette okumuştum; çevirmen benzetmesiyle anlatıyordu, çok sevmiştim.",
+          "d": "sevinc"
+        },
+        {
+          "k": "bayt",
+          "m": "Anlat bakalım. Ben de dinlemek isterim.",
+          "d": "sevinc",
+          "bit": "10101010"
+        },
+        {
+          "k": "deniz",
+          "m": "Derlenen dil kitap çevirmeni gibi: kitabın tamamını **önceden**, bir kez çevirir. Ortaya ayrı bir kitap çıkar; okuyucu çevirmeni bir daha görmez bile.",
+          "d": "dusunceli"
+        },
+        {
+          "k": "bayt",
+          "m": "Windows'taki `.exe` dosyaları o bitmiş kitap. Tek başına çalışan bir dosya.",
+          "d": "notr",
+          "bit": "00001111"
+        },
+        {
+          "k": "deniz",
+          "m": "Yorumlanan dil simultane tercüman: konuşma **sırasında**, cümle cümle çevirir. Hem metin hem tercüman lazım. Her cümleyi o an çevirdiği için de daha yavaş.",
+          "d": "dusunceli"
+        },
+        {
+          "k": "bayt",
+          "m": "Bir şey eksik. Hatalar.",
+          "d": "dusunceli",
+          "bit": "00011000"
+        },
+        {
+          "k": "deniz",
+          "m": "Kitap çevirmeni anlamsız bir cümleyi kitap basılmadan görür. Simultane tercüman o cümleye ancak sıra gelince takılır.",
+          "d": "dusunceli"
+        }
+      ],
+      "kod": null,
+      "secim": null,
+      "bulmaca": null,
+      "sonraki": "b2-05"
+    },
+    {
+      "id": "b2-05",
+      "yer": "liman",
+      "baslik": "Hata ne zaman görülür?",
+      "kitapRef": "1.2",
+      "satirlar": [
+        {
+          "k": "anlatici",
+          "m": "Kulübelerin arasındaki tahtada dört satırlık bir karşılaştırma tebeşirle yazılı."
+        },
+        {
+          "k": "anlatici",
+          "m": "**Ne zaman çevrilir:** derlenen (compiled) — çalıştırmadan önce, bir kez; yorumlanan (interpreted) — çalışırken, satır satır."
+        },
+        {
+          "k": "anlatici",
+          "m": "**Sonuç:** tek başına çalışan dosya / kaynak kod + yorumlayıcı. **Hata:** çoğu derleme sırasında / o satıra gelince. **Hız:** çok hızlı / daha yavaş."
+        },
+        {
+          "k": "bayt",
+          "m": "Tahtanın altında bir soru var. Senin için bırakılmış gibi.",
+          "d": "notr",
+          "bit": "00100100"
+        }
+      ],
+      "kod": null,
+      "secim": null,
+      "bulmaca": {
+        "tur": "coktan",
+        "soru": "Bir Python programının 50. satırında yazım hatası var. Program 1. satırdan çalışmaya başlıyor. Hata ne zaman fark edilir?",
+        "ipucu": "Simultane tercüman o cümleye ne zaman takılır?",
+        "aciklama": "Yorumlayıcı kodu çalışırken satır satır çevirir; hataya ancak sırası gelince takılır. C'de ise hataların çoğu derleme sırasında, program daha hiç çalışmadan yakalanır.",
+        "secenekler": [
+          "Program hiç çalışmadan, derleme sırasında",
+          "Çalışma o satıra gelince; ilk 49 satır çalışmış olur",
+          "Hiçbir zaman; yorumlayıcı hataları atlar",
+          "Bilgisayar açılırken"
+        ],
+        "dogru": 1,
+        "yanlisTepki": {
+          "0": [
+            {
+              "k": "bayt",
+              "m": "Bu C'nin yolu, kitap çevirmeninin. Python'da önceden çeviren kimse yok; tercüman konuşma sırasında çalışıyor.",
+              "d": "dusunceli",
+              "bit": "00000001"
+            }
+          ],
+          "2": [
+            {
+              "k": "bayt",
+              "m": "Tercüman anlamsız bir cümleyi atlayıp geçmez; ona gelince durur. Ama ancak ona gelince.",
+              "d": "dusunceli",
+              "bit": "00000001"
+            }
+          ],
+          "3": [
+            {
+              "k": "bayt",
+              "m": "Bilgisayarın açılmasıyla bir ilgisi yok. Soru, çevirinin ne zaman yapıldığında.",
+              "d": "dusunceli",
+              "bit": "00000001"
+            }
+          ]
+        },
+        "basari": [
+          {
+            "k": "deniz",
+            "m": "Yani: C derlenen bir dil. Çalıştırılmadan önce bir kez çevrilir, ortaya tek başına çalışan bir dosya çıkar; hataların çoğu çeviri sırasında görülür.",
+            "d": "sevinc"
+          },
+          {
+            "k": "bayt",
+            "m": "Senin mektubun da o çeviri sırasında takıldı. Fişin peşine.",
+            "d": "sevinc",
+            "bit": "11111111"
+          }
+        ],
+        "kitapRef": "1.2"
+      },
+      "sonraki": "b2-06"
+    },
+    {
+      "id": "b2-06",
+      "yer": "gumruk",
+      "baslik": "Gümrük · Bir numara",
+      "kitapRef": "1.3",
+      "satirlar": [
+        {
+          "k": "anlatici",
+          "m": "Loş bir gümrük. Sarı lambalar, uzun tezgâh, tavana kadar raflar; rafta etiketli koliler: `stdio.h`, `stdlib.h`, `math.h`. Tezgâhta üç damga: KOPYALANDI, DEĞİŞTİRİLDİ, İMHA."
+        },
+        {
+          "k": "kazim",
+          "m": "Sıra numarası?",
+          "d": "notr"
+        },
+        {
+          "k": "deniz",
+          "m": "Sıra yok ki, kimse yok.",
+          "d": "saskin"
+        },
+        {
+          "k": "kazim",
+          "m": "Usul usuldür. Buyurun, bir numara. Ben **önişlemciyim** (preprocessor). Yönetmelik madde bir: `#` ile başlayan her satır benim işim.",
+          "d": "notr"
+        },
+        {
+          "k": "anlatici",
+          "m": "Kâzım fişi okur, rafa döner, `s` harfli bölümü parmağıyla tarar."
+        },
+        {
+          "k": "kazim",
+          "m": "`stdoi.h`. Böyle bir koli yok efendim. `stdio.h` var: standart giriş-çıkış. Sizinki harf değiştirmiş.",
+          "d": "dusunceli"
+        },
+        {
+          "k": "kazim",
+          "m": "İstediğiniz koliyi bulamayınca durmak zorundayım: \"No such file or directory\". Bu cümleyi bir fişte görürseniz doğrudan buraya gelin. Ben yazmışımdır.",
+          "d": "notr"
+        }
+      ],
+      "kod": null,
+      "secim": null,
+      "bulmaca": {
+        "tur": "hata",
+        "soru": "Kâzım mektubu tezgâha serer. Gümrükte hangi satır takıldı ve neden? (Mektupta başka kazalar da var; ama gümrük yalnız kendi işine bakar.)",
+        "ipucu": "Önişlemcinin işi `#` ile başlayan satırlar.",
+        "aciklama": "`#include` satırı önişlemciye \"bu dosyanın içeriğini buraya kopyala\" der; dosya yoksa önişleme durur ve sonraki istasyonlar mektubu hiç görmez. `#` satırlarının sonuna `;` konmaz; onlar C deyimi değil, önişlemci talimatıdır.",
+        "kod": "#include <stdoi.h>\n\n#define SELAM \"Merhaba, Makine!\\n\"\n\n/* Ekrana bir selam yazar */\nint main(void)\n{\n    int yas = 26                // 4 baytlık kutu\n    printf(SELAM);\n    prinf(\"%d\\n\", yas);\n    return 0;                   // işletim sistemine: başarı\n}",
+        "hataSatiri": 1,
+        "secenekler": [
+          "`stdoi.h` diye bir başlık dosyası yok; önişlemci kopyalayacak dosyayı bulamıyor",
+          "`#include` satırının sonunda `;` eksik",
+          "`#include` yalnız `main`'in içinde yazılabilir",
+          "Başlık dosyaları tırnak içinde yazılmalı, `< >` ile değil"
+        ],
+        "dogru": 0,
+        "basari": [
+          {
+            "k": "deniz",
+            "m": "`io` yerine `oi` yazmışım.",
+            "d": "saskin"
+          },
+          {
+            "k": "kazim",
+            "m": "Olur, olur. Gece yazılan mektupların yarısı bana takılır.",
+            "d": "sevinc"
+          }
+        ],
+        "kitapRef": "1.3"
+      },
+      "sonraki": "b2-07"
+    },
+    {
+      "id": "b2-07",
+      "yer": "gumruk",
+      "baslik": "Gümrük · Kopyalandı, değiştirildi, imha",
+      "kitapRef": "1.3",
+      "satirlar": [
+        {
+          "k": "anlatici",
+          "m": "Deniz düzeltir: `#include <stdio.h>`. Kâzım işini anlatarak mektubu işler; her hareketinde bir damga sesi."
+        },
+        {
+          "k": "kazim",
+          "m": "Madde bir: `#include <stdio.h>`. Kolinin içindekini mektubun başına olduğu gibi kopyalarım. Kopyalandı.",
+          "d": "notr"
+        },
+        {
+          "k": "anlatici",
+          "m": "Mektup uzar, uzar; tezgâhtan taşar, kapıya kadar kâğıt."
+        },
+        {
+          "k": "kazim",
+          "m": "Madde iki: `#define SELAM`. `SELAM` yazan her yere değerini koyarım: `\"Merhaba, Makine!\\n\"`. Değiştirildi.",
+          "d": "notr"
+        },
+        {
+          "k": "kazim",
+          "m": "Madde üç: yorumlar. Bunlar insanlar için, makineye gitmez. İmha.",
+          "d": "notr"
+        },
+        {
+          "k": "deniz",
+          "m": "Ama onları özenle yazmıştım.",
+          "d": "dusunceli"
+        },
+        {
+          "k": "kazim",
+          "m": "Dosyanızda duruyorlar hanımefendi. Ben yalnız buradan geçen kopyayı temizliyorum.",
+          "d": "sevinc"
+        },
+        {
+          "k": "bayt",
+          "m": "On iki satırlık mektubun sekiz yüz yirmi beş satır olmuş.",
+          "d": "saskin",
+          "bit": "11001110"
+        },
+        {
+          "k": "deniz",
+          "m": "Ve hâlâ C. `SELAM` gitmiş, yerinde metnin kendisi var; yorumlar yok.",
+          "d": "dusunceli"
+        },
+        {
+          "k": "kazim",
+          "m": "Ben tercüman değilim. Kopyalarım, değiştiririm, temizlerim. Tercüme bir üst katta.",
+          "d": "notr"
+        },
+        {
+          "k": "deniz",
+          "m": "Yani: önişleme ilk aşama. `#` satırları işlenir, dosyalar kopyalanır, `#define` adları değerleriyle değişir, yorumlar silinir. \"No such file\" görürsem önişlemeye bakarım.",
+          "d": "sevinc"
+        }
+      ],
+      "kod": "$ gcc -E merhaba.c\n# 1 \"merhaba.c\"\n# 1 \"/usr/include/stdio.h\" 1 3 4\n… stdio.h ve onun eklediği başlıklar: yüzlerce satır …\nextern int printf (const char *__restrict __format, ...);\nextern int puts (const char *__s);\n…\n# 6 \"merhaba.c\"\nint main(void)\n{\n    int yas = 26;\n    printf(\"Merhaba, Makine!\\n\");\n    printf(\"%d\\n\", yas);\n    return 0;\n}\n\n(12 satır → 825 satır)",
+      "secim": null,
+      "bulmaca": null,
+      "sonraki": "b2-08"
+    },
+    {
+      "id": "b2-08",
+      "yer": "liman",
+      "baslik": "İkinci fiş",
+      "kitapRef": "1.3",
+      "satirlar": [
+        {
+          "k": "anlatici",
+          "m": "Deniz mektubu yeniden atar. Zil. Bekleyiş. Yine bir fiş; bu sefer mavi damgalı."
+        },
+        {
+          "k": "deniz",
+          "m": "Bu sefer Kâzım değil. \"No such file\" yazmıyor. Gümrükten geçmiş.",
+          "d": "dusunceli"
+        },
+        {
+          "k": "anlatici",
+          "m": "Fişin altında küçük, sarı bir not daha var: `warning: implicit declaration of function 'prinf'`. Deniz önce kırmızı damgaya bakıyor; sarıya sonra dönecek."
+        },
+        {
+          "k": "bayt",
+          "m": "Kimin el yazısı peki?",
+          "d": "notr",
+          "bit": "00100100"
+        },
+        {
+          "k": "deniz",
+          "m": "\"expected ';'\"… Bir cümlenin noktası eksik der gibi.",
+          "d": "dusunceli"
+        }
+      ],
+      "kod": "$ gcc merhaba.c -o merhaba\nmerhaba.c: In function 'main':\nmerhaba.c:9:5: error: expected ',' or ';' before 'printf'\n    9 |     printf(SELAM);\n      |     ^~~~~~",
+      "secim": {
+        "soru": "Fişi kim yazmış olabilir? Nereye gidiyorsun?",
+        "secenekler": [
+          {
+            "m": "Gümrüğe, Kâzım'a.",
+            "tepki": [
+              {
+                "k": "kazim",
+                "m": "(başını kaldırmadan) Benim damgam değil hanımefendi. Ben dilbilgisine karışmam. Bir üst kat.",
+                "d": "notr"
+              }
+            ],
+            "git": "b2-09"
+          },
+          {
+            "m": "Tercüme odasına. Dilbilgisi şikâyeti bir tercümanın işi.",
+            "tepki": [
+              {
+                "k": "bayt",
+                "m": "Bir üst kat. Doğru iz.",
+                "d": "sevinc",
+                "bit": "11111111"
+              }
+            ],
+            "git": "b2-09"
+          },
+          {
+            "m": "Rıhtıma, Rıza'ya.",
+            "tepki": [
+              {
+                "k": "bayt",
+                "m": "Rıza'nın fişlerinde \"undefined reference\" yazar. Bu daha önceki bir istasyonun cümlesi; dilbilgisiyle uğraşan biri.",
+                "d": "dusunceli",
+                "bit": "00000001"
+              }
+            ],
+            "git": "b2-09"
+          }
+        ]
+      },
+      "bulmaca": null,
+      "sonraki": "b2-09"
+    },
+    {
+      "id": "b2-09",
+      "yer": "tercume",
+      "baslik": "Tercüme odası · Eksik nokta",
+      "kitapRef": "1.3",
+      "satirlar": [
+        {
+          "k": "anlatici",
+          "m": "Yüksek tavanlı, kütüphane gibi bir oda. Duvarlarda sözlükler. Masanın bir yanında C metni, öbür yanında satır satır kısa, kesik komutlar. Kırmızı kalemi kulağının arkasında: **DİLEK**."
+        },
+        {
+          "k": "dilek",
+          "m": "Fişini ben yazdım. Otur.",
+          "d": "notr"
+        },
+        {
+          "k": "dilek",
+          "m": "Sekizinci satır. `int yas = 26` yazmışsın; sonunda noktalı virgül yok. C'de her deyim `;` ile biter.",
+          "d": "notr"
+        },
+        {
+          "k": "dilek",
+          "m": "Cümlenin bittiğini bilemedim. Bir sonraki kelimeye, `printf`'e gelince anladım ki bir şey eksik.",
+          "d": "dusunceli"
+        },
+        {
+          "k": "deniz",
+          "m": "Ama fiş dokuzuncu satırı gösteriyor.",
+          "d": "saskin"
+        },
+        {
+          "k": "dilek",
+          "m": "Çünkü fark ettiğim yer orası. Fişteki satır numarası nereden **bakmaya başlayacağını** söyler; hata bazen bir önceki satırdadır.",
+          "d": "notr"
+        },
+        {
+          "k": "deniz",
+          "m": "Yani: \"expected ;\" derleme aşamasından gelir. Satır numarasının bir üstüne de bakarım.",
+          "d": "sevinc"
+        }
+      ],
+      "kod": null,
+      "secim": null,
+      "bulmaca": null,
+      "sonraki": "b2-10"
+    },
+    {
+      "id": "b2-10",
+      "yer": "tercume",
+      "baslik": "Tercüme odası · C'den assembly'ye",
+      "kitapRef": "1.3",
+      "satirlar": [
+        {
+          "k": "anlatici",
+          "m": "Deniz düzeltir: `int yas = 26;`. Dilek kâğıdı alır; kaleminin her hareketinde masanın öbür yanına bir komut düşer."
+        },
+        {
+          "k": "dilek",
+          "m": "Ben **derleyiciyim** (compiler). Önişlenmiş C kodunu **assembly**'ye çeviririm: işlemcinin komutlarının insanın okuyabileceği yazımı.",
+          "d": "notr"
+        },
+        {
+          "k": "deniz",
+          "m": "`int yas = 26` artık \"dört bayta 26 yaz\" olmuş: `movl $26`.",
+          "d": "saskin"
+        },
+        {
+          "k": "deniz",
+          "m": "Dur. Ben `printf` yazdım, burada `puts` yazıyor.",
+          "d": "saskin"
+        },
+        {
+          "k": "dilek",
+          "m": "Senin `printf`'in yalnızca bir metin yazıp satır atlıyordu. Aynı işi yapan daha hafif bir kardeşi var: `puts`. Çevirmen kelimesi kelimesine çevirmez; anlamı korur.",
+          "d": "sevinc"
+        },
+        {
+          "k": "bayt",
+          "m": "Sana söylemiyor ama bunu yaptığı için gizlice gurur duyuyor.",
+          "d": "sevinc",
+          "bit": "00100100"
+        },
+        {
+          "k": "dilek",
+          "m": "Bu x86-64 için bir çeviri. Senin Mac'inin işlemcisi ARM ailesinden; orada komut adları farklı görünür. Mac'te `gcc` yazınca çoğu zaman aslında clang çalışır, fişlerin kelimeleri biraz değişir. Ama istasyonlar ve sıra aynıdır.",
+          "d": "notr"
+        },
+        {
+          "k": "deniz",
+          "m": "Yani: derleme ikinci aşama. C kodu assembly'ye çevrilir; unutulan `;` gibi sözdizimi hataları burada yakalanır.",
+          "d": "sevinc"
+        }
+      ],
+      "kod": "$ gcc -S merhaba.c\nmain:\n\tpushq\t%rbp\n\tmovq\t%rsp, %rbp\n\tsubq\t$16, %rsp         # yerel değişkenlere yer aç\n\tmovl\t$26, -4(%rbp)     # int yas = 26 → 4 bayta 26 yaz\n\tleaq\t.LC0(%rip), %rax  # \"Merhaba, Makine!\" metninin adresi\n\tmovq\t%rax, %rdi\n\tcall\tputs@PLT          # printf(SELAM) → puts oldu\n\tmovl\t-4(%rbp), %eax    # yas kutusunu oku\n\t…\n\tcall\tprintf@PLT\n\tmovl\t$0, %eax          # return 0\n\tleave\n\tret",
+      "secim": null,
+      "bulmaca": null,
+      "sonraki": "b2-11"
+    },
+    {
+      "id": "b2-11",
+      "yer": "dokumhane",
+      "baslik": "Dökümhane · Sıcak baytlar",
+      "kitapRef": "1.3",
+      "satirlar": [
+        {
+          "k": "anlatici",
+          "m": "Turuncu bir sıcaklık. Assembly satırları bir bantla gelir, kalıplara dökülür; kalıplardan parlak baytlar çıkar. Kimse konuşmaz: ocak uğultusu, metal sesi, soğuyan metalin çıtırtısı."
+        },
+        {
+          "k": "bayt",
+          "m": "Burası… benim gibilerin doğduğu yer.",
+          "d": "sevinc",
+          "bit": "11111111"
+        },
+        {
+          "k": "deniz",
+          "m": "Kim çalışıyor burada? Kimseyi göremiyorum.",
+          "d": "saskin"
+        },
+        {
+          "k": "bayt",
+          "m": "**Birleştirici** (assembler). Konuşmaz, döker. Assembly'deki her komutun makine kodunda bir karşılığı var; onları 0 ve 1'lere döker: **makine kodu** (machine code).",
+          "d": "notr",
+          "bit": "01010101"
+        },
+        {
+          "k": "bayt",
+          "m": "Sonuç bir **nesne dosyası** (object file): `merhaba.o`.",
+          "d": "notr",
+          "bit": "01010101"
+        },
+        {
+          "k": "deniz",
+          "m": "`c7 45 fc 1a 00 00 00`. Bu \"yas kutusuna 26 yaz\" mı?",
+          "d": "dusunceli"
+        },
+        {
+          "k": "bayt",
+          "m": "Ta kendisi. Bunlar onaltılık (hexadecimal) yazılmış, her çift bir bayt. `1a` onaltılıkta 26. Onaltılık ileriki bir konu; ama baytın kendisini şimdi görebilirsin. Benim lambalarımda.",
+          "d": "sevinc",
+          "bit": "00001111"
+        }
+      ],
+      "kod": "$ gcc -c merhaba.c\n$ objdump -d merhaba.o\n0000000000000000 <main>:\n   4:  55                     push   %rbp\n   5:  48 89 e5               mov    %rsp,%rbp\n   8:  48 83 ec 10            sub    $0x10,%rsp\n   c:  c7 45 fc 1a 00 00 00   movl   $0x1a,-0x4(%rbp)   ← 1a = 26\n  1d:  e8 00 00 00 00         call   …   ← puts'un adresi: boş\n  36:  e8 00 00 00 00         call   …   ← printf'in adresi: boş\n  41:  c3                     ret",
+      "secim": null,
+      "bulmaca": {
+        "tur": "bit",
+        "soru": "Dökümhaneden yeni çıkan bayt hâlâ sıcak. Bayt lambalarını onun değerine ayarlamak istiyor: Deniz'in yaşı, **26**. Lambaları yak.",
+        "ipucu": "Sağdan değerler 1, 2, 4, 8, 16…; toplamı 26 yapan lambaları bul.",
+        "aciklama": "16 + 8 + 2 = 26, yani 00011010. Dökümhanedeki `1a` baytı bellekte tam olarak bu sekiz bittir. Kaynak koddaki 26 artık işlemcinin okuyacağı bir bayt.",
+        "baslangic": "00000000",
+        "hedef": "00011010",
+        "basari": [
+          {
+            "k": "bayt",
+            "m": "Mektubundaki 26, artık benim gibi bir bayt.",
+            "d": "sevinc",
+            "bit": "00011010"
+          }
+        ],
+        "kitapRef": "1.3"
+      },
+      "sonraki": "b2-12"
+    },
+    {
+      "id": "b2-12",
+      "yer": "dokumhane",
+      "baslik": "Dökümhane · Boş adresler",
+      "kitapRef": "1.3",
+      "satirlar": [
+        {
+          "k": "deniz",
+          "m": "Peki şu `00 00 00 00`'lar? `call` satırlarının yanında.",
+          "d": "dusunceli"
+        },
+        {
+          "k": "bayt",
+          "m": "Dökümhanenin bilmediği şey. Mektubun \"`printf`'i çağır\" diyor, ama `printf`'in kendisi senin mektubunda yok.",
+          "d": "notr",
+          "bit": "00000000"
+        },
+        {
+          "k": "bayt",
+          "m": "Nerede olduğunu kimse buraya söylemedi. Adresin yerine sıfır döküp bir etiket asıyorlar: \"Sonra doldurulacak.\"",
+          "d": "notr",
+          "bit": "00000000"
+        },
+        {
+          "k": "anlatici",
+          "m": "Bandın sonundaki etiket listesinde iki harf: **T** \"burada tanımlı\", **U** \"tanımsız, başka yerden gelecek\"."
+        },
+        {
+          "k": "deniz",
+          "m": "Yani: birleştirme üçüncü aşama. Assembly makine koduna, 0 ve 1'lere dökülür; sonuç `.o` uzantılı nesne dosyası. Ama `printf` gibi hazır fonksiyonların adresi hâlâ boş.",
+          "d": "sevinc"
+        }
+      ],
+      "kod": "$ nm merhaba.o\n0000000000000000 T main     ← T: burada tanımlı\n                 U printf   ← U: tanımsız, başka yerden gelecek\n                 U puts",
+      "secim": null,
+      "bulmaca": null,
+      "sonraki": "b2-13"
+    },
+    {
+      "id": "b2-13",
+      "yer": "rihtim",
+      "baslik": "Rıhtım · Raflarda olmayan parça",
+      "kitapRef": "1.3",
+      "satirlar": [
+        {
+          "k": "anlatici",
+          "m": "Deniz mektubu bir kez daha atar ve peşinden koşar: gümrük, tercüme odası, dökümhane. Rıhtımda üçüncü fiş önüne düşer; fişe sarı bir not iğnelenmiş."
+        },
+        {
+          "k": "anlatici",
+          "m": "Dev bir vincin dibinde kolları kirli, iri bir adam: **RIZA**. Arkasında numaralı çekmeceler: `printf`, `puts`, `strlen`… Tabela: **C KÜTÜPHANESİ (libc)**."
+        },
+        {
+          "k": "riza",
+          "m": "Ha, sen misin \"prinf\" diye birini arayan? Kızım, bütün rafları üç kere taradım. Öyle bir parça yok.",
+          "d": "notr"
+        },
+        {
+          "k": "deniz",
+          "m": "`prinf`. Bir `t` eksik.",
+          "d": "saskin"
+        },
+        {
+          "k": "riza",
+          "m": "Ben **bağlayıcıyım** (linker). Dökümhaneden gelen dosyadaki boş adresleri kütüphanedeki gerçek parçalarla doldururum.",
+          "d": "notr"
+        },
+        {
+          "k": "riza",
+          "m": "Bulamazsam fişe **undefined reference** yazarım, yani **tanımsız başvuru**: \"Bu ada başvurmuşsun ama tanımı hiçbir yerde yok.\"",
+          "d": "notr"
+        },
+        {
+          "k": "deniz",
+          "m": "`ld` ne peki? `collect2` ne?",
+          "d": "dusunceli"
+        },
+        {
+          "k": "riza",
+          "m": "`collect2` beni çağıran ustabaşı. `ld` benim. Fişin sonunda `ld returned 1` görürsen imza benimdir.",
+          "d": "sevinc"
+        }
+      ],
+      "kod": "$ gcc merhaba.c -o merhaba\nmerhaba.c:10:5: warning: implicit declaration of function 'prinf'; did you mean 'printf'?\n/usr/bin/ld: /tmp/ccUJzmfE.o: in function `main':\nmerhaba.c:(.text+0x37): undefined reference to `prinf'\ncollect2: error: ld returned 1 exit status",
+      "secim": null,
+      "bulmaca": null,
+      "sonraki": "b2-14"
+    },
+    {
+      "id": "b2-14",
+      "yer": "rihtim",
+      "baslik": "Rıhtım · Sarı not",
+      "kitapRef": "1.3",
+      "satirlar": [
+        {
+          "k": "bayt",
+          "m": "Peki bu sarı not? \"warning\", \"did you mean 'printf'?\"",
+          "d": "dusunceli",
+          "bit": "00011000"
+        },
+        {
+          "k": "deniz",
+          "m": "Bu Dilek'in kalemi. O daha üst katta fark etmiş: \"Böyle bir fonksiyonu tanımıyorum, `printf` mi demek istedin?\" Ama durdurmamış, geçirmiş.",
+          "d": "dusunceli"
+        },
+        {
+          "k": "riza",
+          "m": "Geçirmiş, ben de çakıldım. Not okunsaydı hiç uğraşmayacaktım.",
+          "d": "notr"
+        },
+        {
+          "k": "anlatici",
+          "m": "Deniz düzeltir. Rıza `printf` ve `puts` çekmecelerini açar, parçaları `00 00 00 00` boşluklarına yerleştirir. Vinç sandığı kaldırır."
+        },
+        {
+          "k": "riza",
+          "m": "Al bakalım. **Çalıştırılabilir dosya** (executable). Artık kendi başına yürür.",
+          "d": "sevinc"
+        },
+        {
+          "k": "deniz",
+          "m": "Yani: bağlama son aşama. Nesne dosyam, `printf` gibi hazır fonksiyonların bulunduğu kütüphanelerle birleşir ve çalıştırılabilir dosya olur.",
+          "d": "sevinc"
+        }
+      ],
+      "kod": "#include <stdio.h>\n\n#define SELAM \"Merhaba, Makine!\\n\"\n\n/* Ekrana bir selam yazar */\nint main(void)\n{\n    int yas = 26;               // 4 baytlık kutu\n    printf(SELAM);\n    printf(\"%d\\n\", yas);\n    return 0;                   // işletim sistemine: başarı\n}",
+      "secim": null,
+      "bulmaca": {
+        "tur": "eslestir",
+        "soru": "Rıza'nın masasında dört iz ve dört istasyon var. Her izi bırakan istasyonla eşleştir.",
+        "ipucu": "Her istasyonun fişte kullandığı kelimeler farklı: dosya, dilbilgisi, adres.",
+        "aciklama": "\"No such file\" önişlemeden, \"expected ;\" derlemeden, \"undefined reference\" bağlamadan gelir. Nesne dosyası (.o) birleştirmenin ürünüdür. Hangi aşamada olduğunu bilirsen hatayı nerede arayacağını da bilirsin.",
+        "ciftler": [
+          [
+            "`fatal error: stdoi.h: No such file or directory`",
+            "Gümrük · Kâzım (önişleme)"
+          ],
+          [
+            "`error: expected ',' or ';' before 'printf'`",
+            "Tercüme odası · Dilek (derleme)"
+          ],
+          [
+            "Assembly'den dökülmüş 0 ve 1'ler: `merhaba.o`",
+            "Dökümhane (birleştirme)"
+          ],
+          [
+            "`undefined reference to 'prinf'`",
+            "Rıhtım · Rıza (bağlama)"
+          ]
+        ],
+        "basari": [
+          {
+            "k": "riza",
+            "m": "Fiş okumayı benden iyi biliyorsun artık.",
+            "d": "sevinc"
+          },
+          {
+            "k": "bayt",
+            "m": "Fişin dili, onu yazan istasyonun dili.",
+            "d": "sevinc",
+            "bit": "11111111"
+          }
+        ],
+        "kitapRef": "1.3"
+      },
+      "sonraki": "b2-15"
+    },
+    {
+      "id": "b2-15",
+      "yer": "tercume",
+      "baslik": "Tercüme odası · Bekçi defteri",
+      "kitapRef": "1.4",
+      "satirlar": [
+        {
+          "k": "anlatici",
+          "m": "Tercüme odasının arka duvarında kocaman bir mantar pano: yüzlerce sarı not, çoğu katlı, kapalı. Üstünde tabela: **BEKÇİ DEFTERİ**."
+        },
+        {
+          "k": "deniz",
+          "m": "Neden beni durdurmadın? Notu yazmışsın ama mektubu geçirmişsin.",
+          "d": "dusunceli"
+        },
+        {
+          "k": "dilek",
+          "m": "İki tür fiş yazarım. Kırmızı: **hata** (error). Programı üretemem; düzeltmeden ilerleyemezsin.",
+          "d": "notr"
+        },
+        {
+          "k": "dilek",
+          "m": "Sarı: **uyarı** (warning). Programı üretirim, ama sana \"bu büyük ihtimalle yanlış\" derim.",
+          "d": "notr"
+        },
+        {
+          "k": "dilek",
+          "m": "C seni korumaz, söylediğini yaparım. Ama uyarılarımı **hata gibi ciddiye al**. Birçok tanımsız davranış önce bir uyarı olarak başlar.",
+          "d": "dusunceli"
+        },
+        {
+          "k": "deniz",
+          "m": "Peki katlı olanlar?",
+          "d": "dusunceli"
+        },
+        {
+          "k": "dilek",
+          "m": "Bu limanın bekçisiyim de. Her şüpheli şeyi deftere yazarım; ama sen istemezsen çoğunu sesli okumam.",
+          "d": "notr"
+        },
+        {
+          "k": "bayt",
+          "m": "Fenerde söylemiştim. Notları istemen lazım.",
+          "d": "sevinc",
+          "bit": "01010101"
+        },
+        {
+          "k": "dilek",
+          "m": "Derlerken iki bayrak ekle: `-Wall -Wextra`. Adı \"all\" ama tek başına hepsi değil; `-Wextra` üstüne daha fazlasını ekler. İkisi birlikte bekçi defterinin çoğunu masaya döker.",
+          "d": "notr"
+        }
+      ],
+      "kod": null,
+      "secim": null,
+      "bulmaca": null,
+      "sonraki": "b2-16"
+    },
+    {
+      "id": "b2-16",
+      "yer": "tercume",
+      "baslik": "Tercüme odası · Sis'in ilk izi",
+      "kitapRef": "1.4",
+      "satirlar": [
+        {
+          "k": "anlatici",
+          "m": "Deniz cebinden fenerdeki eski dosyasını, `puan.c`'nin ilk halini çıkarır. `int puan;` ve hemen altında `printf`."
+        },
+        {
+          "k": "deniz",
+          "m": "Bunu dün gece bayraksız derlemiştim. Tek kelime etmemiştin.",
+          "d": "dusunceli"
+        },
+        {
+          "k": "dilek",
+          "m": "Şimdi sor.",
+          "d": "notr"
+        },
+        {
+          "k": "anlatici",
+          "m": "Panodaki katlı notlardan biri kendiliğinden açılır. Üstünde aynı cümle, Dilek'in el yazısıyla. Ne zamandan beri orada asılı olduğu belli değil."
+        },
+        {
+          "k": "deniz",
+          "m": "\"puan ilklendirilmeden kullanılıyor.\" Sis'in ilk izi bir uyarıymış. Hep oradaymış.",
+          "d": "gergin"
+        },
+        {
+          "k": "dilek",
+          "m": "Ben hep yazarım. Okunup okunmamak senin elinde.",
+          "d": "dusunceli"
+        }
+      ],
+      "kod": "$ gcc -Wall -Wextra puan.c -o puan\npuan.c: In function 'main':\npuan.c:6:5: warning: 'puan' is used uninitialized [-Wuninitialized]\n    6 |     printf(\"%d\\n\", puan);\n      |     ^~~~~~~~~~~~~~~~~~~~\npuan.c:5:9: note: 'puan' was declared here\n    5 |     int puan;\n      |         ^~~~",
+      "secim": null,
+      "bulmaca": {
+        "tur": "coktan",
+        "soru": "Deniz bir dosyayı derliyor. Ekranda yalnız `warning:` ile başlayan bir mesaj var, `error:` yok. Ne olmuştur?",
+        "ipucu": "Sarı not mektubu durdurur mu?",
+        "aciklama": "Hata programın üretilmesini durdurur; uyarı durdurmaz ama bir şeyin büyük ihtimalle yanlış olduğunu söyler. C'de birçok UB uyarı olarak başlar; bu yüzden uyarılar hata gibi ciddiye alınır.",
+        "secenekler": [
+          "Program üretilmedi; uyarıyı düzeltmeden ilerleyemezsin",
+          "Program üretildi; ama derleyici \"bu büyük ihtimalle yanlış\" diyor, ciddiye almalısın",
+          "Program üretildi ve kesinlikle doğru çalışır; uyarılar süs",
+          "`-Wall` yazılınca uyarılar da programın üretilmesini engeller"
+        ],
+        "dogru": 1,
+        "yanlisTepki": {
+          "0": [
+            {
+              "k": "dilek",
+              "m": "Durduran benim kırmızı kalemim, hata. Sarı not mektubu geçirir.",
+              "d": "notr"
+            }
+          ],
+          "2": [
+            {
+              "k": "dilek",
+              "m": "Program üretildi, evet. Ama `puan` dosyan da üretilmişti ve Sis'e gidiyordu. Uyarı süs değil.",
+              "d": "dusunceli"
+            }
+          ],
+          "3": [
+            {
+              "k": "dilek",
+              "m": "`-Wall -Wextra` notları okutur, mektubu durdurmaz. Uyarılar yine uyarı olarak kalır.",
+              "d": "notr"
+            }
+          ]
+        },
+        "basari": [
+          {
+            "k": "deniz",
+            "m": "Yani: hata programı durdurur; uyarı durdurmaz ama \"büyük ihtimalle yanlış\" der. `-Wall -Wextra` ile uyarıları açarım ve hepsini ciddiye alırım.",
+            "d": "sevinc"
+          }
+        ],
+        "kitapRef": "1.4"
+      },
+      "sonraki": "b2-17"
+    },
+    {
+      "id": "b2-17",
+      "yer": "islemci",
+      "baslik": "Saat · Mektup yürüyor",
+      "kitapRef": "1.3",
+      "satirlar": [
+        {
+          "k": "anlatici",
+          "m": "Gece. Vinç sandığı göğe uzanan dev bir kuleye taşıyor: **SAAT**."
+        },
+        {
+          "k": "saat",
+          "m": "Saat konuşmaz. Yaklaştıkça bir uğultu duyulur: adımlar o kadar hızlı ki tek bir notaya dönüşmüş. Yüzeyinde ışıklar sıra sıra, dalga gibi yanıp söner."
+        },
+        {
+          "k": "bayt",
+          "m": "İşlemci. Saniyede milyarlarca adım atar. Dökümhanede dökülen baytları birer birer uygular.",
+          "d": "notr",
+          "bit": "00111100"
+        },
+        {
+          "k": "deniz",
+          "m": "Tanışabilir miyiz?",
+          "d": "dusunceli"
+        },
+        {
+          "k": "bayt",
+          "m": "O konuşmaz. Yalnız komut alır. Ama selamını iletir.",
+          "d": "sevinc",
+          "bit": "00111100"
+        },
+        {
+          "k": "anlatici",
+          "m": "Kulenin dibinde yüksek bir kemer kapı. Yanında, gölgede, uzun paltolu bir figür. Sandık içeri alınır."
+        },
+        {
+          "k": "saat",
+          "m": "Saat'in ışıkları bir an sabit kalır. Ekranda iki satır belirir: `Merhaba, Makine!` ve `26`."
+        },
+        {
+          "k": "kapi",
+          "m": "Durum kodu: sıfır. Teslim alındı.",
+          "d": "notr"
+        },
+        {
+          "k": "deniz",
+          "m": "Sıfır… `return 0`. Mektubun sonunda yazdığım şey.",
+          "d": "saskin"
+        },
+        {
+          "k": "bayt",
+          "m": "Başarı. İşletim sistemi programını açtı, kapattı ve sonucu teslim aldı.",
+          "d": "sevinc",
+          "bit": "11111111"
+        }
+      ],
+      "kod": "$ ./merhaba\nMerhaba, Makine!\n26\n$ echo $?\n0",
+      "secim": null,
+      "bulmaca": null,
+      "sonraki": "b2-18"
+    },
+    {
+      "id": "b2-18",
+      "yer": "deniz-oda",
+      "baslik": "Kesme · Deniz'in odası",
+      "kitapRef": "1.3",
+      "satirlar": [
+        {
+          "k": "anlatici",
+          "m": "Boş oda. Ekranda, terminalde iki satır: `Merhaba, Makine!` ve `26`."
+        },
+        {
+          "k": "anlatici",
+          "m": "Koridordan bir ayak sesi yaklaşır. Kapı aralanır; içeri bir ışık şeridi düşer."
+        },
+        {
+          "k": "anlatici",
+          "m": "Kimse görünmez. Kapı yavaşça kapanır."
+        },
+        {
+          "k": "anlatici",
+          "m": "Ekranın köşesinde sekiz küçük lamba bir an yanar: `00011010`."
+        }
+      ],
+      "kod": null,
+      "secim": null,
+      "bulmaca": null,
+      "sonraki": "b2-19"
+    },
+    {
+      "id": "b2-19",
+      "yer": "liman",
+      "baslik": "Liman · Gece, geç",
+      "kitapRef": "1.3",
+      "satirlar": [
+        {
+          "k": "anlatici",
+          "m": "Deniz posta kutusunun dibinde oturuyor. Defterine üç fişi yan yana yapıştırır; her birinin altına istasyonun adını yazar. Kenara **?** koymaz."
+        },
+        {
+          "k": "deniz",
+          "m": "Annemler gördü mü sence?",
+          "d": "dusunceli"
+        },
+        {
+          "k": "bayt",
+          "m": "Bir ışık yandı. Bir kapı açıldı. Bence biri baktı.",
+          "d": "sevinc",
+          "bit": "00011010"
+        },
+        {
+          "k": "anlatici",
+          "m": "Kapının yönünden sesler: iki kişi aynı anda \"Main benim.\" diyor. Sonra bir üçüncü ses, kibar ve tok: \"Hayır. Main benim.\" Nedense o \"M\" büyük harfle duyuluyor."
+        },
+        {
+          "k": "deniz",
+          "m": "Kapıda bir sorun var.",
+          "d": "gergin"
+        },
+        {
+          "k": "bayt",
+          "m": "Kapıda her zaman bir sorun vardır.",
+          "d": "dusunceli",
+          "bit": "10000001"
+        }
+      ],
+      "kod": null,
+      "secim": null,
+      "bulmaca": {
+        "tur": "sirala",
+        "soru": "Gitmeden önce defterine mektubun yolculuğunu baştan sona yaz. Aşamaları sıraya diz.",
+        "ipucu": "Her istasyon bir öncekinin çıktısını alır: önce `#` satırları, en son kütüphaneler.",
+        "aciklama": "Kaynak kod → önişleme → derleme → birleştirme → bağlama → çalıştırılabilir dosya. Her istasyon bir öncekinin çıktısını işler; bu yüzden ilk hata mektubu orada durdurur ve sonraki istasyonlar onu hiç görmez.",
+        "ogeler": [
+          "Kaynak kod (merhaba.c)",
+          "Önişleme (gümrük)",
+          "Derleme (tercüme odası)",
+          "Birleştirme (dökümhane, .o)",
+          "Bağlama (rıhtım, kütüphaneler)",
+          "Çalıştırılabilir dosya (./merhaba)"
+        ],
+        "basari": [
+          {
+            "k": "deniz",
+            "m": "Üç kere geri döndü, çünkü her seferinde bir sonraki istasyona kadar gidebildi.",
+            "d": "dusunceli"
+          },
+          {
+            "k": "bayt",
+            "m": "Ve dördüncüde eve ulaştı.",
+            "d": "sevinc",
+            "bit": "11111111"
+          }
+        ],
+        "kitapRef": "1.3"
+      },
+      "sonraki": null
+    }
+  ],
+  "akilda": [
+    "C derlenen bir dildir: kaynak kod → önişleme → derleme → birleştirme → bağlama → çalıştırılabilir dosya.",
+    "`#` satırları derleyiciden önce, önişlemci tarafından işlenir: `#include` dosyayı kopyalar, `#define` adı değeriyle değiştirir, yorumlar silinir.",
+    "Hata mesajı aşamasını söyler: \"No such file\" önişlemeden, \"expected ;\" derlemeden, \"undefined reference\" bağlamadan gelir.",
+    "Hata programın üretilmesini durdurur; uyarı durdurmaz ama \"bu büyük ihtimalle yanlış\" der.",
+    "Uyarıları her zaman aç (`-Wall -Wextra`) ve hata gibi ciddiye al: birçok UB önce bir uyarı olarak görünür."
+  ],
+  "fragman": "Main Kapısı'nda iki kişi aynı iddiada: \"Programın başladığı yer benim.\" Bir üçüncüsü adını büyük harfle yazmış. Kapı Görevlisi'nin elindeki kart 0 mı, 1 mi? Bölüm 3 · Kapıdaki Yabancı."
+}

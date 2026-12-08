@@ -1,0 +1,1060 @@
+{
+ "no": 3,
+ "ad": "The Stranger at the Gate",
+ "kitap": [
+  "2.1",
+  "2.2",
+  "2.3",
+  "2.4",
+  "2.5",
+  "2.6",
+  "2.7"
+ ],
+ "ozet": "Your program reaches the Main Gate, but there's one too many people at the gate saying \"I'm main\". Whom will the Gatekeeper let in, and what does the number the program leaves with him tell us?",
+ "baslangic": "b3-01",
+ "sahneler": [
+  {
+   "id": "b3-01",
+   "yer": "main-kapisi",
+   "baslik": "Cold open · Two mains at the gate",
+   "kitapRef": "2.1",
+   "satirlar": [
+    {
+     "k": "anlatici",
+     "m": "Where the docks end, a stone arch. On top, in iron letters, a single word: `main`. In front of the gate, holding a thick ledger: the **Gatekeeper**."
+    },
+    {
+     "k": "anlatici",
+     "m": "On the dock side of the gate, Riza is holding two men in the same navy jacket by the arm. Both name badges say the same thing: `main`."
+    },
+    {
+     "k": "kapi",
+     "m": "When I open a program, I call one single person. If two people show up, whom do I call?",
+     "d": "dusunceli"
+    },
+    {
+     "k": "riza",
+     "m": "Both your papers are in order, that's exactly the problem. This program can't have two entrances.",
+     "d": "gergin"
+    },
+    {
+     "k": "deniz",
+     "m": "Who are they? Twins?",
+     "d": "saskin"
+    },
+    {
+     "k": "bayt",
+     "m": "Not twins. Two separate `main`s from two separate files: one from `a.c`, the other from `b.c`.",
+     "d": "gergin",
+     "bit": "10101010"
+    }
+   ],
+   "kod": "/usr/bin/ld: /tmp/ccrBrgvv.o: in function `main':\nb.c:(.text+0x0): multiple definition of `main'; /tmp/cc1FNh4Z.o:a.c:(.text+0x0): first defined here\ncollect2: error: ld returned 1 exit status",
+   "secim": null,
+   "bulmaca": null,
+   "sonraki": "b3-02"
+  },
+  {
+   "id": "b3-02",
+   "yer": "main-kapisi",
+   "baslik": "Cold open · The capital-letter stranger",
+   "kitapRef": "2.7",
+   "satirlar": [
+    {
+     "k": "anlatici",
+     "m": "A third shadow appears on the dock side. His badge says, with a capital letter: `Main`. He politely takes off his hat."
+    },
+    {
+     "k": "deniz",
+     "m": "Another one?",
+     "d": "saskin"
+    },
+    {
+     "k": "kapi",
+     "m": "He said good evening. He seems to think I'll open the gate for him.",
+     "d": "notr"
+    },
+    {
+     "k": "anlatici",
+     "m": "The Gatekeeper lowers his glasses. He looks at a single letter for a long time."
+    },
+    {
+     "k": "anlatici",
+     "m": "Title sequence: on a black screen a cursor types four letters, `main`. C: THE MACHINE'S LANGUAGE — Episode 3: The Stranger at the Gate."
+    }
+   ],
+   "kod": null,
+   "secim": null,
+   "bulmaca": null,
+   "sonraki": "b3-03"
+  },
+  {
+   "id": "b3-03",
+   "yer": "arsiv",
+   "baslik": "Archive · A program's last word",
+   "kitapRef": "2.2",
+   "satirlar": [
+    {
+     "k": "arsivci",
+     "m": "The early 1970s, Bell Laboratories. UNIX is growing; in the summer of 1973 its kernel is largely rewritten in C."
+    },
+    {
+     "k": "arsivci",
+     "m": "In UNIX, every program leaves a small number behind when it ends: the **exit status**. The shell, which runs commands, looks at this number."
+    },
+    {
+     "k": "arsivci",
+     "m": "The tradition is this: 0 means \"no problem\"; any number other than zero means \"something happened\"."
+    },
+    {
+     "k": "arsivci",
+     "m": "In 1978, Kernighan and Ritchie's book *The C Programming Language* comes out. Its first program prints \"hello, world\"; in those years `main` could be written without `int` in front and without a `return` at the end."
+    }
+   ],
+   "kod": null,
+   "secim": null,
+   "bulmaca": null,
+   "sonraki": "b3-04"
+  },
+  {
+   "id": "b3-04",
+   "yer": "arsiv",
+   "baslik": "Archive · The lock is new",
+   "kitapRef": "2.6",
+   "satirlar": [
+    {
+     "k": "arsivci",
+     "m": "In 1989 ANSI, and in 1990 ISO, standardize C. C99, in 1999, ends declarations without a type; and it adds a privilege for `main` alone: if no `return` is written, `return 0;` is assumed."
+    },
+    {
+     "k": "arsivci",
+     "m": "In B, C's ancestor, comments opened with `/*` and closed with `*/`. C took this over as it was."
+    },
+    {
+     "k": "arsivci",
+     "m": "In BCPL, B's ancestor, there was a `//` comment that ran to the end of the line. C++ brought it back; and C officially accepted it with C99."
+    },
+    {
+     "k": "arsivci",
+     "m": "So some of the rules you'll see tonight date from the 1970s, and some from 1999. The gate is old. The lock is new."
+    }
+   ],
+   "kod": null,
+   "secim": null,
+   "bulmaca": null,
+   "sonraki": "b3-05"
+  },
+  {
+   "id": "b3-05",
+   "yer": "main-kapisi",
+   "baslik": "Act 1 · One gate, one key",
+   "kitapRef": "2.1",
+   "satirlar": [
+    {
+     "k": "deniz",
+     "m": "They're both written correctly, both are `int main(void)`. What's the problem?",
+     "d": "dusunceli"
+    },
+    {
+     "k": "kapi",
+     "m": "When I run a program, the first thing I do is call `main`. It is the program's **entry point**, and every program has exactly one.",
+     "d": "notr"
+    },
+    {
+     "k": "bayt",
+     "m": "When the Gatekeeper asks \"who takes the first step?\", he needs to hear one answer.",
+     "d": "notr",
+     "bit": "00000001"
+    },
+    {
+     "k": "riza",
+     "m": "Dilek translated each file separately; both are clean on their own. I'm the first one who put the two side by side. When the same name turned up twice, I stopped.",
+     "d": "notr"
+    }
+   ],
+   "kod": null,
+   "secim": null,
+   "bulmaca": {
+    "tur": "coktan",
+    "kitapRef": "2.1",
+    "soru": "Which station caught this fight between two `main`s?",
+    "secenekler": [
+     "Kazim (preprocessing)",
+     "Dilek (compilation)",
+     "Riza (linking)",
+     "The Gatekeeper (at run time)"
+    ],
+    "dogru": 2,
+    "ipucu": "Who says the sentence \"multiple definition\"? Does the error appear while the pieces are being joined, or while a single file is being translated?",
+    "aciklama": "Each `.c` file is compiled separately and is valid on its own. The clash between two `main`s only shows up when the pieces are joined, during linking. Since the program is never created, it can't even reach the Gatekeeper.",
+    "yanlisTepki": {
+     "0": [
+      {
+       "k": "kazim",
+       "m": "I open packages and throw out notes. I don't count how many of anyone there are.",
+       "d": "notr"
+      }
+     ],
+     "1": [
+      {
+       "k": "dilek",
+       "m": "I read each file separately; both were flawless on their own. The problem came up when they were put side by side.",
+       "d": "dusunceli"
+      }
+     ],
+     "3": [
+      {
+       "k": "bayt",
+       "m": "A reasonable thought; but the file was never produced, so how could it reach the gate?",
+       "d": "dusunceli",
+       "bit": "00000001"
+      }
+     ]
+    },
+    "basari": [
+     {
+      "k": "deniz",
+      "m": "So: one program, one `main`. If there are two, the linker can't choose the start and the program is never created.",
+      "d": "sevinc"
+     },
+     {
+      "k": "anlatici",
+      "m": "The two `main`s fade into the fog and vanish."
+     }
+    ]
+   },
+   "sonraki": "b3-06"
+  },
+  {
+   "id": "b3-06",
+   "yer": "main-kapisi",
+   "baslik": "Act 1 · A name not on the list",
+   "kitapRef": "2.7",
+   "satirlar": [
+    {
+     "k": "anlatici",
+     "m": "The polite stranger, `Main`, is still waiting. The Gatekeeper flips through his list."
+    },
+    {
+     "k": "kapi",
+     "m": "You may be the only one. But your name isn't on the list.",
+     "d": "notr"
+    },
+    {
+     "k": "deniz",
+     "m": "His name is Main, the list says main. Isn't that the same word?",
+     "d": "saskin"
+    },
+    {
+     "k": "bayt",
+     "m": "Same to you. Not to C. C is **case-sensitive**: `main` and `Main`, `printf` and `Printf` are different names.",
+     "d": "notr",
+     "bit": "00000001"
+    },
+    {
+     "k": "deniz",
+     "m": "What's \"In function `_start`\"? Who's `_start`?",
+     "d": "dusunceli"
+    },
+    {
+     "k": "kapi",
+     "m": "A detail from a later topic: when I open a program, a small piece of startup code called `_start` runs first, and it calls `main`. The linker couldn't find anyone named `main`.",
+     "d": "notr"
+    },
+    {
+     "k": "riza",
+     "m": "\"undefined reference\" is my sentence. Means I couldn't find it. Dilek didn't say a thing, because writing a function called `Main` is allowed.",
+     "d": "notr"
+    }
+   ],
+   "kod": "#include <stdio.h>\n\nint Main(void)\n{\n    printf(\"Open the gate.\\n\");\n    return 0;\n}\n\n/usr/bin/ld: /usr/lib/gcc/x86_64-linux-gnu/13/../../../x86_64-linux-gnu/Scrt1.o: in function `_start':\n(.text+0x1b): undefined reference to `main'\ncollect2: error: ld returned 1 exit status",
+   "secim": null,
+   "bulmaca": {
+    "tur": "hata",
+    "kitapRef": "2.7",
+    "soru": "In the file on Riza's scroll, which line is the problem?",
+    "kod": "#include <stdio.h>\n\nint Main(void)\n{\n    printf(\"Open the gate.\\n\");\n    return 0;\n}",
+    "hataSatiri": 3,
+    "secenekler": [
+     "`Main` is written with a capital letter; since C is case-sensitive, this isn't `main`, and the program has no `main`.",
+     "It should have been `void` instead of `int`; `main` doesn't return a value.",
+     "`printf` needs `<stdlib.h>`.",
+     "`return 0;` reports failure; that's why the gate didn't open."
+    ],
+    "dogru": 0,
+    "ipucu": "Compare the name on the Gatekeeper's list with the name in this file, letter by letter.",
+    "aciklama": "The `Main` on line 3 is not `main`; C is case-sensitive. The compiler treats it as an ordinary function. Because the program has no `main` as its starting point, the linker says \"undefined reference to `main`\". Keywords and standard functions are always lowercase.",
+    "basari": [
+     {
+      "k": "deniz",
+      "m": "So: C reads letters one by one. `Main` is someone else.",
+      "d": "sevinc"
+     },
+     {
+      "k": "anlatici",
+      "m": "`Main` puts his hat back on and walks into the fog."
+     }
+    ]
+   },
+   "sonraki": "b3-07"
+  },
+  {
+   "id": "b3-07",
+   "yer": "main-kapisi",
+   "baslik": "Act 1 · The gate form",
+   "kitapRef": "2.1",
+   "satirlar": [
+    {
+     "k": "kapi",
+     "m": "`int main(void)`. Three boxes: on the way out you'll leave an integer (`int`), your name is `main`, and you're bringing nothing with you (`void`).",
+     "d": "notr"
+    },
+    {
+     "k": "deniz",
+     "m": "In the examples I see, it's always `int main()`. Don't empty parentheses mean \"nothing\" too?",
+     "d": "dusunceli"
+    },
+    {
+     "k": "bayt",
+     "m": "Up to C17, empty parentheses mean \"**unspecified**\". The form was left blank; nobody checks it.",
+     "d": "notr",
+     "bit": "00001111"
+    },
+    {
+     "k": "anlatici",
+     "m": "Byte's demonstration: `greet` is written with empty parentheses, but three values are handed to it. `gcc -std=c17 -Wall -Wextra`: no error, no warning."
+    },
+    {
+     "k": "bayt",
+     "m": "The standard doesn't say what a call like this, with the wrong number of parameters, will do.",
+     "d": "gergin",
+     "bit": "00011000"
+    },
+    {
+     "k": "sis",
+     "m": "Outside the window, the Fog creeps a finger's width closer to the shore. It waits."
+    },
+    {
+     "k": "bayt",
+     "m": "Write `int greet(void)` and Dilek stops it right away: \"too many arguments to function 'greet'\". `(void)` means \"no parameters at all\"; checking becomes possible.",
+     "d": "sevinc",
+     "bit": "11110000"
+    }
+   ],
+   "kod": "#include <stdio.h>\n\nint greet()\n{\n    return 7;\n}\n\nint main(void)\n{\n    printf(\"%d\\n\", greet(1, 2, 3));\n    return 0;\n}",
+   "secim": {
+    "soru": "What does Deniz want to ask?",
+    "secenekler": [
+     {
+      "m": "Is it the same in C23?",
+      "tepki": [
+       {
+        "k": "bayt",
+        "m": "From C23 on, `()` and `(void)` mean the same thing. But you're learning C17; `(void)` is more correct.",
+        "d": "notr",
+        "bit": "00001111"
+       }
+      ]
+     },
+     {
+      "m": "So `main` never takes anything from outside?",
+      "tepki": [
+       {
+        "k": "kapi",
+        "m": "It can: `int main(int argc, char *argv[])`. It takes information from the command line. Those stars are pointers; I'll explain when you get to them.",
+        "d": "notr"
+       }
+      ]
+     },
+     {
+      "m": "What's underneath? Why doesn't it check?",
+      "tepki": [
+       {
+        "k": "bayt",
+        "m": "Empty parentheses are a door left over from old C: \"I'm not saying what it takes.\" Dilek can't check what isn't said.",
+        "d": "dusunceli",
+        "bit": "00011000"
+       }
+      ]
+     }
+    ]
+   },
+   "bulmaca": null,
+   "sonraki": "b3-08"
+  },
+  {
+   "id": "b3-08",
+   "yer": "islemci",
+   "baslik": "Act 2 · The gate opens",
+   "kitapRef": "2.2",
+   "satirlar": [
+    {
+     "k": "anlatici",
+     "m": "The Gatekeeper breaks the seal. Behind the arch, a giant hall: **Clock**. The Gatekeeper says a name: \"main\"."
+    },
+    {
+     "k": "saat",
+     "m": "The light in his chest speeds up; the hall fills with billions of tiny clicks per second."
+    },
+    {
+     "k": "anlatici",
+     "m": "Writing falls onto the wall: `Through the gate.` Then the `return 0;` line turns into a bright token and drops into the Gatekeeper's box. Click."
+    },
+    {
+     "k": "kapi",
+     "m": "`gate`. Status: 0.",
+     "d": "notr"
+    },
+    {
+     "k": "bayt",
+     "m": "`return` ends the function and gives a value back. The value `main` returns is left with the operating system: the **exit code**.",
+     "d": "notr",
+     "bit": "00000000"
+    },
+    {
+     "k": "bayt",
+     "m": "In the terminal, `echo $?` shows the exit code of the last program.",
+     "d": "sevinc",
+     "bit": "11110000"
+    }
+   ],
+   "kod": "#include <stdio.h>\n\nint main(void)\n{\n    printf(\"Through the gate.\\n\");\n    return 0;\n}\n\n$ ./gate\nThrough the gate.\n$ echo $?\n0",
+   "secim": null,
+   "bulmaca": null,
+   "sonraki": "b3-09"
+  },
+  {
+   "id": "b3-09",
+   "yer": "main-kapisi",
+   "baslik": "Act 2 · Why zero?",
+   "kitapRef": "2.2",
+   "satirlar": [
+    {
+     "k": "deniz",
+     "m": "Wait, something's upside down for me. Doesn't zero mean \"none\"? It sounds like \"no success\".",
+     "d": "saskin"
+    },
+    {
+     "k": "kapi",
+     "m": "I don't look at this token and ask \"did you win?\". I ask \"**how much trouble is there?**\"",
+     "d": "notr"
+    },
+    {
+     "k": "bayt",
+     "m": "There's only one way for a job to go right: nothing goes wrong. There are a hundred ways for it to go wrong. One number is set aside for the one piece of good news: 0.",
+     "d": "dusunceli",
+     "bit": "00000000"
+    },
+    {
+     "k": "kapi",
+     "m": "If the program returns a value other than 0, I understand \"there was a problem\". Usually 1 is used.",
+     "d": "notr"
+    },
+    {
+     "k": "deniz",
+     "m": "But elsewhere 0... never mind, I'll ask about that later.",
+     "d": "dusunceli"
+    },
+    {
+     "k": "bayt",
+     "m": "That's another gate's business; we'll go there too, in Season 2. At this gate, 0 isn't a yes-or-no; it's a count.",
+     "d": "notr",
+     "bit": "00001111"
+    },
+    {
+     "k": "kapi",
+     "m": "There are readable names too: bring `<stdlib.h>` and you can use the labels `EXIT_SUCCESS` and `EXIT_FAILURE`.",
+     "d": "notr"
+    },
+    {
+     "k": "deniz",
+     "m": "So: 0 is success, anything other than 0 (usually 1) is a problem. It isn't a true-or-false answer, it's a problem report.",
+     "d": "sevinc"
+    }
+   ],
+   "kod": "#include <stdio.h>\n#include <stdlib.h>\n\nint main(void)\n{\n    printf(\"A readable no.\\n\");\n    return EXIT_FAILURE;\n}\n\n$ ./exitf\nA readable no.\n$ echo $?\n1",
+   "secim": null,
+   "bulmaca": null,
+   "sonraki": "b3-10"
+  },
+  {
+   "id": "b3-10",
+   "yer": "main-kapisi",
+   "baslik": "Act 2 · The one-byte box",
+   "kitapRef": "2.2",
+   "satirlar": [
+    {
+     "k": "anlatici",
+     "m": "Eight tiny windows on top of the token box. Byte climbs onto the box and studies it as if looking in a mirror."
+    },
+    {
+     "k": "bayt",
+     "m": "This box... looks like me.",
+     "d": "saskin",
+     "bit": "10000001"
+    },
+    {
+     "k": "kapi",
+     "m": "A later topic: on Linux and macOS, the shell sees only the last 8 bits of the exit code. My box is a single byte, from 0 to 255.",
+     "d": "notr"
+    },
+    {
+     "k": "deniz",
+     "m": "What if I return 256?",
+     "d": "dusunceli"
+    },
+    {
+     "k": "kapi",
+     "m": "It doesn't fit in eight windows; the box is left with 0. After `return 256;`, `echo $?` shows 0.",
+     "d": "notr"
+    },
+    {
+     "k": "bayt",
+     "m": "A problem looks like \"no problem\". Keep exit codes small; usually 0 and 1 are enough.",
+     "d": "gergin",
+     "bit": "00000000"
+    }
+   ],
+   "kod": "$ ./r256\n$ echo $?\n0",
+   "secim": null,
+   "bulmaca": {
+    "tur": "bit",
+    "kitapRef": "2.2",
+    "soru": "A program ended with `return 42;`. Light Byte's lamps so they show the 42 that will appear in the Gatekeeper's one-byte box.",
+    "baslangic": "00000000",
+    "hedef": "00101010",
+    "ipucu": "From left to right the lamps are worth 128, 64, 32, 16, 8, 4, 2, 1. Pick the lamps that add up to 42.",
+    "aciklama": "42 = 32 + 8 + 2, so `00101010`. Since 42 is in the 0–255 range, it fits in the box as it is; `echo $?` shows 42. The exit code isn't 0, so the shell reads it as \"there was a problem\".",
+    "basari": [
+     {
+      "k": "bayt",
+      "m": "Forty-two. A perfect fit.",
+      "d": "sevinc",
+      "bit": "00101010"
+     },
+     {
+      "k": "deniz",
+      "m": "So: the exit code is a small number that goes into the Gatekeeper's ledger; on Linux it has to fit in one byte.",
+      "d": "sevinc"
+     }
+    ]
+   },
+   "sonraki": "b3-11"
+  },
+  {
+   "id": "b3-11",
+   "yer": "islemci",
+   "baslik": "Act 2 · The forgotten last word",
+   "kitapRef": "2.2",
+   "satirlar": [
+    {
+     "k": "anlatici",
+     "m": "One of Deniz's tests arrives in Clock's hall. After the last line, there's no `return`."
+    },
+    {
+     "k": "deniz",
+     "m": "What will drop into the box? Maybe nothing. Maybe garbage.",
+     "d": "gergin"
+    },
+    {
+     "k": "saat",
+     "m": "The light passes the last line and reaches the closing curly brace. It pauses for a moment."
+    },
+    {
+     "k": "bayt",
+     "m": "Wait. This is `main`.",
+     "d": "dusunceli",
+     "bit": "00001111"
+    }
+   ],
+   "kod": "#include <stdio.h>\n\nint main(void)\n{\n    printf(\"No return here.\\n\");\n}",
+   "secim": null,
+   "bulmaca": {
+    "tur": "cikti",
+    "kitapRef": "2.2",
+    "soru": "This program is compiled with `gcc -std=c17 -Wall -Wextra` and run, then `echo $?` is typed. What appears in the terminal?",
+    "kod": "#include <stdio.h>\n\nint main(void)\n{\n    printf(\"No return here.\\n\");\n}",
+    "secenekler": [
+     "`No return here.` followed by an unpredictable number",
+     "`No return here.` followed by `0`",
+     "It doesn't compile; it gives an error because `return` is missing",
+     "`No return here.` followed by `1`"
+    ],
+    "dogru": 1,
+    "ipucu": "Since C99 there has been a privilege granted to one function only.",
+    "aciklama": "Since C99 there has been a special rule for `main` only: if no `return` is written, the compiler assumes `return 0;`. So the output is `No return here.` and 0 for `echo $?`. This rule doesn't apply to other `int` functions.",
+    "yanlisTepki": {
+     "0": [
+      {
+       "k": "bayt",
+       "m": "In another function that worry would be justified. But C99 grants `main` a privilege.",
+       "d": "dusunceli",
+       "bit": "00001111"
+      }
+     ],
+     "2": [
+      {
+       "k": "dilek",
+       "m": "A missing `return` in `main` isn't an error. The rule covers it explicitly.",
+       "d": "notr"
+      }
+     ],
+     "3": [
+      {
+       "k": "kapi",
+       "m": "1 means \"there was a problem\". This program didn't report a problem.",
+       "d": "notr"
+      }
+     ]
+    },
+    "basari": [
+     {
+      "k": "anlatici",
+      "m": "The token drops. Click. On it: 0."
+     },
+     {
+      "k": "kapi",
+      "m": "`No return here.` Status: 0.",
+      "d": "notr"
+     }
+    ]
+   },
+   "sonraki": "b3-12"
+  },
+  {
+   "id": "b3-12",
+   "yer": "islemci",
+   "baslik": "Act 2 · Whose privilege?",
+   "kitapRef": "2.2",
+   "satirlar": [
+    {
+     "k": "deniz",
+     "m": "Does this rule apply to every function?",
+     "d": "dusunceli"
+    },
+    {
+     "k": "bayt",
+     "m": "No, it's a `main` privilege. Forget `return` in another `int` function and you get a faulty result.",
+     "d": "notr",
+     "bit": "00000001"
+    },
+    {
+     "k": "dilek",
+     "m": "\"control reaches end of non-void function\": `seven` promised to hand back a number, but it ended without leaving anything.",
+     "d": "kizgin"
+    },
+    {
+     "k": "sis",
+     "m": "A thin strip of Fog seeps in under the door of the hall."
+    },
+    {
+     "k": "bayt",
+     "m": "Using the value that comes back from those empty hands is a door that opens onto the Fog. If a warning shows up, take it seriously.",
+     "d": "gergin",
+     "bit": "00011000"
+    },
+    {
+     "k": "deniz",
+     "m": "So: assuming 0 when `return` isn't written is special to `main`. In other functions, I have to write the `return` myself.",
+     "d": "sevinc"
+    }
+   ],
+   "kod": "#include <stdio.h>\n\nint seven(void)\n{\n    printf(\"Seven computed.\\n\");\n}\n\nint main(void)\n{\n    printf(\"%d\\n\", seven());\n    return 0;\n}\n\nforgot.c: In function 'seven':\nforgot.c:6:1: warning: control reaches end of non-void function [-Wreturn-type]\n    6 | }\n      | ^",
+   "secim": null,
+   "bulmaca": null,
+   "sonraki": "b3-13"
+  },
+  {
+   "id": "b3-13",
+   "yer": "gumruk",
+   "baslik": "Act 3 · Introduction cards",
+   "kitapRef": "2.3",
+   "satirlar": [
+    {
+     "k": "anlatici",
+     "m": "Kazim's customs booth. The walls are full of drawers: `stdio.h`, `stdlib.h`, `math.h`..."
+    },
+    {
+     "k": "deniz",
+     "m": "When I write `#include <stdio.h>`, did you bring `printf` itself?",
+     "d": "dusunceli"
+    },
+    {
+     "k": "kazim",
+     "m": "No. This is what I brought: an introduction card; it says the name, what it takes, what it returns.",
+     "d": "notr"
+    },
+    {
+     "k": "kazim",
+     "m": "No body. The body is in the library, in Riza's warehouse.",
+     "d": "notr"
+    },
+    {
+     "k": "bayt",
+     "m": "A **header file** (`.h`) is a deck of these cards: inside are the functions' **declarations**.",
+     "d": "notr",
+     "bit": "00001111"
+    },
+    {
+     "k": "deniz",
+     "m": "If Riza finds it and links it in the end, why is the card necessary?",
+     "d": "dusunceli"
+    },
+    {
+     "k": "kazim",
+     "m": "Ask Dilek. She reads the text from top to bottom. Before she uses a name, she wants to know who she's talking to.",
+     "d": "notr"
+    }
+   ],
+   "kod": null,
+   "secim": null,
+   "bulmaca": null,
+   "sonraki": "b3-14"
+  },
+  {
+   "id": "b3-14",
+   "yer": "tercume",
+   "baslik": "Act 3 · A stranger without a card",
+   "kitapRef": "2.3",
+   "satirlar": [
+    {
+     "k": "anlatici",
+     "m": "The translation room. In front of Dilek, a file with no `#include` line."
+    },
+    {
+     "k": "dilek",
+     "m": "Who is this `printf`? How many values they take, what they return, I don't know. I can't check.",
+     "d": "kizgin"
+    },
+    {
+     "k": "dilek",
+     "m": "Even my note says it: \"include `<stdio.h>`.\" If I had the card, I'd check whether you're passing the right number and types of values.",
+     "d": "notr"
+    },
+    {
+     "k": "deniz",
+     "m": "So: the compiler has to know a function before calling it. The header file makes that introduction; the body stays in the library.",
+     "d": "sevinc"
+    }
+   ],
+   "kod": "int main(void)\n{\n    printf(\"Hello\\n\");\n    return 0;\n}\n\nnoinc.c:3:5: warning: implicit declaration of function 'printf' [-Wimplicit-function-declaration]\nnoinc.c:1:1: note: include '<stdio.h>' or provide a declaration of 'printf'",
+   "secim": null,
+   "bulmaca": null,
+   "sonraki": "b3-15"
+  },
+  {
+   "id": "b3-15",
+   "yer": "gumruk",
+   "baslik": "Act 3 · Angle brackets or quotes?",
+   "kitapRef": "2.3",
+   "satirlar": [
+    {
+     "k": "anlatici",
+     "m": "Two doors in Kazim's booth: the one marked `< >` opens onto the state archive, the one marked `\" \"` onto Deniz's project folder."
+    },
+    {
+     "k": "kazim",
+     "m": "Say `#include <file.h>` and I go to the system's standard folders. That's where the standard library is.",
+     "d": "notr"
+    },
+    {
+     "k": "kazim",
+     "m": "Say `#include \"file.h\"` and I look in your folder first. That's for headers you wrote yourself.",
+     "d": "notr"
+    },
+    {
+     "k": "deniz",
+     "m": "And if the file doesn't exist?",
+     "d": "dusunceli"
+    },
+    {
+     "k": "bayt",
+     "m": "\"No such file\": preprocessing's sentence. An error message tells you which station it came from.",
+     "d": "notr",
+     "bit": "00001111"
+    },
+    {
+     "k": "anlatici",
+     "m": "The drawers on the wall are mixed up. The cards are in the wrong places."
+    }
+   ],
+   "kod": "nof.c:1:10: fatal error: map.h: No such file or directory\n    1 | #include \"map.h\"\n      |          ^~~~~~~\ncompilation terminated.",
+   "secim": null,
+   "bulmaca": {
+    "tur": "eslestir",
+    "kitapRef": "2.3",
+    "soru": "Fix Kazim's drawers: match each header file with the card inside it.",
+    "ciftler": [
+     [
+      "<stdio.h>",
+      "printf"
+     ],
+     [
+      "<stdlib.h>",
+      "EXIT_FAILURE"
+     ],
+     [
+      "<math.h>",
+      "sqrt"
+     ],
+     [
+      "<limits.h>",
+      "INT_MAX"
+     ],
+     [
+      "<stdbool.h>",
+      "bool"
+     ]
+    ],
+    "ipucu": "A header's name says what it does: std-io for input/output, std-lib for general utilities, limits for limits.",
+    "aciklama": "`<stdio.h>` is for input/output (`printf`), `<stdlib.h>` for general utilities and ending the program (`EXIT_FAILURE`), `<math.h>` for maths (`sqrt`), `<limits.h>` for the limits of types (`INT_MAX`), `<stdbool.h>` for `bool`, `true`, `false`.",
+    "basari": [
+     {
+      "k": "kazim",
+      "m": "Drawers back in place. I've topped up your tea.",
+      "d": "sevinc"
+     },
+     {
+      "k": "deniz",
+      "m": "So: `< >` is for the system folders, `\" \"` for my own folder first.",
+      "d": "sevinc"
+     }
+    ]
+   },
+   "sonraki": "b3-16"
+  },
+  {
+   "id": "b3-16",
+   "yer": "gumruk",
+   "baslik": "Act 3 · Whose job is the semicolon?",
+   "kitapRef": "2.4",
+   "satirlar": [
+    {
+     "k": "anlatici",
+     "m": "Kazim sets a package on the counter. On the label: `#include <stdio.h>;`"
+    },
+    {
+     "k": "kazim",
+     "m": "What's this semicolon at the end?",
+     "d": "saskin"
+    },
+    {
+     "k": "deniz",
+     "m": "I think I learned that every line ends with `;`.",
+     "d": "dusunceli"
+    },
+    {
+     "k": "kazim",
+     "m": "Every **statement** ends with one. `#` lines are **preprocessor directives**: not C code, but instructions given to me before compilation.",
+     "d": "notr"
+    },
+    {
+     "k": "kazim",
+     "m": "This time I warned you and let it go, but my lines don't get a `;` at the end. The ones you'll see most are `#include` and `#define`.",
+     "d": "notr"
+    },
+    {
+     "k": "bayt",
+     "m": "A **statement** is a single instruction, and like the full stop at the end of a sentence, it ends with `;`. Kazim's lines aren't sentences, they're shipping instructions.",
+     "d": "notr",
+     "bit": "00001111"
+    }
+   ],
+   "kod": "nv.c:1:19: warning: extra tokens at end of #include directive\n    1 | #include <stdio.h>;\n      |                   ^",
+   "secim": null,
+   "bulmaca": null,
+   "sonraki": "b3-17"
+  },
+  {
+   "id": "b3-17",
+   "yer": "tercume",
+   "baslik": "Act 3 · A one-line program",
+   "kitapRef": "2.5",
+   "satirlar": [
+    {
+     "k": "dilek",
+     "m": "I wrote the program you indented so carefully on a single line. I translated this too; it works.",
+     "d": "notr"
+    },
+    {
+     "k": "deniz",
+     "m": "No indentation at all. In Python this would crash.",
+     "d": "saskin"
+    },
+    {
+     "k": "dilek",
+     "m": "I don't look at spaces or line breaks. A **block**'s boundaries are drawn by `{` and `}`. After a closing `}` there's usually no `;`.",
+     "d": "notr"
+    },
+    {
+     "k": "bayt",
+     "m": "Indentation is for people. To Dilek it means nothing; but tomorrow you'll be the one reading this code.",
+     "d": "notr",
+     "bit": "00001111"
+    },
+    {
+     "k": "deniz",
+     "m": "So: in Python indentation decides the block, in C `{}` decides it. Indentation is for my eyes.",
+     "d": "sevinc"
+    }
+   ],
+   "kod": "#include <stdio.h>\nint main(void){printf(\"One line.\\n\");return 0;}\n\n$ ./oneline\nOne line.",
+   "secim": null,
+   "bulmaca": null,
+   "sonraki": "b3-18"
+  },
+  {
+   "id": "b3-18",
+   "yer": "gumruk",
+   "baslik": "Act 3 · The bin",
+   "kitapRef": "2.6",
+   "satirlar": [
+    {
+     "k": "anlatici",
+     "m": "Kazim tears the notes off Deniz's program one by one and drops them in the bin."
+    },
+    {
+     "k": "deniz",
+     "m": "My notes! I wrote those.",
+     "d": "kizgin"
+    },
+    {
+     "k": "kazim",
+     "m": "You wrote them for yourself. They're no use to Dilek. This is the package that goes to her: no notes.",
+     "d": "notr"
+    },
+    {
+     "k": "bayt",
+     "m": "A **comment** is a note written for people, which the compiler ignores. `//` runs to the end of the line (C99), `/* ... */` spans several lines.",
+     "d": "notr",
+     "bit": "00001111"
+    },
+    {
+     "k": "kazim",
+     "m": "A good note explains not **what** the code does, but **why** it's done that way. Don't write `// return 0`; the code already says that.",
+     "d": "notr"
+    },
+    {
+     "k": "anlatici",
+     "m": "Kazim opens another package. This time his face changes."
+    }
+   ],
+   "kod": "// Note to the Gatekeeper: all is well.\nint main(void)\n{\n    /* We return 0, because\n       0 means no problem. */\n    return 0; // success\n}\n\n$ gcc -E -P comment.c\nint main(void)\n{\n    return 0;\n}",
+   "secim": null,
+   "bulmaca": {
+    "tur": "hata",
+    "kitapRef": "2.6",
+    "soru": "In this program, which line does Dilek stop at?",
+    "kod": "#include <stdio.h>\n\nint main(void)\n{\n    /* Outer note\n       /* inner note */\n       this is no longer a comment */\n    printf(\"Hello\\n\");\n    return 0;\n}",
+    "hataSatiri": 7,
+    "secenekler": [
+     "`/* */` can't be nested: the first `*/` ends the comment on line 6; the text on line 7 is taken as C code.",
+     "Comments can't contain words in a human language other than English.",
+     "A comment opened with `/*` must close on the same line.",
+     "Because there's a comment before `printf`, `printf` is ignored."
+    ],
+    "dogru": 0,
+    "ipucu": "At which `*/` does Kazim end the comment?",
+    "aciklama": "`/* ... */` can't be nested: the first `*/` ends the comment. Kazim cuts the comment at the end of line 6; \"this is no longer a comment */\" goes to Dilek as C code, and the error `unknown type name 'this'` appears. gcc also warns `\"/*\" within comment`.",
+    "yanlisTepki": {
+     "1": [
+      {
+       "k": "kazim",
+       "m": "I don't care what language a note is in; I throw them all out. The problem is where it ends.",
+       "d": "notr"
+      }
+     ],
+     "2": [
+      {
+       "k": "bayt",
+       "m": "`/* */` can span several lines; the note in the first package did too.",
+       "d": "dusunceli",
+       "bit": "00001111"
+      }
+     ],
+     "3": [
+      {
+       "k": "dilek",
+       "m": "I never even got to the `printf` line; I got stuck before it.",
+       "d": "notr"
+      }
+     ]
+    },
+    "basari": [
+     {
+      "k": "kazim",
+      "m": "Don't put a note inside a note. The moment I see the first closing mark, I bring out the scissors.",
+      "d": "notr"
+     },
+     {
+      "k": "deniz",
+      "m": "So: the preprocessor removes comments, `/* */` doesn't nest, and a good comment explains the \"why\".",
+      "d": "sevinc"
+     }
+    ]
+   },
+   "sonraki": "b3-19"
+  },
+  {
+   "id": "b3-19",
+   "yer": "main-kapisi",
+   "baslik": "Closing · The line in the ledger",
+   "kitapRef": "2.2",
+   "satirlar": [
+    {
+     "k": "anlatici",
+     "m": "Sunrise. On the last page of the Gatekeeper's ledger, Deniz stops at one line: the same program, a different exit code every night."
+    },
+    {
+     "k": "deniz",
+     "m": "Same code. But the number it leaves changes every night: 0, 0, 112, 0, 64.",
+     "d": "gergin"
+    },
+    {
+     "k": "kapi",
+     "m": "I write down what's left. I don't know why it changes.",
+     "d": "notr"
+    },
+    {
+     "k": "bayt",
+     "m": "This program's address... is on Memory Street.",
+     "d": "gergin",
+     "bit": "00000001"
+    },
+    {
+     "k": "deniz",
+     "m": "Your street.",
+     "d": "dusunceli"
+    },
+    {
+     "k": "bayt",
+     "m": "My street.",
+     "d": "dusunceli",
+     "bit": "00011000"
+    },
+    {
+     "k": "sis",
+     "m": "On the long slope lined with streetlamps, between the lamps, a thin, low Fog."
+    },
+    {
+     "k": "deniz",
+     "m": "Then that's where we're going.",
+     "d": "notr"
+    }
+   ],
+   "kod": "tenant   status: 0\ntenant   status: 0\ntenant   status: 112\ntenant   status: 0\ntenant   status: 64",
+   "secim": null,
+   "bulmaca": null,
+   "sonraki": null
+  }
+ ],
+ "akilda": [
+  "A program starts at `main`; a program has exactly one `main`. `int main(void)` is the most correct form; in C17, `()` means \"unspecified\".",
+  "`return 0;` means success, a value other than 0 (usually 1) means a problem; `EXIT_SUCCESS`/`EXIT_FAILURE` are readable alternatives. Assuming 0 when `return` isn't written applies to `main` only.",
+  "`#include` introduces functions to the compiler: the header carries the declaration, the body is in the library. `< >` is for the system, `\" \"` for your own files.",
+  "`#` lines don't end with `;`; statements do.",
+  "Blocks are decided by `{}`, not by indentation.",
+  "The preprocessor removes comments, and `/* */` doesn't nest. C is case-sensitive: `Main` is not `main`."
+ ],
+ "fragman": "Memory Street: every house is a single byte. Byte stands in front of his home for the first time in years. And in a house believed to be empty, the previous tenant's belongings are still there."
+}

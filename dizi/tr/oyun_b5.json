@@ -1,0 +1,980 @@
+{
+ "no": 5,
+ "ad": "Aynı Bitler, Farklı Gözler",
+ "kitap": [
+  "4",
+  "4.1",
+  "4.2",
+  "4.3",
+  "4.4"
+ ],
+ "ozet": "Türler Çarşısı'nda aynı dört bayt iki dükkânda iki ayrı sayıya dönüşüyor; bir sayaç sıfıra sarılıyor, bir bakiye Sis'e düşüyor. Deniz, türün bitlere nasıl baktığını keşfediyor.",
+ "baslangic": "b5-01",
+ "sahneler": [
+  {
+   "id": "b5-01",
+   "yer": "carsi",
+   "baslik": "Soğuk açılış · Türler Çarşısı, gün batımı",
+   "kitapRef": "4",
+   "satirlar": [
+    {
+     "k": "anlatici",
+     "m": "Bellek Sokağı'nın sonunda numaralı kutucukların üstüne tenteler gerilmiş. Türler Çarşısı: her dükkânın kapısında bir tabela, her tezgâhta bir gözlük."
+    },
+    {
+     "k": "anlatici",
+     "m": "Meydanda dört kutucuk genişliğinde bir sandık; üstünde 32 lamba. Solda INT dükkânının tahtasında `1078530011`, sağda FLOAT dükkânının tahtasında `3.14159274…` yazıyor."
+    },
+    {
+     "k": "deniz",
+     "m": "Bir dakika. İkisi de aynı sandığa bakıyor. Nasıl iki farklı sayı okuyorlar?",
+     "d": "saskin"
+    },
+    {
+     "k": "bayt",
+     "m": "Hoş geldin Türler Çarşısı'na. Burada kavga hep aynı: bitler aynı, gözlük farklı.",
+     "d": "sevinc",
+     "bit": "10101010"
+    },
+    {
+     "k": "deniz",
+     "m": "Otuz iki lamba. Dört bayt. Bellek Sokağı'ndaki dört ev, yani bir `int`'in kapladığı yer.",
+     "d": "dusunceli"
+    },
+    {
+     "k": "bayt",
+     "m": "Ya da bir `float`'ın. O da dört bayt.",
+     "d": "notr",
+     "bit": "00000100"
+    }
+   ],
+   "kod": "01000000 01001001 00001111 11011011",
+   "secim": null,
+   "bulmaca": null,
+   "sonraki": "b5-02"
+  },
+  {
+   "id": "b5-02",
+   "yer": "carsi",
+   "baslik": "Soğuk açılış · İki kayıp ilanı",
+   "kitapRef": "4",
+   "satirlar": [
+    {
+     "k": "anlatici",
+     "m": "Bir çan sesi. Duvara iki ilan yapıştırılıyor."
+    },
+    {
+     "k": "anlatici",
+     "m": "İlan 1: Kilometre sayacı dükkânının sayacı gece 999999'dan 000000'a döndü."
+    },
+    {
+     "k": "anlatici",
+     "m": "İlan 2: Banka dükkânında bir bakiye, yatırılan paradan sonra kayboldu. Son görüldüğü yer: Kıyı Feneri'nin ötesi."
+    },
+    {
+     "k": "deniz",
+     "m": "Kıyı Feneri'nin ötesi… Yine o.",
+     "d": "gergin"
+    },
+    {
+     "k": "bayt",
+     "m": "Yine o. Sis.",
+     "d": "gergin",
+     "bit": "00011000"
+    }
+   ],
+   "kod": null,
+   "secim": null,
+   "bulmaca": null,
+   "sonraki": "b5-03"
+  },
+  {
+   "id": "b5-03",
+   "yer": "arsiv",
+   "baslik": "Arşiv · Makineler aynı boyda değildi",
+   "kitapRef": "4.1",
+   "satirlar": [
+    {
+     "k": "arsivci",
+     "m": "1960'ların sonunda Bell Laboratuvarları'nda UNIX'in ilk sürümü bir PDP-7 üzerinde çalışıyordu. Bu makinenin bellek sözcüğü 18 bitti."
+    },
+    {
+     "k": "arsivci",
+     "m": "Ardından PDP-11 geldi: 16 bitlik, belleği 8 bitlik baytlarla adreslenen bir makine. C bu makinede olgunlaştı; ilk C derleyicilerinde `int` 16 bitti."
+    },
+    {
+     "k": "arsivci",
+     "m": "C kısa sürede başka makinelere taşındı. Her makinenin kendi doğal boyu vardı."
+    },
+    {
+     "k": "deniz",
+     "m": "Yani aynı `int` bir makinede 2 bayt, ötekinde 4 bayt olabiliyordu.",
+     "d": "dusunceli"
+    }
+   ],
+   "kod": null,
+   "secim": null,
+   "bulmaca": null,
+   "sonraki": "b5-04"
+  },
+  {
+   "id": "b5-04",
+   "yer": "arsiv",
+   "baslik": "Arşiv · \"En az\" ve \"tam\"",
+   "kitapRef": "4.4",
+   "satirlar": [
+    {
+     "k": "arsivci",
+     "m": "1989'da ANSI C standardı yayımlandı. Standart türlerin kesin boyutunu değil, **en az** boyutunu yazdı: `int` en az 16 bit, `long` en az 32 bit. Sınırlar için `<limits.h>` de standardın parçasıydı."
+    },
+    {
+     "k": "arsivci",
+     "m": "1999'da C99 geldi. \"Tam 32 bit\" isteyen işler için `<stdint.h>` ve `int32_t` gibi boyutu kesin türler eklendi; `long long` da resmî olarak dile girdi."
+    },
+    {
+     "k": "deniz",
+     "m": "Standart \"en az\" diyor, çünkü makineler aynı boyda değildi.",
+     "d": "dusunceli"
+    },
+    {
+     "k": "bayt",
+     "m": "Her makineye \"benim ölçüm bu\" diyemezsin. \"Şundan küçük olmasın\" dersin, gerisini makine seçer.",
+     "d": "notr",
+     "bit": "00001111"
+    }
+   ],
+   "kod": null,
+   "secim": null,
+   "bulmaca": null,
+   "sonraki": "b5-05"
+  },
+  {
+   "id": "b5-05",
+   "yer": "carsi",
+   "baslik": "Perde 1 · Gözlükçü dükkânı",
+   "kitapRef": "4",
+   "satirlar": [
+    {
+     "k": "anlatici",
+     "m": "Duvarlarda yüzlerce gözlük; saplarında tür adları: `char`, `short`, `int`, `long`, `float`, `double`. Tezgâhta sandıktaki dört bayt."
+    },
+    {
+     "k": "anlatici",
+     "m": "Deniz `int` gözlüğünü takar: `1078530011`. Çıkarır, `float` gözlüğünü takar: `3.14159274…`"
+    },
+    {
+     "k": "deniz",
+     "m": "Bitler yerinden kıpırdamadı. Değişen tek şey benim gözlüğüm.",
+     "d": "saskin"
+    },
+    {
+     "k": "bayt",
+     "m": "Türün iki işi var: kutu kaç bayt yer kaplayacak, ve içindeki 0 ve 1'ler nasıl okunacak.",
+     "d": "notr",
+     "bit": "00000010"
+    },
+    {
+     "k": "bayt",
+     "m": "`float` gözlüğü bitleri işaret, üs ve kesir diye üç gruba ayırıyor. O haritayı bir sonraki bölümde, kayan virgülün dükkânında göreceksin.",
+     "d": "dusunceli",
+     "bit": "11100000"
+    },
+    {
+     "k": "deniz",
+     "m": "O zaman sandık kavgası saçma. İkisi de kendi gözlüğüne göre haklı.",
+     "d": "sevinc"
+    },
+    {
+     "k": "deniz",
+     "m": "Yani: tür, kutunun kaç bayt kapladığını ve bitlerin nasıl yorumlanacağını belirler. Aynı 4 bayt `int` olarak bir tamsayı, `float` olarak bambaşka bir ondalıklı sayıdır.",
+     "d": "dusunceli"
+    }
+   ],
+   "kod": "bitler:           01000000 01001001 00001111 11011011\nint gözlüğüyle:   1078530011\nfloat gözlüğüyle: 3.14159274...  (π'ye çok yakın)",
+   "secim": null,
+   "bulmaca": {
+    "tur": "coktan",
+    "soru": "İki dükkân aynı dört bayttan neden iki farklı değer okudu?",
+    "secenekler": [
+     "Sandık taşınırken bazı bitler değişti.",
+     "Bitler aynı; tür, o bitlerin nasıl yorumlanacağını belirler.",
+     "`float` dükkânı bitleri yanlış saydı.",
+     "`int` 4 bayt, `float` 8 bayt olduğu için."
+    ],
+    "dogru": 1,
+    "yanlisTepki": {
+     "0": [
+      {
+       "k": "bayt",
+       "m": "Lambalara tek tek baktık; hiçbiri değişmedi. Değişen, bakan gözlüktü.",
+       "d": "notr",
+       "bit": "00000001"
+      }
+     ],
+     "2": [
+      {
+       "k": "bayt",
+       "m": "İkisi de aynı 32 lambayı saydı. Fark saymakta değil, okuma kuralında.",
+       "d": "notr",
+       "bit": "00000001"
+      }
+     ],
+     "3": [
+      {
+       "k": "bayt",
+       "m": "`float` da tipik olarak 4 bayt. 8 bayt olan `double`. Kutular aynı boyda.",
+       "d": "notr",
+       "bit": "00000100"
+      }
+     ]
+    },
+    "ipucu": "Lambalardan hiçbiri değişmedi; değişen ne?",
+    "aciklama": "Tür iki şeyi belirler: kutunun kaç bayt kapladığını ve içindeki bitlerin nasıl yorumlanacağını. `int` ve `float` tipik olarak 4 bayttır; aynı 32 bit `int` kuralıyla 1078530011, `float` kuralıyla 3.14159274 olarak okunur.",
+    "basari": [
+     {
+      "k": "deniz",
+      "m": "Bitler aynı, gözlük farklı. Kavga bitti.",
+      "d": "sevinc"
+     },
+     {
+      "k": "bayt",
+      "m": "Çarşının ilk dersi bu.",
+      "d": "sevinc",
+      "bit": "11111111"
+     }
+    ],
+    "kitapRef": "4"
+   },
+   "sonraki": "b5-06"
+  },
+  {
+   "id": "b5-06",
+   "yer": "carsi",
+   "baslik": "Perde 1 · Ölçüler sırası",
+   "kitapRef": "4.1",
+   "satirlar": [
+    {
+     "k": "anlatici",
+     "m": "Ana cadde. Dükkânlar boylarına göre dizili: `char` 1 oda, `short` 2 oda, `int` 4 oda, `long long` 8 oda. `long` dükkânının levhasında oda sayısı yerine iki plaka var."
+    },
+    {
+     "k": "anlatici",
+     "m": "Bir plakada WINDOWS: 4 ODA, ötekinde LINUX / macOS: 8 ODA."
+    },
+    {
+     "k": "deniz",
+     "m": "Bu dükkân hangi şehirde açıldığına göre büyüyüp küçülüyor mu?",
+     "d": "saskin"
+    },
+    {
+     "k": "bayt",
+     "m": "Tam olarak öyle. 64 bitlik Linux ve macOS'ta `long` 8 bayt, 64 bitlik Windows'ta 4 bayt. Standart ikisine de izin verir; tek şartı en az 32 bit.",
+     "d": "notr",
+     "bit": "00001000"
+    },
+    {
+     "k": "bayt",
+     "m": "Bu çarşının makinesinde ölçtüm. `sizeof` tartısına bir sonraki bölümde çıkacağız; şimdilik \"kaç bayt?\" sorusunu ezberle değil, bununla cevaplıyoruz.",
+     "d": "notr",
+     "bit": "00000100"
+    }
+   ],
+   "kod": "#include <stdio.h>\n\nint main(void)\n{\n    printf(\"%zu\\n\", sizeof(char));\n    printf(\"%zu\\n\", sizeof(short));\n    printf(\"%zu\\n\", sizeof(int));\n    printf(\"%zu\\n\", sizeof(long));\n    printf(\"%zu\\n\", sizeof(long long));\n    return 0;\n}\n\n$ ./olculer      (64 bit Linux, gcc 13)\n1\n2\n4\n8\n8",
+   "secim": {
+    "soru": "Deniz ne sorar?",
+    "secenekler": [
+     {
+      "m": "Standart neden kesin boyut yazmıyor?",
+      "tepki": [
+       {
+        "k": "bayt",
+        "m": "Arşivi hatırla: C 16 bitlik, 18 bitlik, 32 bitlik makinelere taşındı. Standart yalnız tabanı çizer: `char` en az 8, `short` ve `int` en az 16, `long` en az 32, `long long` en az 64 bit.",
+        "d": "dusunceli",
+        "bit": "00010000"
+       }
+      ]
+     },
+     {
+      "m": "Ya `long`'a 3 milyar koysaydım?",
+      "tepki": [
+       {
+        "k": "bayt",
+        "m": "Mac'inde 8 bayt, sığar. Ama aynı kodu biri Windows'ta derlerse `long` 4 bayttır ve kutu taşar. Bu yüzden `long` için \"dikkatli kullan\" denir.",
+        "d": "gergin",
+        "bit": "00000100"
+       }
+      ]
+     }
+    ]
+   },
+   "bulmaca": null,
+   "sonraki": "b5-07"
+  },
+  {
+   "id": "b5-07",
+   "yer": "carsi",
+   "baslik": "Perde 1 · Tipik değerler",
+   "kitapRef": "4.1",
+   "satirlar": [
+    {
+     "k": "anlatici",
+     "m": "Deniz defterine boyut tablosunu çizer; `long`'un satırına bir soru işareti koyar."
+    },
+    {
+     "k": "deniz",
+     "m": "Tabloda yazan \"tipik\" değerler, bugünkü 64 bitlik bilgisayarların değerleri o zaman.",
+     "d": "dusunceli"
+    },
+    {
+     "k": "bayt",
+     "m": "Evet. Tamsayı için varsayılan seçim `int`: 4 bayt, yaklaşık ±2,1 milyar.",
+     "d": "notr",
+     "bit": "00000100"
+    },
+    {
+     "k": "bayt",
+     "m": "`short` 2 bayt, nadiren gerekir. `long long` 8 bayt, çok büyük sayılar için.",
+     "d": "notr",
+     "bit": "00001000"
+    },
+    {
+     "k": "deniz",
+     "m": "Yani: C standardı türlerin kesin boyutunu değil, en az boyutunu belirler. `long`'un boyutu sisteme göre değişir.",
+     "d": "dusunceli"
+    }
+   ],
+   "kod": null,
+   "secim": null,
+   "bulmaca": {
+    "tur": "eslestir",
+    "soru": "Dükkânları tipik 64 bitlik sistemdeki boyutlarıyla eşleştir.",
+    "ciftler": [
+     [
+      "`char`",
+      "1 bayt"
+     ],
+     [
+      "`short`",
+      "2 bayt"
+     ],
+     [
+      "`int`",
+      "4 bayt"
+     ],
+     [
+      "`long long`",
+      "8 bayt"
+     ],
+     [
+      "`long`",
+      "sisteme göre: Windows'ta 4, Linux/macOS'ta 8"
+     ]
+    ],
+    "ipucu": "Bir dükkânın tek bir sayısı yok.",
+    "aciklama": "Boyut tablosu tipik 64 bitlik sistemin değerlerini verir. Standart yalnız en az boyutu belirler; bu yüzden `long` Windows'ta 4, Linux/macOS'ta 8 bayttır. Boyutu ezberlemek yerine `sizeof` ile ölçmek kodu taşınabilir yapar.",
+    "basari": [
+     {
+      "k": "bayt",
+      "m": "Çarşının haritası sende artık.",
+      "d": "sevinc",
+      "bit": "11110000"
+     }
+    ],
+    "kitapRef": "4.1"
+   },
+   "sonraki": "b5-08"
+  },
+  {
+   "id": "b5-08",
+   "yer": "carsi",
+   "baslik": "Perde 2 · Kilometre sayacı dükkânı",
+   "kitapRef": "4.2",
+   "satirlar": [
+    {
+     "k": "anlatici",
+     "m": "İlk ilanın dükkânı. Eski bir arabanın paneli, ortasında altı haneli sayaç: `000000`. Duvarda: İŞARETSİZ (UNSIGNED) · NEGATİF SAYI YOKTUR."
+    },
+    {
+     "k": "deniz",
+     "m": "Dün gece 999999'du. Bir kilometre daha gitti, şimdi 000000. Bu bir hata mı?",
+     "d": "saskin"
+    },
+    {
+     "k": "bayt",
+     "m": "Hayır, dükkânın kuralı bu. İşaretsiz türler yalnız 0 ve pozitif sayı tutar; negatife harcanan yeri pozitife ekler. 4 baytlık `unsigned int` 0 ile yaklaşık 4,29 milyar arasını tutar.",
+     "d": "notr",
+     "bit": "00000000"
+    },
+    {
+     "k": "deniz",
+     "m": "Ve 0'dan 1 çıkarırsam?",
+     "d": "dusunceli"
+    },
+    {
+     "k": "bayt",
+     "m": "−1 diye oda yok. Sayaç geriye, en büyük değere sarılır.",
+     "d": "notr",
+     "bit": "11111111"
+    },
+    {
+     "k": "bayt",
+     "m": "Beni bir `unsigned char` olarak düşün: sekiz lamba, 256 durum, 0'dan 255'e. Beni en büyük değerime yak.",
+     "d": "sevinc",
+     "bit": "00000000"
+    }
+   ],
+   "kod": null,
+   "secim": null,
+   "bulmaca": {
+    "tur": "bit",
+    "soru": "Bayt'ın lambalarını bir `unsigned char`'ın tutabileceği en büyük değere getir: 255.",
+    "baslangic": "00000000",
+    "hedef": "11111111",
+    "ipucu": "256 durum var ve sayım 0'dan başlıyor.",
+    "aciklama": "Sekiz bitin hepsi yanınca değer 128+64+32+16+8+4+2+1 = 255 olur. Bir bayt 2⁸ = 256 farklı değer tutar; işaretsiz okunduğunda bunlar 0–255'tir.",
+    "basari": [
+     {
+      "k": "anlatici",
+      "m": "Bayt'ın sekiz lambası parlar. Deniz bir kez daha dokunur: +1. Sekiz lamba aynı anda söner."
+     },
+     {
+      "k": "bayt",
+      "m": "İşte. Kilometre sayacı. Dokuzuncu lambam yok.",
+      "d": "saskin",
+      "bit": "00000000"
+     }
+    ],
+    "kitapRef": "4.2"
+   },
+   "sonraki": "b5-09"
+  },
+  {
+   "id": "b5-09",
+   "yer": "carsi",
+   "baslik": "Perde 2 · Sarılma tanımlıdır",
+   "kitapRef": "4.3",
+   "satirlar": [
+    {
+     "k": "bayt",
+     "m": "Aynı şeyi bir programa yaptıralım. `uint8_t`, tam 8 bitlik işaretsiz tür; birazdan dükkânını göreceksin.",
+     "d": "notr",
+     "bit": "11111111"
+    },
+    {
+     "k": "deniz",
+     "m": "Her seferinde aynı mı çıkar?",
+     "d": "dusunceli"
+    },
+    {
+     "k": "bayt",
+     "m": "Her seferinde, her makinede. İşaretsiz türlerde taşma **tanımlıdır**: sonuç sarılır. Bu dükkân Sis'e hiç yaklaşmaz.",
+     "d": "sevinc",
+     "bit": "00000000"
+    },
+    {
+     "k": "deniz",
+     "m": "Yani: işaretsiz bir sayı 0'ın altına inemez; 0'dan 1 çıkarınca en büyük değere sarılır. Sayaç kaybolmadı, kurala uydu.",
+     "d": "sevinc"
+    }
+   ],
+   "kod": "#include <stdio.h>\n#include <stdint.h>\n\nint main(void)\n{\n    uint8_t sayac = 255;\n    sayac = sayac + 1;\n    printf(\"%d\\n\", sayac);\n    return 0;\n}\n\n$ ./sayac\n0",
+   "secim": null,
+   "bulmaca": {
+    "tur": "cikti",
+    "soru": "Bu satırlar ne yazdırır?",
+    "kod": "unsigned char bos = 0;\nbos = bos - 1;\nprintf(\"%d\\n\", bos);",
+    "secenekler": [
+     "-1",
+     "0",
+     "255",
+     "Tanımsız davranış"
+    ],
+    "dogru": 2,
+    "yanlisTepki": {
+     "0": [
+      {
+       "k": "bayt",
+       "m": "Matematikte 0 − 1 = −1. Ama `unsigned char`'da −1 için oda yok.",
+       "d": "notr",
+       "bit": "00000001"
+      }
+     ],
+     "1": [
+      {
+       "k": "bayt",
+       "m": "Sayaç durmaz; geriye sarılır.",
+       "d": "notr",
+       "bit": "00000001"
+      }
+     ],
+     "3": [
+      {
+       "k": "bayt",
+       "m": "İşaretli taşmada öyle olurdu. İşaretsiz türlerde taşma tanımlı: sarılır.",
+       "d": "notr",
+       "bit": "00000001"
+      }
+     ]
+    },
+    "ipucu": "Kilometre sayacını geri çevir.",
+    "aciklama": "`unsigned char` yalnız 0–255 arasını tutar. 0'dan 1 çıkarınca sonuç en büyük değere, 255'e sarılır. İşaretsiz türlerde bu davranış tanımlıdır; her seferinde aynı sonucu verir.",
+    "basari": [
+     {
+      "k": "deniz",
+      "m": "255. Vakanın ilk yarısı kapandı.",
+      "d": "sevinc"
+     },
+     {
+      "k": "bayt",
+      "m": "Sayaç dükkânı rahat uyuyabilir.",
+      "d": "sevinc",
+      "bit": "11111111"
+     }
+    ],
+    "kitapRef": "4.2"
+   },
+   "sonraki": "b5-10"
+  },
+  {
+   "id": "b5-10",
+   "yer": "carsi",
+   "baslik": "Perde 2 · İki yüzlü han",
+   "kitapRef": "4.2",
+   "satirlar": [
+    {
+     "k": "anlatici",
+     "m": "Taş bir han. Girişteki kapının ön yüzünde İŞARETLİ, arka yüzünde İŞARETSİZ yazıyor. Kapı rüzgârda döner durur."
+    },
+    {
+     "k": "deniz",
+     "m": "`char` dükkânı neden karar veremeyen biri gibi kapısını döndürüyor?",
+     "d": "saskin"
+    },
+    {
+     "k": "bayt",
+     "m": "Standart ona kesin bir yüz vermemiş. `int`, `short`, `long` varsayılan olarak işaretlidir; `char`'ın işaretli mi işaretsiz mi olduğu sisteme bağlı.",
+     "d": "notr",
+     "bit": "11001000"
+    },
+    {
+     "k": "deniz",
+     "m": "Aynı 200. Bir makinede −56, ötekinde 200. Ve `-Wall -Wextra` bile bir şey demedi.",
+     "d": "gergin"
+    },
+    {
+     "k": "bayt",
+     "m": "x86-64 makinelerde ve Apple'ın Mac'lerinde `char` genelde işaretli; ARM işlemcili Linux makinelerde genelde işaretsiz. Kodun hangisinde çalışacağını bilmez.",
+     "d": "dusunceli",
+     "bit": "11001000"
+    },
+    {
+     "k": "deniz",
+     "m": "Ham bayt işliyorsam, bir dosyadan okunan bayt ya da bir pikselin rengi gibi…",
+     "d": "dusunceli"
+    },
+    {
+     "k": "bayt",
+     "m": "…kapıyı sen sabitlersin: açıkça `unsigned char` yazarsın. 0–255 her yerde aynı kalır.",
+     "d": "sevinc",
+     "bit": "11001000"
+    }
+   ],
+   "kod": "#include <stdio.h>\n\nint main(void)\n{\n    char c = 200;\n    unsigned char u = 200;\n    printf(\"%d\\n\", c);\n    printf(\"%d\\n\", u);\n    return 0;\n}\n\n$ gcc -std=c17 -Wall -Wextra han.c -o han && ./han\n-56\n200\n$ gcc -std=c17 -Wall -Wextra -funsigned-char han.c -o han && ./han\n200\n200",
+   "secim": null,
+   "bulmaca": null,
+   "sonraki": "b5-11"
+  },
+  {
+   "id": "b5-11",
+   "yer": "carsi",
+   "baslik": "Perde 3 · Banka dükkânı",
+   "kitapRef": "4.3",
+   "satirlar": [
+    {
+     "k": "anlatici",
+     "m": "Mermer tezgâh, arkasında dört kutucukluk bir kasa: `int` · İŞARETLİ. Camında bakiye: `2147483647`. Kasanın arka duvarı yok; doğrudan Sis'e açılıyor."
+    },
+    {
+     "k": "bayt",
+     "m": "`INT_MAX`. 4 baytlık bir `int`'in tutabildiği en büyük sayı.",
+     "d": "gergin",
+     "bit": "01111111"
+    },
+    {
+     "k": "anlatici",
+     "m": "Fiş kasaya girer: \"Yatırılan: 1.\" Rakamlar titrer, sonra sis kasanın içine dolar."
+    },
+    {
+     "k": "anlatici",
+     "m": "Kapıdan Dilek girer, Liman'ın usta tercümanı; elinde kalın bir defter."
+    },
+    {
+     "k": "dilek",
+     "m": "Beni çağırdınız mı, yoksa sis mi çağırdı?"
+    },
+    {
+     "k": "deniz",
+     "m": "Dilek, sen derleyicisin. Sayaç dükkânında sayı sarılıyordu. Burada da en küçük sayıya, negatife döner, değil mi?",
+     "d": "dusunceli"
+    },
+    {
+     "k": "dilek",
+     "m": "\"Negatife döner\" diye düşünme. İşaretli türde taşma tanımsız davranıştır: standart ne olacağını söylemez. Ben de \"yazar kurallara uyuyor, taşma hiç olmayacak\" der, kodu buna göre düzenlerim.",
+     "d": "notr"
+    }
+   ],
+   "kod": null,
+   "secim": null,
+   "bulmaca": null,
+   "sonraki": "b5-12"
+  },
+  {
+   "id": "b5-12",
+   "yer": "sis",
+   "baslik": "Perde 3 · Aynı hesap, iki cevap",
+   "kitapRef": "4.3",
+   "satirlar": [
+    {
+     "k": "anlatici",
+     "m": "Dilek defterden bir sayfa koparıp terminale yapıştırır. `>`, ileriki bir konuda gelecek bir karşılaştırma: doğruysa 1, değilse 0."
+    },
+    {
+     "k": "deniz",
+     "m": "İkinci satır diyor ki `y`, `x`'ten büyük değil: 0. Üçüncü satır diyor ki `x + 1`, `x`'ten büyük: 1. Aynı hesap, aynı programda, iki cevap.",
+     "d": "saskin"
+    },
+    {
+     "k": "bayt",
+     "m": "Lambalarım karıştı.",
+     "d": "gergin",
+     "bit": "01101001"
+    },
+    {
+     "k": "dilek",
+     "m": "Üçüncü satırda hesap yapmadım. \"1 eklenirse büyür, taşma olmaz, o hâlde hep 1\" dedim ve oraya 1 yazdım."
+    },
+    {
+     "k": "deniz",
+     "m": "Yani −2147483648'i görüp \"sarıldı\" sanarsam, bu makinenin bu seferki halini görmüş olurum. Kuralı değil.",
+     "d": "dusunceli"
+    },
+    {
+     "k": "dilek",
+     "m": "Kural yok. O yüzden Sis."
+    }
+   ],
+   "kod": "#include <stdio.h>\n#include <limits.h>\n\nint main(void)\n{\n    int x = INT_MAX;\n    int y = x + 1;\n    printf(\"%d\\n\", y);\n    printf(\"%d\\n\", y > x);\n    printf(\"%d\\n\", x + 1 > x);\n    return 0;\n}\n\n$ ./banka        (-O0 ve -O2, aynı sonuç)\n-2147483648\n0\n1",
+   "secim": null,
+   "bulmaca": {
+    "tur": "cikti",
+    "soru": "Bu satırlar ne yazdırır?",
+    "kod": "int x = INT_MAX;\nx = x + 1;\nprintf(\"%d\\n\", x);",
+    "secenekler": [
+     "-2147483648",
+     "0",
+     "2147483648",
+     "Tanımsız davranış: tahmin edilemez"
+    ],
+    "dogru": 3,
+    "yanlisTepki": {
+     "0": [
+      {
+       "k": "dilek",
+       "m": "Bu makinede bir kez öyle göründü. Ama bu bir kural değil; bir sonraki derlemede ya da başka makinede garanti yok."
+      }
+     ],
+     "1": [
+      {
+       "k": "bayt",
+       "m": "Sayaç dükkânının mantığı işaretsiz türler içindi. Burada kural hiç yok.",
+       "d": "notr",
+       "bit": "00000001"
+      }
+     ],
+     "2": [
+      {
+       "k": "bayt",
+       "m": "2147483648 bir `int`'e sığmaz; `INT_MAX`'in bir fazlası.",
+       "d": "notr",
+       "bit": "00000001"
+      }
+     ]
+    },
+    "ipucu": "İşaretli mi, işaretsiz mi?",
+    "aciklama": "`int` işaretli bir türdür ve işaretli taşma UB'dir. Standart sonucun ne olacağını söylemez; derleyici taşmanın hiç olmayacağını varsayıp kodu değiştirebilir. Bu yüzden doğru cevap bir sayı değil, \"tanımsız davranış\"tır.",
+    "basari": [
+     {
+      "k": "deniz",
+      "m": "Kayıp bakiye kaybolmadı. Hiç var olamayacağı bir yere yürüdü.",
+      "d": "dusunceli"
+     },
+     {
+      "k": "dilek",
+      "m": "Haritanın kenarını gördün."
+     }
+    ],
+    "kitapRef": "4.3"
+   },
+   "sonraki": "b5-13"
+  },
+  {
+   "id": "b5-13",
+   "yer": "carsi",
+   "baslik": "Perde 3 · Sis dedektörü",
+   "kitapRef": "4.3",
+   "satirlar": [
+    {
+     "k": "bayt",
+     "m": "Bende bir dedektör var: `-fsanitize=undefined`. Program çalışırken izler, tanımsız davranışa girdiği anı yakalar. İleriki bir konu, araç kutusunda.",
+     "d": "notr",
+     "bit": "10000001"
+    },
+    {
+     "k": "deniz",
+     "m": "\"2147483647 + 1, `int` türünde temsil edilemez.\" Sis'in ayak izi.",
+     "d": "dusunceli"
+    },
+    {
+     "k": "dilek",
+     "m": "Sabitlerle yazarsan ben de uyarırım: `int z = INT_MAX + 1;` için `-Woverflow` notu düşerim. Notta yazan sayı seni kandırmasın; o, bu makinede bu sabite yaptığım şey."
+    },
+    {
+     "k": "dilek",
+     "m": "Uyarıyı hata gibi ciddiye al. Birçok UB uyarı olarak başlar."
+    },
+    {
+     "k": "deniz",
+     "m": "Yani: işaretli taşma UB'dir; derleyici taşmanın hiç olmayacağını varsayar. İşaretsiz taşma ise tanımlıdır, sarılır.",
+     "d": "dusunceli"
+    }
+   ],
+   "kod": "$ gcc -std=c17 -Wall -Wextra -fsanitize=undefined of2.c -o of2 && ./of2\nof2.c:7:9: runtime error: signed integer overflow: 2147483647 + 1 cannot be represented in type 'int'\n-2147483648\n0\n1",
+   "secim": null,
+   "bulmaca": null,
+   "sonraki": "b5-14"
+  },
+  {
+   "id": "b5-14",
+   "yer": "carsi",
+   "baslik": "Perde 3 · Kâzım'ın sınır kolisi",
+   "kitapRef": "4.3",
+   "satirlar": [
+    {
+     "k": "anlatici",
+     "m": "Banka dükkânının yanında bir gümrük kulübesi. Kâzım Liman'dan buraya şube açmış."
+    },
+    {
+     "k": "kazim",
+     "m": "Sınır meselesi mi? Sınır benim işim. Buyurun, `<limits.h>` kolisi."
+    },
+    {
+     "k": "anlatici",
+     "m": "Kâzım koliyi açar, kartları olduğu gibi tezgâha döker: `INT_MAX` 2147483647, `INT_MIN` -2147483648, `UCHAR_MAX` 255."
+    },
+    {
+     "k": "kazim",
+     "m": "`#include <limits.h>` yazarsınız, ben bu kartları kodunuza kopyalarım. Ezbere sayı yazmazsınız; makine hangi sınırı taşıyorsa kart onu söyler."
+    },
+    {
+     "k": "deniz",
+     "m": "Peki bakiyeyi kurtarmak için ne yapmalıydı?",
+     "d": "dusunceli"
+    },
+    {
+     "k": "bayt",
+     "m": "İki yol var. Sonuç sığmayabilecekse daha büyük bir tür seç: `long long` kasasının sekiz odası var. Ya da işlemden **önce** kontrol et.",
+     "d": "notr",
+     "bit": "00001000"
+    }
+   ],
+   "kod": null,
+   "secim": {
+    "soru": "Deniz ne sorar?",
+    "secenekler": [
+     {
+      "m": "Neden sonra değil de önce kontrol?",
+      "tepki": [
+       {
+        "k": "bayt",
+        "m": "Taştıktan sonra bakmak işe yaramaz. O an zaten Sis'tesin ve derleyici senin kontrolünü \"olmaz\" diye silebilir.",
+        "d": "gergin",
+        "bit": "00011000"
+       }
+      ]
+     },
+     {
+      "m": "Kart yerine 2147483647'yi ben yazsam?",
+      "tepki": [
+       {
+        "k": "kazim",
+        "m": "Bu makinede doğru olur. Ama `int`'in 2 bayt olduğu bir makinede yanlış. Kart, makineye göre doğru sayıyı getirir."
+       }
+      ]
+     }
+    ]
+   },
+   "bulmaca": null,
+   "sonraki": "b5-15"
+  },
+  {
+   "id": "b5-15",
+   "yer": "carsi",
+   "baslik": "Perde 3 · Önce ölç, sonra topla",
+   "kitapRef": "4.3",
+   "satirlar": [
+    {
+     "k": "bayt",
+     "m": "Kasada ne kadar boş yer kaldığını önce ölçelim.",
+     "d": "notr",
+     "bit": "00000011"
+    },
+    {
+     "k": "deniz",
+     "m": "`INT_MAX - bakiye` kalan yeri söylüyor: 647. Çıkarma olduğu için kendisi taşmaz. 500 yatırınca sığıyor.",
+     "d": "sevinc"
+    },
+    {
+     "k": "bayt",
+     "m": "700 yatırmak isteseydin, 647 görüp işlemi yapmazdın. \"Yer varsa yatır\" kararını koşullar gelince koda dökeceğiz. Fikir bu: önce ölç, sonra topla.",
+     "d": "notr",
+     "bit": "00000011"
+    },
+    {
+     "k": "deniz",
+     "m": "Yani: taşmadan korunmak için daha büyük bir tür kullan ya da işlemden önce kontrol et. Sınırlar `<limits.h>`'te: `INT_MAX`, `INT_MIN`.",
+     "d": "dusunceli"
+    }
+   ],
+   "kod": "#include <stdio.h>\n#include <limits.h>\n\nint main(void)\n{\n    int bakiye = 2147483000;\n    int yatan = 500;\n    printf(\"%d\\n\", INT_MAX - bakiye);\n    bakiye = bakiye + yatan;\n    printf(\"%d\\n\", bakiye);\n    return 0;\n}\n\n$ ./kasa\n647\n2147483500",
+   "secim": null,
+   "bulmaca": null,
+   "sonraki": "b5-16"
+  },
+  {
+   "id": "b5-16",
+   "yer": "carsi",
+   "baslik": "Perde 3 · Kesin ölçü atölyesi",
+   "kitapRef": "4.4",
+   "satirlar": [
+    {
+     "k": "anlatici",
+     "m": "Çarşının en sessiz dükkânı. Raflarda milimetrik kalıplar: `int8_t`, `int16_t`, `int32_t`, `int64_t`; yanında `uint8_t`, `uint16_t`, `uint32_t`, `uint64_t`."
+    },
+    {
+     "k": "deniz",
+     "m": "Bu dükkânın levhaları \"en az\" demiyor.",
+     "d": "saskin"
+    },
+    {
+     "k": "bayt",
+     "m": "Burada \"tam\" yazıyor. `int32_t` her yerde tam 32 bitlik işaretli tamsayı. Baştaki `u` unsigned demek: `uint8_t` tam 8 bit işaretsiz.",
+     "d": "sevinc",
+     "bit": "00100000"
+    },
+    {
+     "k": "deniz",
+     "m": "`int` zaten 4 bayt değil mi? Neden ayrı bir dükkân?",
+     "d": "dusunceli"
+    },
+    {
+     "k": "bayt",
+     "m": "Bugün senin makinende. Ama standart hâlâ en az 16 bit diyor. Bir dosya biçimi, bir ağ paketi ya da bir çamaşır makinesinin küçük işlemcisi \"bu alan 4 bayt\" diyorsa, orada tahmine yer yok.",
+     "d": "notr",
+     "bit": "00100000"
+    },
+    {
+     "k": "anlatici",
+     "m": "Rafın ucunda uzun gölgeli bir kalıp: `size_t`."
+    },
+    {
+     "k": "bayt",
+     "m": "Bellekteki boyutları ve dizi indekslerini tutan işaretsiz tür. `sizeof`'un sonucu bu türdendir. İşaretsiz, çünkü bir boyut negatif olamaz.",
+     "d": "notr",
+     "bit": "00000100"
+    }
+   ],
+   "kod": "#include <stdio.h>\n#include <stdint.h>\n\nint main(void)\n{\n    int32_t kasa = 2000000000;\n    printf(\"%d\\n\", kasa);\n    printf(\"%zu\\n\", sizeof(kasa));\n    return 0;\n}\n\n$ ./atolye\n2000000000\n4",
+   "secim": null,
+   "bulmaca": {
+    "tur": "bosluk",
+    "soru": "Bir dosya biçimi \"bu alan tam 32 bitlik işaretli tamsayıdır\" diyor ve `INT_MAX` da kullanılacak. Boşluklara ne gelir?",
+    "kod": "#include <stdio.h>\n#include <___>\n#include <stdint.h>\n\nint main(void)\n{\n    ___ kasa = 2000000000;\n    printf(\"%d\\n\", INT_MAX - kasa);\n    return 0;\n}",
+    "kabul": [
+     [
+      "limits.h"
+     ],
+     [
+      "int32_t"
+     ]
+    ],
+    "ipucu": "Sınırlar bir kolide, kesin ölçüler bir atölyede.",
+    "aciklama": "`INT_MAX` gibi sınırlar `<limits.h>` içindedir. Boyutun önemli olduğu yerlerde (dosya biçimleri, ağ, gömülü sistemler) `<stdint.h>`'teki `int32_t` gibi boyutu kesin türler kullanılır; `int`'in boyutu ise sistemden sisteme değişebilir.",
+    "basari": [
+     {
+      "k": "bayt",
+      "m": "Kesin ölçü, kesin sınır. Kâzım gurur duyardı.",
+      "d": "sevinc",
+      "bit": "11111111"
+     }
+    ],
+    "kitapRef": "4.4"
+   },
+   "sonraki": "b5-17"
+  },
+  {
+   "id": "b5-17",
+   "yer": "carsi",
+   "baslik": "Kapanış · Şafak",
+   "kitapRef": "4",
+   "satirlar": [
+    {
+     "k": "anlatici",
+     "m": "Sandık hâlâ meydanda. Deniz önüne üç tabela diker: INT GÖZLÜĞÜYLE: 1078530011 · FLOAT GÖZLÜĞÜYLE: 3.14159274… · BİTLER: AYNI."
+    },
+    {
+     "k": "deniz",
+     "m": "İki vaka, iki son. Sayaç kurala uydu ve sarıldı. Bakiye kuralın bittiği yere yürüdü.",
+     "d": "dusunceli"
+    },
+    {
+     "k": "deniz",
+     "m": "Pilottaki iki farklı sayı, Bellek Sokağı'ndaki çöp değer, şimdi taşan bakiye… Her vaka Sis'i gösteriyor.",
+     "d": "gergin"
+    },
+    {
+     "k": "sis",
+     "m": "Uzakta, Kıyı Feneri'nin ışığında sisin içinde bir şekil belirir gibi olur, sonra kaybolur."
+    },
+    {
+     "k": "bayt",
+     "m": "Bir şey daha var. Çarşının uç köşesindeki kuyumcunun terazisi hep bir toz kadar eksik tartıyor. Kuruşlar kayboluyor.",
+     "d": "dusunceli",
+     "bit": "00111100"
+    },
+    {
+     "k": "deniz",
+     "m": "Kuyumcu mu?",
+     "d": "saskin"
+    },
+    {
+     "k": "bayt",
+     "m": "Kayan virgül kuyumcusu.",
+     "d": "notr",
+     "bit": "00111100"
+    }
+   ],
+   "kod": null,
+   "secim": null,
+   "bulmaca": null,
+   "sonraki": null
+  }
+ ],
+ "akilda": [
+  "Tür iki şey söyler: kutu kaç bayt yer kaplar ve içindeki bitler nasıl okunur. Aynı 4 bayt `int` gözlüğüyle bir tamsayı, `float` gözlüğüyle bambaşka bir ondalıklı sayıdır.",
+  "C standardı kesin boyut değil, en az boyut belirler. Tamsayı için varsayılan seçim `int`. `long` Windows'ta 4, Linux/macOS'ta 8 bayt.",
+  "`unsigned` türler 0'ın altına inemez; taşınca kilometre sayacı gibi sarılır ve bu tanımlıdır.",
+  "İşaretli taşma UB'dir; derleyici taşmanın olmayacağını varsayar. Önceden kontrol et ya da daha büyük tür seç; sınırlar `<limits.h>`'te.",
+  "`char`'ın işareti sisteme bağlıdır; ham baytta `unsigned char` yaz. Boyut önemliyse `<stdint.h>`: `int32_t`, `uint8_t`. Boyutlar için işaretsiz `size_t`."
+ ],
+ "fragman": "Kuyumcunun terazisinde 0,1 ile 0,2 toplanıyor ama 0,3'ü tutmuyor; kimlik dairesinde \"ş\" kapıdan tek başına sığmıyor. Ve Kıyı Feneri'nde sezonun sorusu sonunda cevabını buluyor: Sis nedir? Sezon finali: Kayan Virgül."
+}

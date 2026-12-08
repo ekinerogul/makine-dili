@@ -1,0 +1,1031 @@
+{
+  "no": 6,
+  "ad": "Kayan Virgül",
+  "kitap": [
+    "4.5",
+    "4.6",
+    "4.7",
+    "4.8",
+    "4.9"
+  ],
+  "ozet": "Sezon finali. Kuyumcunun terazisinden kuruşlar kayboluyor, kimlik dairesinde her harf bir sayı taşıyor. Deniz, Kıyı Feneri'nde sezonun en büyük sorusunun cevabını arıyor.",
+  "baslangic": "b6-01",
+  "sahneler": [
+    {
+      "id": "b6-01",
+      "yer": "carsi",
+      "baslik": "Soğuk açılış · Kayan virgül kuyumcusu",
+      "kitapRef": "4.5",
+      "satirlar": [
+        {
+          "k": "anlatici",
+          "m": "Çarşının uç köşesinde sıcak ışıklı bir dükkân. Tabelada: KAYAN VİRGÜL · ÇOK BÜYÜĞÜ DE TARTARIZ, ÇOK KÜÇÜĞÜ DE."
+        },
+        {
+          "k": "anlatici",
+          "m": "Sol kefeye 0,1 gram altın tozu, yanına 0,2 gram. Sağ kefede 0,3 gramlık bir külçe. Terazi dengeye gelmez; ibre gözle zor görülecek kadar kayar."
+        },
+        {
+          "k": "deniz",
+          "m": "0,1 artı 0,2. Bunu ilkokulda öğrendim. Neden dengede değil?",
+          "d": "saskin"
+        },
+        {
+          "k": "bayt",
+          "m": "Kuyumcu her sabah aynı şeyi deniyor, her sabah aynı sonuç. Kuruşlar böyle kayboluyor.",
+          "d": "gergin",
+          "bit": "00100100"
+        },
+        {
+          "k": "anlatici",
+          "m": "Defterde kırmızı mürekkeple: `0.1 + 0.2 = 0.30000000000000004`."
+        },
+        {
+          "k": "deniz",
+          "m": "Sondaki 4 nereden çıktı?",
+          "d": "dusunceli"
+        },
+        {
+          "k": "bayt",
+          "m": "Bu dükkânın sırrı. Ve sezonun son vakası.",
+          "d": "notr",
+          "bit": "01000000"
+        }
+      ],
+      "kod": null,
+      "secim": null,
+      "bulmaca": null,
+      "sonraki": "b6-02"
+    },
+    {
+      "id": "b6-02",
+      "yer": "arsiv",
+      "baslik": "Arşiv · Ortak dil arayışı",
+      "kitapRef": "4.6",
+      "satirlar": [
+        {
+          "k": "arsivci",
+          "m": "1960'lardan önce her bilgisayar üreticisi harfleri kendi sayılarıyla kodluyordu. Bir makinenin \"A\"sı ötekinin anlamsız bir işaretiydi."
+        },
+        {
+          "k": "arsivci",
+          "m": "1963'te Amerikan standartlar kurumu ASCII'yi yayımladı. 1967'deki revizyonla tablo bugünkü biçimini aldı; küçük harfler de yerini buldu. Büyük A 65, küçük a 97, rakam sıfır 48."
+        },
+        {
+          "k": "arsivci",
+          "m": "Ondalıklı sayılarda da her üretici kendi biçimini kullanıyordu. 1985'te IEEE 754 standardı yayımlandı; bugün neredeyse bütün işlemciler `float` için 4, `double` için 8 baytlık IEEE 754 biçimlerini kullanır."
+        },
+        {
+          "k": "arsivci",
+          "m": "1992'de tasarlanan UTF-8, dünyanın bütün yazılarını kodlarken ASCII karakterlerini tek baytta bıraktı; ç, ş, ğ gibi harflere birden fazla bayt verdi."
+        },
+        {
+          "k": "deniz",
+          "m": "Benim adımdaki harflerin hepsi ASCII'de var. Ama ş tek kutuya sığmıyor.",
+          "d": "dusunceli"
+        }
+      ],
+      "kod": null,
+      "secim": null,
+      "bulmaca": null,
+      "sonraki": "b6-03"
+    },
+    {
+      "id": "b6-03",
+      "yer": "carsi",
+      "baslik": "Perde 1 · 0,1 neden tam yazılamaz?",
+      "kitapRef": "4.5",
+      "satirlar": [
+        {
+          "k": "bayt",
+          "m": "Bir soru: 1'i 3'e böl, onluk sistemde yaz.",
+          "d": "notr",
+          "bit": "00000011"
+        },
+        {
+          "k": "deniz",
+          "m": "0,3333… Bitmez. Bir yerde kesmem gerekir.",
+          "d": "dusunceli"
+        },
+        {
+          "k": "bayt",
+          "m": "Bilgisayar sayıları ikilik sistemde tutar. Sen 1/3'ü tam yazamadığın gibi, o da 0,1'i ikilikte tam yazamaz. Kestiği yerde küçük bir kırıntı kalır.",
+          "d": "notr",
+          "bit": "00000011"
+        },
+        {
+          "k": "anlatici",
+          "m": "Bayt terazinin ekranının arkasındaki kapağı açar; içeride `0.1`'in gerçekten saklandığı 64 lamba yanıp sönüyor. Değerler IEEE 754 `double` biçiminde python ile doğrulandı."
+        },
+        {
+          "k": "deniz",
+          "m": "Toplam biraz yukarıda, 0,3'ün kendisi biraz aşağıda. İkisi aynı kutuya düşmüyor.",
+          "d": "saskin"
+        },
+        {
+          "k": "bayt",
+          "m": "Bellekte toplam `3FD3333333333334`, 0,3 ise `3FD3333333333333`. 64 bitin yalnız en sonu farklı.",
+          "d": "dusunceli",
+          "bit": "00110100"
+        }
+      ],
+      "kod": "0.1  olarak saklanan:  0.1000000000000000055511151231257827...\n0.2  olarak saklanan:  0.2000000000000000111022302462515654...\n0.1 + 0.2 sonucu:      0.3000000000000000444089209850062616...\n0.3  olarak saklanan:  0.2999999999999999888977697537484345...",
+      "secim": null,
+      "bulmaca": null,
+      "sonraki": "b6-04"
+    },
+    {
+      "id": "b6-04",
+      "yer": "carsi",
+      "baslik": "Perde 1 · Terazinin cevabı",
+      "kitapRef": "4.5",
+      "satirlar": [
+        {
+          "k": "bayt",
+          "m": "Bir C programına soralım. `==` iki değer eşitse `1`, değilse `0` verir.",
+          "d": "notr",
+          "bit": "00000001"
+        },
+        {
+          "k": "deniz",
+          "m": "Kural şu o zaman: iki ondalıklı sayıyı `==` ile karşılaştırma.",
+          "d": "dusunceli"
+        },
+        {
+          "k": "bayt",
+          "m": "Onun yerine aralarındaki farkın çok küçük bir sayıdan az olup olmadığına bakılır. O ölçüm için koşullar gerekiyor; sezon 2'nin işi.",
+          "d": "notr",
+          "bit": "00000001"
+        },
+        {
+          "k": "deniz",
+          "m": "Yani: 0,1 ikilikte tam yazılamaz, bu yüzden `0.1 + 0.2` tam `0.3` etmez. Ondalıklı sayıları `==` ile karşılaştırma.",
+          "d": "dusunceli"
+        }
+      ],
+      "kod": "#include <stdio.h>\n\nint main(void)\n{\n    double a = 0.1;\n    double b = 0.2;\n    double toplam = a + b;\n    printf(\"%d\\n\", toplam == 0.3);\n    return 0;\n}\n\n$ ./terazi\n0",
+      "secim": null,
+      "bulmaca": {
+        "tur": "cikti",
+        "soru": "Bu satırlar ne yazdırır?",
+        "kod": "double toplam = 0.1 + 0.2;\nprintf(\"%d\\n\", toplam == 0.3);",
+        "secenekler": [
+          "1",
+          "0",
+          "0.3",
+          "Derlenmez"
+        ],
+        "dogru": 1,
+        "yanlisTepki": {
+          "0": [
+            {
+              "k": "bayt",
+              "m": "Matematikte eşitler. Ama bellekte iki ayrı desen: ...34 ile ...33.",
+              "d": "notr",
+              "bit": "00000001"
+            }
+          ],
+          "2": [
+            {
+              "k": "bayt",
+              "m": "`==` bir karşılaştırma; sonucu 1 ya da 0 olan bir tamsayı. `%d` onu yazdırır.",
+              "d": "notr",
+              "bit": "00000001"
+            }
+          ],
+          "3": [
+            {
+              "k": "bayt",
+              "m": "Derlenir. Sorun derleyicide değil, 0,1'in ikilik yazımında.",
+              "d": "notr",
+              "bit": "00000001"
+            }
+          ]
+        },
+        "ipucu": "Terazinin ibresini hatırla.",
+        "aciklama": "0,1 ve 0,2 ikilik sistemde tam yazılamaz; toplamları, `0.3` olarak saklanan değerle bit bit aynı değildir. Bu yüzden `==` 0 verir. Bu tanımsız davranış değil; her seferinde 0 çıkar. Ondalıklı sayılar `==` ile karşılaştırılmaz.",
+        "basari": [
+          {
+            "k": "deniz",
+            "m": "Sıfır. Terazi yalan söylemiyormuş; ikilik konuşuyormuş.",
+            "d": "sevinc"
+          },
+          {
+            "k": "bayt",
+            "m": "Vakanın ilk ipucu.",
+            "d": "sevinc",
+            "bit": "11110000"
+          }
+        ],
+        "kitapRef": "4.5"
+      },
+      "sonraki": "b6-05"
+    },
+    {
+      "id": "b6-05",
+      "yer": "carsi",
+      "baslik": "Perde 1 · İki terazi",
+      "kitapRef": "4.5",
+      "satirlar": [
+        {
+          "k": "anlatici",
+          "m": "Arka odada iki terazi: 4 baytlık FLOAT ve 8 baytlık DOUBLE."
+        },
+        {
+          "k": "bayt",
+          "m": "Bunlara kayan noktalı (floating-point) sayı denir: virgülün yeri sayının büyüklüğüne göre kayar. Aynı baytlarla hem bir galaksiyi hem bir tozu tartarsın, ama basamak sayısı sınırlı.",
+          "d": "notr",
+          "bit": "00001000"
+        },
+        {
+          "k": "bayt",
+          "m": "`float`: 4 bayt, yaklaşık 6–7 güvenilir basamak. `double`: 8 bayt, yaklaşık 15–16 basamak.",
+          "d": "notr",
+          "bit": "00000100"
+        },
+        {
+          "k": "deniz",
+          "m": "`float` 16777217 ile 16777216'yı ayıramıyor. `double` ayırıyor.",
+          "d": "saskin"
+        },
+        {
+          "k": "bayt",
+          "m": "Sabitlere de bak: `98.6` bir `double` sabittir; `float` istiyorsan `98.6f` yazarsın. `98.6f` bellekte 98.59999847… diye durur; bu yüzden ikisi eşit çıkmıyor.",
+          "d": "dusunceli",
+          "bit": "00000100"
+        },
+        {
+          "k": "deniz",
+          "m": "Ondalıklı sabitler varsayılan olarak `double`. O zaman aksi için neden yoksa `double`.",
+          "d": "dusunceli"
+        }
+      ],
+      "kod": "#include <stdio.h>\n\nint main(void)\n{\n    float f = 16777217.0f;\n    double d = 16777217.0;\n    printf(\"%d\\n\", f == 16777216.0f);\n    printf(\"%d\\n\", d == 16777216.0);\n    printf(\"%d\\n\", 98.6f == 98.6);\n    return 0;\n}\n\n$ ./iki_terazi\n1\n0\n0",
+      "secim": {
+        "soru": "Deniz ne sorar?",
+        "secenekler": [
+          {
+            "m": "Neden \"kayan\" nokta?",
+            "tepki": [
+              {
+                "k": "bayt",
+                "m": "Çünkü virgül sabit bir yerde durmaz. Sayı büyüdükçe sağa, küçüldükçe sola kayar; basamak sayısı aynı kalır.",
+                "d": "notr",
+                "bit": "00001000"
+              }
+            ]
+          },
+          {
+            "m": "Ya `float` daha hassassa?",
+            "tepki": [
+              {
+                "k": "bayt",
+                "m": "Tersine: `float` 4 bayt, 6–7 basamak. `double` 8 bayt, 15–16 basamak. Hassas olan `double`.",
+                "d": "notr",
+                "bit": "00000100"
+              }
+            ]
+          }
+        ]
+      },
+      "bulmaca": null,
+      "sonraki": "b6-06"
+    },
+    {
+      "id": "b6-06",
+      "yer": "carsi",
+      "baslik": "Perde 1 · Kaybolan kuruşlar",
+      "kitapRef": "4.5",
+      "satirlar": [
+        {
+          "k": "anlatici",
+          "m": "Kuyumcunun defteri: 10,50 liralık bir yüzük, 1,75 lira indirim. Ondalıklı tutulan hesaplar ay sonunda kuruş kuruş kaymış."
+        },
+        {
+          "k": "deniz",
+          "m": "Para ondalıklı tutulmamalı, değil mi?",
+          "d": "dusunceli"
+        },
+        {
+          "k": "bayt",
+          "m": "Tutarı kuruş cinsinden tamsayı olarak tut. Tamsayıda kırıntı olmaz.",
+          "d": "sevinc",
+          "bit": "00000001"
+        },
+        {
+          "k": "deniz",
+          "m": "875 kuruş: 8 lira 75 kuruş, tam olarak. Kimse çalmamış; terazi ikilik konuşuyormuş.",
+          "d": "sevinc"
+        }
+      ],
+      "kod": "#include <stdio.h>\n\nint main(void)\n{\n    int fiyat_kurus = 1050;\n    int indirim_kurus = 175;\n    int kalan_kurus = fiyat_kurus - indirim_kurus;\n    printf(\"%d\\n\", kalan_kurus);\n    return 0;\n}\n\n$ ./kasa\n875",
+      "secim": null,
+      "bulmaca": {
+        "tur": "coktan",
+        "soru": "Kuyumcu yeni bir kasa programı yazdırıyor. 12,99 liralık bir ürünün fiyatını nasıl saklamalı?",
+        "secenekler": [
+          "`float fiyat = 12.99f;`",
+          "`double fiyat = 12.99;`",
+          "`int fiyat_kurus = 1299;`",
+          "`char fiyat = 12.99;`"
+        ],
+        "dogru": 2,
+        "yanlisTepki": {
+          "0": [
+            {
+              "k": "bayt",
+              "m": "`float` 6–7 basamak taşır ve 12,99'u ikilikte tam yazamaz. Kırıntılar birikir.",
+              "d": "notr",
+              "bit": "00000001"
+            }
+          ],
+          "1": [
+            {
+              "k": "bayt",
+              "m": "`double` daha hassas, ama yine tam değil. Kuruşlar yavaşça kayar.",
+              "d": "notr",
+              "bit": "00000001"
+            }
+          ],
+          "3": [
+            {
+              "k": "bayt",
+              "m": "`char` 1 baytlık bir tamsayı; ondalık tutamaz, 12,99 liraya da yetmez.",
+              "d": "notr",
+              "bit": "00000001"
+            }
+          ]
+        },
+        "ipucu": "Kırıntı olmayan tür hangisi?",
+        "aciklama": "Ondalıklı türler 12,99 gibi değerleri ikilikte tam yazamaz; kırıntılar toplandıkça kuruşlar kayar. Para hesaplarında tutar kuruş cinsinden tamsayıyla tutulur: 1299 kuruş tam ve kesindir.",
+        "basari": [
+          {
+            "k": "bayt",
+            "m": "Kuruşlar bulundu. İlk vaka kapandı.",
+            "d": "sevinc",
+            "bit": "11111111"
+          }
+        ],
+        "kitapRef": "4.5"
+      },
+      "sonraki": "b6-07"
+    },
+    {
+      "id": "b6-07",
+      "yer": "carsi",
+      "baslik": "Perde 2 · Kimlik dairesi",
+      "kitapRef": "4.6",
+      "satirlar": [
+        {
+          "k": "anlatici",
+          "m": "Uzun bir resmî salon. Her harfin bir kimlik kartı var: ön yüzünde harf, arka yüzünde sayı. Duvarda devasa bir ASCII tablosu."
+        },
+        {
+          "k": "deniz",
+          "m": "Kartın ön yüzünde A, arka yüzünde 65.",
+          "d": "saskin"
+        },
+        {
+          "k": "bayt",
+          "m": "Bellekte kartın ön yüzü hiç durmaz, yalnız arka yüzü durur. `char` 1 bayttır ve aslında bir tamsayıdır. Ekrana harf olarak çıkması, o sayının ASCII tablosundan okunmasıdır.",
+          "d": "notr",
+          "bit": "00000001"
+        },
+        {
+          "k": "deniz",
+          "m": "Yani harf, o sayının gözlüğü.",
+          "d": "dusunceli"
+        },
+        {
+          "k": "bayt",
+          "m": "Geçen bölümden kalan gözlük merakı. Hadi, beni A yap.",
+          "d": "sevinc",
+          "bit": "00000000"
+        }
+      ],
+      "kod": null,
+      "secim": null,
+      "bulmaca": {
+        "tur": "bit",
+        "soru": "Bayt'ın lambalarını `'A'` karakterinin bellekteki değerine getir (ASCII).",
+        "baslangic": "00000000",
+        "hedef": "01000001",
+        "ipucu": "Kimlik kartının arka yüzünde 65 yazıyordu.",
+        "aciklama": "`'A'` ASCII'de 65'tir; 65 = 64 + 1, yani ikilikte 01000001. Bellekte karakterin kendisi değil, onu temsil eden bu sayı durur.",
+        "basari": [
+          {
+            "k": "anlatici",
+            "m": "Bayt'ın lambaları `01000001` olur. Aynada bir an bir harfe dönüşmüş gibi görünür."
+          },
+          {
+            "k": "bayt",
+            "m": "Şimdi bana bir ekle.",
+            "d": "sevinc",
+            "bit": "01000001"
+          },
+          {
+            "k": "deniz",
+            "m": "66. Tabloya bakıyorum… B.",
+            "d": "sevinc"
+          }
+        ],
+        "kitapRef": "4.6"
+      },
+      "sonraki": "b6-08"
+    },
+    {
+      "id": "b6-08",
+      "yer": "carsi",
+      "baslik": "Perde 2 · '7' ile 7",
+      "kitapRef": "4.6",
+      "satirlar": [
+        {
+          "k": "deniz",
+          "m": "`%c` sayıyı harf gözlüğüyle yazdırıyor, `%d` sayı gözlüğüyle. Aynı kutu, iki gözlük.",
+          "d": "dusunceli"
+        },
+        {
+          "k": "anlatici",
+          "m": "Gişede `7` öne çıkar. Kimlik kartının arkasında: 55."
+        },
+        {
+          "k": "deniz",
+          "m": "Dur. Rakam 7'nin kartında 55 yazıyor.",
+          "d": "saskin"
+        },
+        {
+          "k": "bayt",
+          "m": "Çünkü `'7'` bir karakter, `7` bir sayı. Tek tırnaktaki `'7'`, 55'e karşılık gelen karakterdir.",
+          "d": "notr",
+          "bit": "00110111"
+        },
+        {
+          "k": "bayt",
+          "m": "Rakamlar ASCII'de sıralı: `'0'` 48 … `'7'` 55. `'0'`'ı çıkarırsan rakamın kendisi kalır: `'7' - '0'` = 7.",
+          "d": "sevinc",
+          "bit": "00000111"
+        },
+        {
+          "k": "deniz",
+          "m": "Ve `\"42\"` diye çift tırnakla yazarsam, o da sayı değil, metin.",
+          "d": "dusunceli"
+        },
+        {
+          "k": "deniz",
+          "m": "Yani: `char` bir tamsayıdır. `'A'` 65, `'a'` 97, `'0'` 48. `'A' + 1` = `'B'`; `'7' - '0'` = 7; `'7'` ile `7` farklıdır.",
+          "d": "dusunceli"
+        }
+      ],
+      "kod": "#include <stdio.h>\n\nint main(void)\n{\n    char harf = 'A';\n    printf(\"%c\\n\", harf + 1);\n    printf(\"%d\\n\", harf);\n    printf(\"%d\\n\", 'a');\n    printf(\"%d\\n\", '0');\n    printf(\"%d\\n\", '7' - '0');\n    printf(\"%d\\n\", '7');\n    return 0;\n}\n\n$ ./kimlik\nB\n65\n97\n48\n7\n55",
+      "secim": null,
+      "bulmaca": {
+        "tur": "eslestir",
+        "soru": "Kimlik kartlarını arka yüzleriyle eşleştir.",
+        "ciftler": [
+          [
+            "`'a'`",
+            "97"
+          ],
+          [
+            "`'0'`",
+            "48"
+          ],
+          [
+            "`'7' - '0'`",
+            "7"
+          ],
+          [
+            "`'A' + 1`",
+            "66, yani `'B'`"
+          ]
+        ],
+        "ipucu": "Rakamlar 48'den, büyük harfler 65'ten, küçük harfler 97'den başlar.",
+        "aciklama": "`char` bir tamsayı olduğu için onunla aritmetik yapılır. `'A' + 1` 66'dır, yani `'B'`. Rakam karakterleri sıralı dizildiği için `'7' - '0'` = 55 − 48 = 7 olur.",
+        "basari": [
+          {
+            "k": "bayt",
+            "m": "Kimlik dairesinin bütün kartları sende.",
+            "d": "sevinc",
+            "bit": "11111111"
+          }
+        ],
+        "kitapRef": "4.6"
+      },
+      "sonraki": "b6-09"
+    },
+    {
+      "id": "b6-09",
+      "yer": "carsi",
+      "baslik": "Perde 2 · Tek tırnak, çift tırnak, ş",
+      "kitapRef": "4.6",
+      "satirlar": [
+        {
+          "k": "anlatici",
+          "m": "Arka odada iki çekmece: TEK TIRNAK ve ÇİFT TIRNAK. `'A'` tek kutuda; `\"A\"` iki kutu kaplıyor: `41` ve `00`."
+        },
+        {
+          "k": "deniz",
+          "m": "Aynı A, iki kutu. İkinci kutudaki sıfır kim?",
+          "d": "saskin"
+        },
+        {
+          "k": "bayt",
+          "m": "Sonlandırıcı: `'\\0'`, değeri 0 olan karakter. Çift tırnak bir dize oluşturur ve her dizenin sonunda sessiz bir bekçi durur. `\"A\"` iki bayttır.",
+          "d": "notr",
+          "bit": "00000000"
+        },
+        {
+          "k": "deniz",
+          "m": "\"ş\" üç bayt mı?",
+          "d": "saskin"
+        },
+        {
+          "k": "bayt",
+          "m": "İkisi ş'nin kendisi: UTF-8'de `C5 9F`. Üçüncüsü yine sonlandırıcı. Türkçe karakterler ASCII'de yoktur; tek bir `char`'a sığmaz.",
+          "d": "dusunceli",
+          "bit": "11000101"
+        },
+        {
+          "k": "deniz",
+          "m": "Kendi adım D, e, n, i, z: hepsi tek kutu. Bodrum da öyle.",
+          "d": "sevinc"
+        },
+        {
+          "k": "deniz",
+          "m": "Yani: tek tırnak karakter, çift tırnak dizedir. `\"A\"` iki bayttır. Türkçe karakterler UTF-8'de 2 bayttır.",
+          "d": "dusunceli"
+        }
+      ],
+      "kod": "#include <stdio.h>\n\nint main(void)\n{\n    printf(\"%zu\\n\", sizeof(\"A\"));\n    printf(\"%zu\\n\", sizeof(\"ş\"));\n    return 0;\n}\n\n$ ./cekmece      (kaynak dosya UTF-8)\n2\n3",
+      "secim": null,
+      "bulmaca": null,
+      "sonraki": "b6-10"
+    },
+    {
+      "id": "b6-10",
+      "yer": "carsi",
+      "baslik": "Perde 2 · Kaçış kapısı",
+      "kitapRef": "4.7",
+      "satirlar": [
+        {
+          "k": "anlatici",
+          "m": "Dairenin yan kapısının üstünde tek bir işaret: `\\`. İçeriden bir `\\n` çıkar; iki karakter gibi görünüyor ama kimlik kartında tek sayı var: 10."
+        },
+        {
+          "k": "bayt",
+          "m": "Kaçış dizileri (escape sequences). Yazdırılamayan ya da özel anlamı olan karakterler `\\` ile yazılır. Her biri **tek bir** karakterdir.",
+          "d": "notr",
+          "bit": "00001010"
+        },
+        {
+          "k": "bayt",
+          "m": "`\\n` yeni satır, `\\t` sekme, `\\\\` ters çizginin kendisi, `\\'` tek tırnak, `\\\"` dize içinde çift tırnak, `\\0` değeri 0 olan ve dizelerin sonunu işaretleyen karakter. Bir de `\\r` satır başı ve `\\a` uyarı sesi.",
+          "d": "notr",
+          "bit": "00001001"
+        },
+        {
+          "k": "deniz",
+          "m": "`sizeof(\"\\n\")` 2: bir `\\n`, bir sonlandırıcı. Demek `\\n` gerçekten tek karakter.",
+          "d": "sevinc"
+        },
+        {
+          "k": "bayt",
+          "m": "Ya `\\\\` neden gerekli?",
+          "d": "dusunceli",
+          "bit": "01011100"
+        },
+        {
+          "k": "deniz",
+          "m": "Tek `\\` yazarsam derleyici \"kaçış başlıyor\" sanar. Ters çizginin kendisini istiyorsam onu da kaçırırım.",
+          "d": "dusunceli"
+        }
+      ],
+      "kod": "#include <stdio.h>\n\nint main(void)\n{\n    printf(\"%d\\n\", '\\n');\n    printf(\"%d\\n\", '\\t');\n    printf(\"%d\\n\", '\\\\');\n    printf(\"%d\\n\", '\\0');\n    printf(\"%zu\\n\", sizeof(\"\\n\"));\n    return 0;\n}\n\n$ ./kacis\n10\n9\n92\n0\n2",
+      "secim": null,
+      "bulmaca": null,
+      "sonraki": "b6-11"
+    },
+    {
+      "id": "b6-11",
+      "yer": "tercume",
+      "baslik": "Perde 2 · Takılan mektup",
+      "kitapRef": "4.7",
+      "satirlar": [
+        {
+          "k": "anlatici",
+          "m": "Kaçış kapısından bir mektup geçmeye çalışır ve takılır. Dilek'in tercüme odasından kırmızı bir not gelir."
+        },
+        {
+          "k": "dilek",
+          "m": "Bu satırda bir dize erken bitiyor. Ardından gelen kelimeyi tanımıyorum."
+        },
+        {
+          "k": "deniz",
+          "m": "Hangi satır, ve neden?",
+          "d": "dusunceli"
+        },
+        {
+          "k": "bayt",
+          "m": "Hata mesajı hangi istasyondan geldiğini söyler. Bu not tercüme odasından: derleme aşaması.",
+          "d": "notr",
+          "bit": "00100010"
+        }
+      ],
+      "kod": null,
+      "secim": null,
+      "bulmaca": {
+        "tur": "hata",
+        "soru": "Bayt bir alıntı yazdırmak istedi. Dilek'in notu: `h.c:5:28: error: expected ')' before 'Merhaba'`. Hangi satır hatalı ve neden?",
+        "kod": "#include <stdio.h>\n\nint main(void)\n{\n    printf(\"Bayt dedi ki: \"Merhaba\"\\n\");\n    return 0;\n}",
+        "hataSatiri": 5,
+        "secenekler": [
+          "Dizenin içindeki `\"` dizeyi erken bitiriyor; `\\\"` yazılmalı.",
+          "`\\n` iki karakter olduğu için dizeye sığmıyor.",
+          "`printf` büyük harfle yazılmalı.",
+          "Satırın sonunda `;` eksik."
+        ],
+        "dogru": 0,
+        "ipucu": "Derleyici `Merhaba`'yı dizenin dışında görüyor.",
+        "aciklama": "İkinci `\"` dizeyi bitirir; derleyici `Merhaba`'yı dizenin dışında, anlamsız bir ad olarak görür ve derleme aşamasında durur. Dize içindeki çift tırnak `\\\"` kaçış dizisiyle yazılır: `printf(\"Bayt dedi ki: \\\"Merhaba\\\"\\n\");`",
+        "basari": [
+          {
+            "k": "dilek",
+            "m": "Şimdi okuyabiliyorum. Mektup geçebilir."
+          },
+          {
+            "k": "bayt",
+            "m": "Kaçış kapısı açıldı.",
+            "d": "sevinc",
+            "bit": "00100010"
+          }
+        ],
+        "kitapRef": "4.7"
+      },
+      "sonraki": "b6-12"
+    },
+    {
+      "id": "b6-12",
+      "yer": "carsi",
+      "baslik": "Perde 3 · Çarşı tartısı",
+      "kitapRef": "4.8",
+      "satirlar": [
+        {
+          "k": "anlatici",
+          "m": "Meydanın ortasında devasa bir kantar: SIZEOF. Hiçbir şey üstüne çıkmadan ekranında sayılar beliriyor."
+        },
+        {
+          "k": "deniz",
+          "m": "Daha yük gelmeden ağırlığı biliyor.",
+          "d": "saskin"
+        },
+        {
+          "k": "bayt",
+          "m": "Çünkü `sizeof` fonksiyon değil, **operatördür**. Sonucu program çalışmadan, derleme sırasında hesaplanır.",
+          "d": "notr",
+          "bit": "00000100"
+        },
+        {
+          "k": "deniz",
+          "m": "`x` hâlâ 5. Atama hiç yapılmadı.",
+          "d": "saskin"
+        },
+        {
+          "k": "bayt",
+          "m": "Kantar yalnız türe baktı: `int`, 4 bayt. İçindeki talimatı çalıştırmadı. Bu bir gösteri; gerçek kodda `sizeof`'un içine atama koyma.",
+          "d": "dusunceli",
+          "bit": "00000100"
+        },
+        {
+          "k": "bayt",
+          "m": "Sonucu `size_t` türündedir, `printf` ile `%zu` kullanılarak yazdırılır. `sizeof(char)` her zaman 1; ötekiler sisteme bağlı.",
+          "d": "notr",
+          "bit": "00000001"
+        },
+        {
+          "k": "deniz",
+          "m": "Boyutu ezberlemek yerine `sizeof` kullanırsam kodum her makinede doğru tartar.",
+          "d": "sevinc"
+        }
+      ],
+      "kod": "#include <stdio.h>\n\nint main(void)\n{\n    int x = 5;\n    size_t boyut = sizeof(x = x + 100);\n    printf(\"%zu\\n\", boyut);\n    printf(\"%d\\n\", x);\n    return 0;\n}\n\n$ ./tarti\n4\n5",
+      "secim": null,
+      "bulmaca": {
+        "tur": "bosluk",
+        "soru": "`sizeof`'un sonucunu yazdırmak için boşluğa ne gelir?",
+        "kod": "#include <stdio.h>\n\nint main(void)\n{\n    printf(\"___\\n\", sizeof(double));\n    return 0;\n}",
+        "kabul": [
+          [
+            "%zu"
+          ]
+        ],
+        "ipucu": "Sonuç `size_t` türünde.",
+        "aciklama": "`sizeof` bir türün ya da değişkenin kaç bayt olduğunu verir ve sonucu `size_t` türündedir. `size_t`, `printf` ile `%zu` kullanılarak yazdırılır.",
+        "basari": [
+          {
+            "k": "bayt",
+            "m": "Tartı senin. `double` için 8 yazacak, bu makinede.",
+            "d": "sevinc",
+            "bit": "00001000"
+          }
+        ],
+        "kitapRef": "4.8"
+      },
+      "sonraki": "b6-13"
+    },
+    {
+      "id": "b6-13",
+      "yer": "carsi",
+      "baslik": "Perde 3 · Boş dükkân",
+      "kitapRef": "4.9",
+      "satirlar": [
+        {
+          "k": "anlatici",
+          "m": "Çarşının son dükkânı. Tabelada tek kelime: VOID. İçi tamamen boş."
+        },
+        {
+          "k": "bayt",
+          "m": "`void` \"hiçbir tür, boş\" demek. Üç yerde karşına çıkar.",
+          "d": "notr",
+          "bit": "00000000"
+        },
+        {
+          "k": "bayt",
+          "m": "Birincisi: değer döndürmeyen fonksiyonların dönüş türü. İş yapar, geriye bir şey vermez.",
+          "d": "notr",
+          "bit": "00000000"
+        },
+        {
+          "k": "bayt",
+          "m": "İkincisi: parametre almayan fonksiyonlar. `int main(void)` yazdığında parantezdeki `void` \"dışarıdan hiçbir şey almıyorum\" diyor.",
+          "d": "notr",
+          "bit": "00000000"
+        },
+        {
+          "k": "bayt",
+          "m": "Üçüncüsü kilitli bir kapı: `void *`, türü belirsiz işaretçi. İleriki bir konuda açılıyor.",
+          "d": "dusunceli",
+          "bit": "00000000"
+        },
+        {
+          "k": "deniz",
+          "m": "`main` ise `int` döndürüyor, Kapı Görevlisi'ne durum kodu bıraktığı için.",
+          "d": "dusunceli"
+        },
+        {
+          "k": "anlatici",
+          "m": "Dükkândan çıkarlar. Kıyı Feneri'nin ışığı ilk kez çarşının tam üstüne düşüyor."
+        }
+      ],
+      "kod": null,
+      "secim": null,
+      "bulmaca": null,
+      "sonraki": "b6-14"
+    },
+    {
+      "id": "b6-14",
+      "yer": "kiyi-feneri",
+      "baslik": "Final · Kıyı Feneri",
+      "kitapRef": "3.3",
+      "satirlar": [
+        {
+          "k": "anlatici",
+          "m": "Sezonun başladığı yer. Duvarda yazı: STANDART BURADA BİTER. Ötesi Sis; bu gece her zamankinden yakın."
+        },
+        {
+          "k": "deniz",
+          "m": "Altı bölüm boyunca her vaka buraya çıktı. Sis kim, Bayt? Programları kaçıran o mu?",
+          "d": "gergin"
+        },
+        {
+          "k": "bayt",
+          "m": "Sis kimse değil. Sis bir yer: C'nin kurallarının hiçbir şey söylemediği yer.",
+          "d": "dusunceli",
+          "bit": "00011000"
+        },
+        {
+          "k": "bayt",
+          "m": "Standart bir harita gibi; Sis, haritanın boş bıraktığı yer. Oraya giren bir şey bazen sağlam çıkar, bazen çıkmaz. Bazen bugün sağlam, yarın değil.",
+          "d": "dusunceli",
+          "bit": "00011000"
+        },
+        {
+          "k": "sis",
+          "m": "Sis duvarın üstünden buruşmuş bir kâğıt bırakır. Deniz açar: kendi el yazısı, pilotta yazdığı ilk program."
+        },
+        {
+          "k": "deniz",
+          "m": "Bu benim. İki kere çalıştırmıştım, iki farklı sayı çıkmıştı.",
+          "d": "saskin"
+        }
+      ],
+      "kod": null,
+      "secim": {
+        "soru": "Deniz ne der?",
+        "secenekler": [
+          {
+            "m": "Sis kötü mü?",
+            "tepki": [
+              {
+                "k": "bayt",
+                "m": "Kötü de değil, iyi de değil. Kural yoksa iyi ya da kötü de yok; yalnız tahmin edilemezlik var.",
+                "d": "dusunceli",
+                "bit": "00011000"
+              }
+            ]
+          },
+          {
+            "m": "Bu kâğıdın altında ne var?",
+            "tepki": [
+              {
+                "k": "bayt",
+                "m": "Bellek Sokağı'nı hatırla. Boş sanılan evdeki eşyalar.",
+                "d": "dusunceli",
+                "bit": "00011000"
+              }
+            ]
+          }
+        ]
+      },
+      "bulmaca": null,
+      "sonraki": "b6-15"
+    },
+    {
+      "id": "b6-15",
+      "yer": "kiyi-feneri",
+      "baslik": "Final · Sis'in sırrı",
+      "kitapRef": "3.3",
+      "satirlar": [
+        {
+          "k": "deniz",
+          "m": "`int puan;` Bildirdim ama ilklendirmedim, hem de fonksiyonun içinde. Kutuda önceki kiracının eşyası kaldı: çöp değer. Ve ben onu okudum.",
+          "d": "dusunceli"
+        },
+        {
+          "k": "anlatici",
+          "m": "Fenerin ışığında Dilek'in notu yeniden belirir: pilot gecesi uyarılar kapalı olduğu için hiç çıkmamış, Deniz'in ancak limandaki bekçi defterinde gördüğü not."
+        },
+        {
+          "k": "deniz",
+          "m": "`-Wall -Wextra` açık olsaydı, Dilek ilk gün söyleyecekti.",
+          "d": "dusunceli"
+        },
+        {
+          "k": "bayt",
+          "m": "Bu çarşının makinesinde o program bir kez `32766` yazdı; senin makinende başka bir şey, ertesi gün yine başka. Hangi sayının çıkacağını hiçbir kural söylemiyor. İşte Sis.",
+          "d": "notr",
+          "bit": "00011000"
+        },
+        {
+          "k": "deniz",
+          "m": "Pilotta ilklendirilmemiş değişken, Bellek Sokağı'nda çöp değer, çarşıda işaretli taşma. Hiçbiri hırsız değildi; hepsi kuralın sustuğu yere adım atmaktı.",
+          "d": "dusunceli"
+        },
+        {
+          "k": "bayt",
+          "m": "C seni korumaz. Sana güvenir ve söylediğini yapar. Kuralı bilen oraya girmez.",
+          "d": "notr",
+          "bit": "00111100"
+        },
+        {
+          "k": "deniz",
+          "m": "O zaman Sis'ten korkmam gerekmiyor. Haritayı bilmem gerekiyor.",
+          "d": "sevinc"
+        },
+        {
+          "k": "sis",
+          "m": "Sis, sanki duymuş gibi, bir adım geri çekilir. Fener tam bir tur döner."
+        }
+      ],
+      "kod": "#include <stdio.h>\n\nint main(void)\n{\n    int puan;\n    printf(\"%d\\n\", puan);\n    return 0;\n}\n\n$ gcc -std=c17 -Wall -Wextra puan.c -o puan\npuan.c: In function 'main':\npuan.c:6:5: warning: 'puan' is used uninitialized [-Wuninitialized]\n    6 |     printf(\"%d\\n\", puan);\n      |     ^~~~~~~~~~~~~~~~~~~~\npuan.c:5:9: note: 'puan' was declared here\n    5 |     int puan;\n      |         ^~~~",
+      "secim": null,
+      "bulmaca": null,
+      "sonraki": "b6-16"
+    },
+    {
+      "id": "b6-16",
+      "yer": "main-kapisi",
+      "baslik": "Final · Eve dönüş",
+      "kitapRef": "2.2",
+      "satirlar": [
+        {
+          "k": "anlatici",
+          "m": "Main Kapısı. Kapı Görevlisi'nin defterinde boş bir satır: DURUM KODU: ___."
+        },
+        {
+          "k": "anlatici",
+          "m": "Deniz programı düzeltip yeniden yazar. Kâzım paketi açar, Dilek bu kez not düşmez, Rıza `printf`'i kütüphaneden getirip bağlar. Saat bütün ışıklarını yakar ve programı tek nefeste çalıştırır."
+        },
+        {
+          "k": "kapi",
+          "m": "`main` bitti. Durum kodu: sıfır. Başarı."
+        },
+        {
+          "k": "deniz",
+          "m": "Neden sıfırın başarı olduğunu kapıda, ilk geldiğimde sormuştum. Hâlâ biraz tuhaf.",
+          "d": "dusunceli"
+        },
+        {
+          "k": "kapi",
+          "m": "Başarının tek bir yolu var, başarısızlığın pek çok. Sıfır \"sorun yok\" der; öteki sayılar neyin sorun olduğunu anlatmaya ayrılır."
+        },
+        {
+          "k": "anlatici",
+          "m": "Kapı aralanır. Ardında Deniz'in odası, ekranın öbür yüzünden görünüyor."
+        }
+      ],
+      "kod": "#include <stdio.h>\n\nint main(void)\n{\n    int puan = 0;\n    printf(\"%d\\n\", puan);\n    printf(\"Eve dönüyorum.\\n\");\n    return 0;\n}\n\n$ gcc -std=c17 -Wall -Wextra eve_donus.c -o eve_donus\n$ ./eve_donus\n0\nEve dönüyorum.\n$ echo $?\n0",
+      "secim": null,
+      "bulmaca": null,
+      "sonraki": "b6-17"
+    },
+    {
+      "id": "b6-17",
+      "yer": "main-kapisi",
+      "baslik": "Final · Veda",
+      "kitapRef": "3.1",
+      "satirlar": [
+        {
+          "k": "anlatici",
+          "m": "Bayt Deniz'in omzundan iner ve eşiğin Bellek Sokağı tarafında kalır."
+        },
+        {
+          "k": "deniz",
+          "m": "Gelmiyor musun?",
+          "d": "gergin"
+        },
+        {
+          "k": "bayt",
+          "m": "Ben bir baytım, Deniz. Benim evim burası.",
+          "d": "dusunceli",
+          "bit": "00000001"
+        },
+        {
+          "k": "bayt",
+          "m": "Ama yazdığın her programda, her değişkende bir yerlerde ben varım. `int` yazdığında dört kardeşimle beraber.",
+          "d": "sevinc",
+          "bit": "11111111"
+        },
+        {
+          "k": "deniz",
+          "m": "Bir dahaki programda seni ilklendireceğim. Söz.",
+          "d": "sevinc"
+        },
+        {
+          "k": "bayt",
+          "m": "Biliyorum. Bu yüzden Sis'ten korkmuyorum artık.",
+          "d": "sevinc",
+          "bit": "01000010"
+        },
+        {
+          "k": "deniz",
+          "m": "01000010, yani 66: B. Bayt.",
+          "d": "sevinc"
+        },
+        {
+          "k": "anlatici",
+          "m": "Deniz kapıdan geçer. Işık."
+        }
+      ],
+      "kod": null,
+      "secim": null,
+      "bulmaca": null,
+      "sonraki": "b6-18"
+    },
+    {
+      "id": "b6-18",
+      "yer": "deniz-oda",
+      "baslik": "Son kare · Gece, 03:13",
+      "kitapRef": "4",
+      "satirlar": [
+        {
+          "k": "anlatici",
+          "m": "Pilotun ilk karesi: aynı oda, aynı masa. Saat 03:13, pilottaki son karenin bir dakika sonrası. Terminalin son satırında `0`."
+        },
+        {
+          "k": "anlatici",
+          "m": "Defterin son sayfasında Deniz'in el yazısı: \"`char` bir tamsayıdır. Sis bir yerdir. Bayt = B.\""
+        },
+        {
+          "k": "anlatici",
+          "m": "Klavyenin köşesindeki küçük durum ışığı bir an yanıp söner. Deniz gülümser."
+        },
+        {
+          "k": "anlatici",
+          "m": "Ekranda kendiliğinden yeni bir pencere açılır: `sezon2.c`. İmleç yanıp söner ve bekler."
+        }
+      ],
+      "kod": "// Sezon 2: operatörler, koşullar, döngüler",
+      "secim": null,
+      "bulmaca": null,
+      "sonraki": null
+    }
+  ],
+  "akilda": [
+    "Tamsayı için `int`, ondalıklı için `double` varsayılan seçimlerdir; `float` 6–7, `double` 15–16 basamak taşır.",
+    "İşaretli taşma UB'dir; işaretsiz taşma sarılır.",
+    "Ondalıklı sayıları `==` ile karşılaştırma: `0.1 + 0.2` tam `0.3` etmez. Parayı kuruş cinsinden tamsayıyla tut.",
+    "`char` bir tamsayıdır (`'A'` = 65, `'0'` = 48); `'A'` karakter, `\"A\"` iki baytlık dizedir. Kaçış dizilerinin her biri tek karakterdir.",
+    "Boyutları ezberleme, `sizeof` kullan: derleme sırasında hesaplanır, sonucu `size_t`'dir, `%zu` ile yazdırılır. `void` \"boş\" demektir ve üç yerde çıkar."
+  ],
+  "fragman": "Sezon 2: Türler Çarşısı'nın ötesinde Operatörler Atölyesi açılıyor; 7'yi 2'ye bölünce neden 3,5 değil 3 çıktığı soruluyor. Yol ayrımlarında koşullar, kendi kuyruğunu yakalayan dönme dolapta döngüler bekliyor. Ve haritanın köşesinde sekiz lamba yanıp sönüyor: 01000010."
+}

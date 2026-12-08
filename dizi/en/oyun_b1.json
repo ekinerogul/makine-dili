@@ -1,0 +1,906 @@
+{
+ "no": 1,
+ "ad": "The Fog Shore",
+ "kitap": [
+  "0",
+  "1.1"
+ ],
+ "ozet": "A program run twice in the middle of the night gives two different numbers. Looking for the answer, Deniz finds herself inside the screen, at the foot of a lighthouse.",
+ "baslangic": "b1-01",
+ "sahneler": [
+  {
+   "id": "b1-01",
+   "yer": "deniz-oda",
+   "baslik": "Cold open · Night, 02:47",
+   "kitapRef": "0",
+   "satirlar": [
+    {
+     "k": "anlatici",
+     "m": "The room is dark. The only light comes from the Mac mini's screen. On the desk, a notebook copied out by hand, word for word; two small **?** marks in the margin."
+    },
+    {
+     "k": "anlatici",
+     "m": "Outside, Bodrum has gone quiet. Only the hum of the fridge and the click of the keyboard."
+    },
+    {
+     "k": "deniz",
+     "m": "I opened the box, now I'm looking inside. What could be in there?",
+     "d": "dusunceli"
+    },
+    {
+     "k": "anlatici",
+     "m": "Deniz types `gcc score.c -o score` in the terminal. The compiler doesn't say a word; the silence feels like approval."
+    },
+    {
+     "k": "anlatici",
+     "m": "`./score`. On the screen: `21845`. (The numbers here are examples; nobody can say what will really come out.)"
+    },
+    {
+     "k": "deniz",
+     "m": "Twenty-one thousand… I didn't put anything in there.",
+     "d": "saskin"
+    }
+   ],
+   "kod": "#include <stdio.h>\n\nint main(void)\n{\n    int score;\n    printf(\"%d\\n\", score);\n    return 0;\n}",
+   "secim": null,
+   "bulmaca": null,
+   "sonraki": "b1-02"
+  },
+  {
+   "id": "b1-02",
+   "yer": "deniz-oda",
+   "baslik": "Same command, another number",
+   "kitapRef": "0",
+   "satirlar": [
+    {
+     "k": "anlatici",
+     "m": "Deniz presses Enter once more. This time the screen says: `-1294016`. (Again, an example number.)"
+    },
+    {
+     "k": "deniz",
+     "m": "Same file. Same command. Two different answers.",
+     "d": "saskin"
+    },
+    {
+     "k": "anlatici",
+     "m": "The cursor blinks: one, two, three. On the fourth it doesn't go out. A small dot appears in the middle of the screen, then opens like a whirlpool."
+    },
+    {
+     "k": "deniz",
+     "m": "Why do I get a different number when I run it twice?",
+     "d": "gergin"
+    },
+    {
+     "k": "anlatici",
+     "m": "Instead of an answer, the screen pulls her in. The chair is left empty. In the terminal the cursor starts blinking again."
+    }
+   ],
+   "kod": "$ ./score\n21845\n$ ./score\n-1294016\n\n(example output: these numbers can't be relied on)",
+   "secim": null,
+   "bulmaca": null,
+   "sonraki": "b1-03"
+  },
+  {
+   "id": "b1-03",
+   "yer": "ekran-ici",
+   "baslik": "The eight-lamped stranger",
+   "kitapRef": "1.1",
+   "satirlar": [
+    {
+     "k": "anlatici",
+     "m": "Deniz falls slowly through a void of light. Letters drift past her: `i`, `n`, `t`, `;`. Her feet touch a dark grid made of numbered squares."
+    },
+    {
+     "k": "anlatici",
+     "m": "Something the size of a palm hangs in front of her: eight small lamps in a row. When they see Deniz, they all light up at once."
+    },
+    {
+     "k": "bayt",
+     "m": "Finally, someone came. And at three in the morning. I respect that.",
+     "d": "sevinc",
+     "bit": "11111111"
+    },
+    {
+     "k": "deniz",
+     "m": "You're… so small. May I ask what you are?",
+     "d": "saskin"
+    },
+    {
+     "k": "bayt",
+     "m": "I'm Byte. I have eight lamps; each one is either on or off. A lamp is what you'd call a **bit**: a 0 or a 1.",
+     "d": "notr",
+     "bit": "10101010"
+    },
+    {
+     "k": "bayt",
+     "m": "Put eight of them together and you get me: a **byte**. In memory, someone like me sits inside every little box.",
+     "d": "notr",
+     "bit": "00000001"
+    },
+    {
+     "k": "deniz",
+     "m": "And where am I?",
+     "d": "dusunceli"
+    },
+    {
+     "k": "bayt",
+     "m": "In Machine Land. The place where everything you write lives.",
+     "d": "sevinc",
+     "bit": "00111100"
+    }
+   ],
+   "kod": null,
+   "secim": null,
+   "bulmaca": {
+    "tur": "bit",
+    "soru": "Byte: \"Show me how many lamps I have — using my lamps.\" Touch the lamps to light up the number **8**.",
+    "ipucu": "From right to left the lamps are worth 1, 2, 4, 8, 16, 32, 64, 128.",
+    "aciklama": "For 8, only the fourth lamp from the right is on: 00001000. Each lamp is one bit; eight bits make a byte. The details of binary are a later topic.",
+    "baslangic": "00000000",
+    "hedef": "00001000",
+    "basari": [
+     {
+      "k": "bayt",
+      "m": "There: eight. You have written a number into a byte.",
+      "d": "sevinc",
+      "bit": "00001000"
+     },
+     {
+      "k": "deniz",
+      "m": "So: a bit is a single 0 or 1; eight bits side by side make a byte.",
+      "d": "sevinc"
+     }
+    ],
+    "kitapRef": "1.1"
+   },
+   "sonraki": "b1-04"
+  },
+  {
+   "id": "b1-04",
+   "yer": "arsiv",
+   "baslik": "Archive · 1969, Bell Laboratories",
+   "kitapRef": "1.1",
+   "satirlar": [
+    {
+     "k": "anlatici",
+     "m": "The image turns black and white. Film grain, the whirr of a projector. Machines the size of wardrobes, punched paper tape."
+    },
+    {
+     "k": "arsivci",
+     "m": "New Jersey. Bell Laboratories (Bell Labs). 1969."
+    },
+    {
+     "k": "arsivci",
+     "m": "Here, Ken Thompson and Dennis Ritchie begin work on a small operating system. It will later be called UNIX."
+    },
+    {
+     "k": "arsivci",
+     "m": "The first version is written in assembly language, on a computer called the PDP-7. Assembly written for one machine does not run on another."
+    },
+    {
+     "k": "arsivci",
+     "m": "In this period, Thompson writes a language called B. B has no types: every value is treated as a single machine \"word\"."
+    },
+    {
+     "k": "deniz",
+     "m": "If there are no types, how does the computer know what a number is?",
+     "d": "dusunceli"
+    },
+    {
+     "k": "bayt",
+     "m": "It doesn't. That's exactly what the rest of the story is about.",
+     "d": "notr",
+     "bit": "00011000"
+    }
+   ],
+   "kod": null,
+   "secim": null,
+   "bulmaca": null,
+   "sonraki": "b1-05"
+  },
+  {
+   "id": "b1-05",
+   "yer": "arsiv",
+   "baslik": "Archive · 1972–1978, from B to C",
+   "kitapRef": "1.1",
+   "satirlar": [
+    {
+     "k": "arsivci",
+     "m": "The new machine, the PDP-11, addresses its memory in bytes. B's idea that \"everything is a word\" struggles here."
+    },
+    {
+     "k": "arsivci",
+     "m": "Dennis Ritchie adds types on top of B: one type for characters, one type for integers."
+    },
+    {
+     "k": "arsivci",
+     "m": "1972. At Bell Laboratories, the language developed to write UNIX is named: C."
+    },
+    {
+     "k": "arsivci",
+     "m": "In 1973, most of UNIX is rewritten in C. In 1978, Kernighan and Ritchie's book *The C Programming Language* comes out; readers call it K&R."
+    },
+    {
+     "k": "arsivci",
+     "m": "Today the Linux kernel, most of the Windows kernel, embedded devices, and even other languages such as Python itself are written in C."
+    }
+   ],
+   "kod": null,
+   "secim": {
+    "soru": "Deniz has a question on her mind:",
+    "secenekler": [
+     {
+      "m": "Python itself? The program that runs Python is written in C?",
+      "tepki": [
+       {
+        "k": "bayt",
+        "m": "Ask Python and it'll say \"I'm free.\" Look underneath and you'll see C.",
+        "d": "sevinc",
+        "bit": "10101010"
+       },
+       {
+        "k": "deniz",
+        "m": "So: C sits underneath even other languages.",
+        "d": "dusunceli"
+       }
+      ]
+     },
+     {
+      "m": "Why did types arrive with the PDP-11?",
+      "tepki": [
+       {
+        "k": "bayt",
+        "m": "Because the new machine numbered its memory byte by byte. A character is one byte, an integer is another size. The language needed to tell them apart.",
+        "d": "notr",
+        "bit": "00001000"
+       },
+       {
+        "k": "deniz",
+        "m": "So: C was born by adding types on top of B.",
+        "d": "dusunceli"
+       }
+      ]
+     }
+    ]
+   },
+   "bulmaca": null,
+   "sonraki": "b1-06"
+  },
+  {
+   "id": "b1-06",
+   "yer": "kiyi-feneri",
+   "baslik": "Shore road · Four reasons (I)",
+   "kitapRef": "1.1",
+   "satirlar": [
+    {
+     "k": "anlatici",
+     "m": "Colour returns. A shore road. In the distance a harbor, an arched gate, numbered houses, shops with colourful awnings. At the end of the road, a lighthouse."
+    },
+    {
+     "k": "deniz",
+     "m": "Why does everyone take C so seriously? There's Python, there's JavaScript.",
+     "d": "dusunceli"
+    },
+    {
+     "k": "bayt",
+     "m": "Four reasons. I'll show you as we walk.",
+     "d": "sevinc",
+     "bit": "00001111"
+    },
+    {
+     "k": "anlatici",
+     "m": "Byte glides to the door of a house. Above the door, a brass plate: **0x7ffc…**"
+    },
+    {
+     "k": "bayt",
+     "m": "One: it's **low-level**. You work with memory directly; you can see where a variable sits in memory — its **address** — and go straight there.",
+     "d": "notr",
+     "bit": "00000001"
+    },
+    {
+     "k": "anlatici",
+     "m": "A courier runs past along the road, holding a thick book that was translated in advance."
+    },
+    {
+     "k": "bayt",
+     "m": "Two: it's **fast**. The code is translated directly into machine language before it runs. While it runs, there's no other program reading it line by line — no **interpreter**.",
+     "d": "notr",
+     "bit": "00000010"
+    }
+   ],
+   "kod": null,
+   "secim": null,
+   "bulmaca": null,
+   "sonraki": "b1-07"
+  },
+  {
+   "id": "b1-07",
+   "yer": "kiyi-feneri",
+   "baslik": "Shore road · Four reasons (II)",
+   "kitapRef": "1.1",
+   "satirlar": [
+    {
+     "k": "anlatici",
+     "m": "Byte shows the tiny bag on his back. Three or four tools inside; that's all."
+    },
+    {
+     "k": "bayt",
+     "m": "Three: it's **small**. The language itself has few rules. Writing to the screen, maths, text work come from **libraries**.",
+     "d": "notr",
+     "bit": "00000100"
+    },
+    {
+     "k": "anlatici",
+     "m": "The road leads onto a pier with no railing. On the pier across the water: yellow railings and a sign: *\"Python Pier — Caution: you may fall.\"*"
+    },
+    {
+     "k": "bayt",
+     "m": "Four: **it doesn't protect you.** Python warns you when something goes wrong. C usually trusts you and does what you say. Write to the wrong address, and it writes there.",
+     "d": "notr",
+     "bit": "00001000"
+    },
+    {
+     "k": "deniz",
+     "m": "That's a bit scary.",
+     "d": "gergin"
+    },
+    {
+     "k": "bayt",
+     "m": "Not scary. Honest. That's why learning C also teaches you to think carefully. When there's no railing, you watch where you step.",
+     "d": "dusunceli",
+     "bit": "00111100"
+    }
+   ],
+   "kod": null,
+   "secim": null,
+   "bulmaca": {
+    "tur": "eslestir",
+    "soru": "Match the four sights on the shore road with C's four qualities.",
+    "ipucu": "Each sight is a picture of one quality: address, translation, bag, railing.",
+    "aciklama": "C is low-level (you access memory and addresses directly), fast (translated into machine language in advance, no interpreter), small (few rules, the rest from libraries), and it doesn't protect you (it does what you say).",
+    "ciftler": [
+     [
+      "The number plate above the door",
+      "Low-level: direct access to addresses"
+     ],
+     [
+      "The courier carrying a book translated in advance",
+      "Fast: translated into machine language in advance, no interpreter"
+     ],
+     [
+      "The tiny bag with three tools",
+      "Small: few rules, the rest from libraries"
+     ],
+     [
+      "The pier with no railing",
+      "Doesn't protect you: write to the wrong address and it writes there"
+     ]
+    ],
+    "basari": [
+     {
+      "k": "deniz",
+      "m": "So: a language that's low-level, fast, small, and doesn't protect me. Its power and its danger come from the same place.",
+      "d": "dusunceli"
+     },
+     {
+      "k": "bayt",
+      "m": "Write that in your notebook.",
+      "d": "sevinc",
+      "bit": "11111111"
+     }
+    ],
+    "kitapRef": "1.1"
+   },
+   "sonraki": "b1-08"
+  },
+  {
+   "id": "b1-08",
+   "yer": "kiyi-feneri",
+   "baslik": "Inside the lighthouse · Inscriptions by year",
+   "kitapRef": "0",
+   "satirlar": [
+    {
+     "k": "anlatici",
+     "m": "A narrow stone spiral staircase. Inscriptions carved into stones of different colours, stacked like the rings of a tree: **C89/C90**, **C99**, **C11**, **C17**, and at the very top, brand-new **C23**."
+    },
+    {
+     "k": "deniz",
+     "m": "What are these? They look like gravestones.",
+     "d": "saskin"
+    },
+    {
+     "k": "bayt",
+     "m": "The opposite: birth inscriptions. The lighthouse is where C's rules are written down: the **standard**. Every compiler promises to work by these rules.",
+     "d": "notr",
+     "bit": "00010001"
+    },
+    {
+     "k": "bayt",
+     "m": "The numbers are years: 1999, 2011, 2017, 2023. The bottom stone is when the rules were first written down as a shared standard: 1989 by ANSI, 1990 by ISO.",
+     "d": "notr",
+     "bit": "00010001"
+    },
+    {
+     "k": "anlatici",
+     "m": "Deniz touches the C99 stone. A small relief on it: `//`. Byte: \"The comment that runs to the end of the line came with C99. Details at the Main Gate.\""
+    },
+    {
+     "k": "deniz",
+     "m": "Which one am I learning?",
+     "d": "dusunceli"
+    },
+    {
+     "k": "bayt",
+     "m": "Your course is based on **C17**; it notes the C23 differences separately.",
+     "d": "sevinc",
+     "bit": "00010001"
+    },
+    {
+     "k": "deniz",
+     "m": "So: C99, C11, C17, C23 are versions of the standard; the number shows the year.",
+     "d": "sevinc"
+    }
+   ],
+   "kod": null,
+   "secim": null,
+   "bulmaca": null,
+   "sonraki": "b1-09"
+  },
+  {
+   "id": "b1-09",
+   "yer": "kiyi-feneri",
+   "baslik": "The lighthouse door · The pattern tablet",
+   "kitapRef": "0",
+   "satirlar": [
+    {
+     "k": "anlatici",
+     "m": "At the top of the stairs, a heavy door opens onto the lamp room. Where the lock should be, a stone tablet: `type name = value;`"
+    },
+    {
+     "k": "deniz",
+     "m": "Is that C? There's no keyword called `type`.",
+     "d": "saskin"
+    },
+    {
+     "k": "bayt",
+     "m": "Good eye. This is a **pattern** line (syntax). Not an example — the **skeleton** of a construct. Your own code goes in place of the plain words.",
+     "d": "notr",
+     "bit": "00100100"
+    },
+    {
+     "k": "deniz",
+     "m": "So if I copy the tablet as it is, the door won't open.",
+     "d": "dusunceli"
+    },
+    {
+     "k": "bayt",
+     "m": "It won't. The compiler will ask, \"What's a `type`?\" You have to dress the skeleton.",
+     "d": "sevinc",
+     "bit": "01000010"
+    },
+    {
+     "k": "anlatici",
+     "m": "An empty slot appears below the tablet. Deniz's own program glows inside it, one line half-finished."
+    }
+   ],
+   "kod": null,
+   "secim": null,
+   "bulmaca": {
+    "tur": "bosluk",
+    "soru": "The pattern is `type name = value;`. Deniz wants to give her `score` box a starting value as she declares it: integer type, value zero.",
+    "ipucu": "The C name for the integer type has three letters.",
+    "aciklama": "The pattern's `type` became `int`, `name` became `score`, `value` became `0`. A pattern line is a template; the plain words are placeholders. The name of this kind of line (initialization) comes in Episode 4, on Memory Street.",
+    "kod": "#include <stdio.h>\n\nint main(void)\n{\n    ___ score = ___;\n    printf(\"%d\\n\", score);\n    return 0;\n}",
+    "kabul": [
+     [
+      "int"
+     ],
+     [
+      "0"
+     ]
+    ],
+    "basari": [
+     {
+      "k": "anlatici",
+      "m": "The door swings slowly open. A turning light sweeps out from inside."
+     },
+     {
+      "k": "bayt",
+      "m": "So: a pattern line is a skeleton; the plain words are placeholders, and real C goes in their place.",
+      "d": "sevinc",
+      "bit": "11111111"
+     }
+    ],
+    "kitapRef": "0"
+   },
+   "sonraki": "b1-10"
+  },
+  {
+   "id": "b1-10",
+   "yer": "kiyi-feneri",
+   "baslik": "The lamp room · Where the light ends",
+   "kitapRef": "0",
+   "satirlar": [
+    {
+     "k": "anlatici",
+     "m": "A giant lens turns, drawing a long white path of light across the sea. Beyond the line where the light ends: a thick, milky **Fog**. The sound of the waves is smothered when it reaches the fog."
+    },
+    {
+     "k": "deniz",
+     "m": "Why does the light reach that far and no farther?",
+     "d": "dusunceli"
+    },
+    {
+     "k": "bayt",
+     "m": "The lighthouse's light is everything the standard says. Where the light falls, what happens is certain: write `return 0;` and the program ends successfully.",
+     "d": "notr",
+     "bit": "00011000"
+    },
+    {
+     "k": "bayt",
+     "m": "The Fog is where the standard says **nothing at all**.",
+     "d": "dusunceli",
+     "bit": "00011000"
+    },
+    {
+     "k": "deniz",
+     "m": "So it's forbidden?",
+     "d": "saskin"
+    },
+    {
+     "k": "bayt",
+     "m": "Stranger than that. If it were forbidden, the compiler would stop you. Here the standard doesn't say what will happen. This is called **undefined behavior**, **UB** for short.",
+     "d": "notr",
+     "bit": "00011000"
+    },
+    {
+     "k": "anlatici",
+     "m": "A small boat comes out of the fog into the path of light: intact. A second one goes into the fog and is never seen again. A third comes out, but with its sail on backwards."
+    }
+   ],
+   "kod": null,
+   "secim": null,
+   "bulmaca": {
+    "tur": "coktan",
+    "soru": "Byte points to a buoy at the edge of the fog: \"We'll hang the definition of UB here. Which one?\"",
+    "ipucu": "Look at the boats: one intact, one lost, one strange.",
+    "aciklama": "UB is a situation where the C standard doesn't say what will happen. The program might crash, give a wrong result, or seem to work. The compiler isn't required to stop you.",
+    "secenekler": [
+     "An error where the compiler stops the program",
+     "A situation where the C standard doesn't say what will happen: the program might crash, give a wrong result, or seem to work",
+     "A situation where the program crashes every time",
+     "A situation where warnings are turned off"
+    ],
+    "dogru": 1,
+    "yanlisTepki": {
+     "0": [
+      {
+       "k": "bayt",
+       "m": "A program that gets stopped is never produced; that's something else, an error. The Fog doesn't stop you. It lets you in.",
+       "d": "dusunceli",
+       "bit": "00000001"
+      }
+     ],
+     "2": [
+      {
+       "k": "bayt",
+       "m": "If it crashed every time, at least it would be predictable. The strange thing about the Fog is this: sometimes it crashes, sometimes it looks right.",
+       "d": "dusunceli",
+       "bit": "00000001"
+      }
+     ],
+     "3": [
+      {
+       "k": "bayt",
+       "m": "Warnings can be signposts on the road to the Fog, but they're not the Fog itself. You'll see that at the harbor.",
+       "d": "dusunceli",
+       "bit": "00000001"
+      }
+     ]
+    },
+    "basari": [
+     {
+      "k": "deniz",
+      "m": "So: UB is where the standard doesn't say what will happen. The result could be anything.",
+      "d": "dusunceli"
+     }
+    ],
+    "kitapRef": "0"
+   },
+   "sonraki": "b1-11"
+  },
+  {
+   "id": "b1-11",
+   "yer": "sis",
+   "baslik": "The Fog Shore · The previous tenant",
+   "kitapRef": "0",
+   "satirlar": [
+    {
+     "k": "anlatici",
+     "m": "A rocky shore at the foot of the lighthouse. The fog stands a few steps away like a wall. Now and then a number flashes inside it: `21845`. Then somewhere else: `-1294016`."
+    },
+    {
+     "k": "deniz",
+     "m": "My `score` variable. I never gave it a value. Then I looked inside.",
+     "d": "gergin"
+    },
+    {
+     "k": "bayt",
+     "m": "That box is a house where nobody knows who lived before. Whatever the previous tenant left behind, that's what's in there. C doesn't clean the box for you.",
+     "d": "dusunceli",
+     "bit": "00000001"
+    },
+    {
+     "k": "bayt",
+     "m": "Reading a value like that is a mistake; in some cases it means walking straight into the Fog. That story is on the Numbered Street.",
+     "d": "dusunceli",
+     "bit": "10000001"
+    },
+    {
+     "k": "sis",
+     "m": "The Fog stirs. It doesn't speak. The numbers inside it flash on and off; never twice in the same place."
+    }
+   ],
+   "kod": "#include <stdio.h>\n\nint main(void)\n{\n    int score;\n    printf(\"%d\\n\", score);\n    return 0;\n}",
+   "secim": null,
+   "bulmaca": {
+    "tur": "cikti",
+    "soru": "If Deniz runs this program a third time, what will she see on the screen?",
+    "ipucu": "No value was ever put in the `score` box.",
+    "aciklama": "The contents of a box with no value are whatever was left in that box before (a garbage value). One day it might be 0, the next day another number. The right answer isn't a number but \"unpredictable\".",
+    "kod": "#include <stdio.h>\n\nint main(void)\n{\n    int score;\n    printf(\"%d\\n\", score);\n    return 0;\n}",
+    "secenekler": [
+     "0",
+     "21845",
+     "The same number as the first run, every time",
+     "Unpredictable: a garbage value is being read, and the standard doesn't say what will happen"
+    ],
+    "dogru": 3,
+    "yanlisTepki": {
+     "0": [
+      {
+       "k": "bayt",
+       "m": "Sometimes it might be 0, yes. But \"sometimes\" isn't a promise. C doesn't zero the box.",
+       "d": "dusunceli",
+       "bit": "00000001"
+      }
+     ],
+     "1": [
+      {
+       "k": "bayt",
+       "m": "That number was the first night's example. The Fog doesn't promise to give the same number again.",
+       "d": "dusunceli",
+       "bit": "00000001"
+      }
+     ],
+     "2": [
+      {
+       "k": "bayt",
+       "m": "Even if the program is the same, the old belongings in the box don't have to stay the same.",
+       "d": "dusunceli",
+       "bit": "00000001"
+      }
+     ]
+    },
+    "basari": [
+     {
+      "k": "deniz",
+      "m": "Unpredictable. The program is the same, but the result is luck.",
+      "d": "dusunceli"
+     }
+    ],
+    "kitapRef": "0"
+   },
+   "sonraki": "b1-12"
+  },
+  {
+   "id": "b1-12",
+   "yer": "sis",
+   "baslik": "The Fog Shore · The sneakiest trick",
+   "kitapRef": "0",
+   "satirlar": [
+    {
+     "k": "deniz",
+     "m": "And if one day it printed `0`? Exactly the number I wanted. Would that count as working?",
+     "d": "dusunceli"
+    },
+    {
+     "k": "bayt",
+     "m": "That's the Fog's sneakiest trick. Sometimes it gives you exactly the result you wanted.",
+     "d": "gergin",
+     "bit": "00000001"
+    },
+    {
+     "k": "bayt",
+     "m": "But **seeming to work doesn't prove it's correct.** Tomorrow, on another computer, with another setting, the same program could do something else.",
+     "d": "dusunceli",
+     "bit": "00000001"
+    },
+    {
+     "k": "deniz",
+     "m": "So: with UB, even if the result comes out right, that's luck; the program isn't correct.",
+     "d": "dusunceli"
+    }
+   ],
+   "kod": null,
+   "secim": {
+    "soru": "Deniz looks toward the fog.",
+    "secenekler": [
+     {
+      "m": "Let me go in and look at my numbers.",
+      "tepki": [
+       {
+        "k": "bayt",
+        "m": "Don't go in. The Fog isn't a bad guy; it doesn't talk, doesn't get angry, doesn't try to trick you. It has no rules, that's all. Whatever goes in sometimes comes out intact, sometimes doesn't.",
+        "d": "gergin",
+        "bit": "10000001"
+       }
+      ]
+     },
+     {
+      "m": "Why didn't the compiler stop me?",
+      "tepki": [
+       {
+        "k": "bayt",
+        "m": "The fourth reason: it doesn't protect you. But at the harbor there's a translator who reads every letter; she writes little notes in the margin. If you don't ask, she keeps most of them in her pocket.",
+        "d": "notr",
+        "bit": "01010101"
+       },
+       {
+        "k": "deniz",
+        "m": "How do I ask for the notes?",
+        "d": "dusunceli"
+       },
+       {
+        "k": "bayt",
+        "m": "You'll learn that at the harbor.",
+        "d": "sevinc",
+        "bit": "01010101"
+       }
+      ]
+     }
+    ]
+   },
+   "bulmaca": null,
+   "sonraki": "b1-13"
+  },
+  {
+   "id": "b1-13",
+   "yer": "sis",
+   "baslik": "The Fog Shore · Putting a value in the box",
+   "kitapRef": "0",
+   "satirlar": [
+    {
+     "k": "anlatici",
+     "m": "Deniz looks at the sea and fixes her file in her head. The line `int score;` becomes `int score = 0;`."
+    },
+    {
+     "k": "anlatici",
+     "m": "The two numbers at the edge of the fog go out. The lighthouse beam licks the shore, and a single number appears inside the light, sharp: `0`. The same every time she looks."
+    },
+    {
+     "k": "deniz",
+     "m": "Looking into a box before giving it a value takes me into the Fog.",
+     "d": "dusunceli"
+    },
+    {
+     "k": "deniz",
+     "m": "So: if I give the variable a value first, I stay inside the light.",
+     "d": "sevinc"
+    },
+    {
+     "k": "bayt",
+     "m": "Into the notebook.",
+     "d": "sevinc",
+     "bit": "11111111"
+    }
+   ],
+   "kod": "#include <stdio.h>\n\nint main(void)\n{\n    int score = 0;\n    printf(\"%d\\n\", score);\n    return 0;\n}",
+   "secim": null,
+   "bulmaca": null,
+   "sonraki": "b1-14"
+  },
+  {
+   "id": "b1-14",
+   "yer": "kiyi-feneri",
+   "baslik": "The lighthouse balcony · Map of the road",
+   "kitapRef": "1.1",
+   "satirlar": [
+    {
+     "k": "anlatici",
+     "m": "In the distance, the lights of the land: harbor cranes, a tall arched gate, a long numbered street, a bazaar with colourful awnings. Farther still, inside the fog, two faint villages."
+    },
+    {
+     "k": "deniz",
+     "m": "I fixed the program. Can I go home now? Write `return 0;` and leave?",
+     "d": "dusunceli"
+    },
+    {
+     "k": "bayt",
+     "m": "`return 0;` really is the way out through the gate. But that gate, the **Main Gate**, is the arch over there. And right now you're on the wrong side of it.",
+     "d": "notr",
+     "bit": "00100100"
+    },
+    {
+     "k": "bayt",
+     "m": "A program follows a road when it comes here from home. You're going to walk that road backwards: the harbor, the gate, the memory houses, the bazaar of types.",
+     "d": "notr",
+     "bit": "00100100"
+    },
+    {
+     "k": "bayt",
+     "m": "And everywhere, someone has a problem. Lately programs have been going missing; one gives the right result one day and the wrong one the next.",
+     "d": "gergin",
+     "bit": "10000001"
+    },
+    {
+     "k": "deniz",
+     "m": "And all the trails lead to the Fog?",
+     "d": "gergin"
+    },
+    {
+     "k": "bayt",
+     "m": "I don't know. But you know how to ask questions. That's what's needed most around here.",
+     "d": "dusunceli",
+     "bit": "00111100"
+    },
+    {
+     "k": "anlatici",
+     "m": "Deniz writes in her notebook: *\"Fog = UB. Seeming to work ≠ correct.\"* She doesn't put a **?** in the margin."
+    },
+    {
+     "k": "deniz",
+     "m": "Okay. To the harbor.",
+     "d": "sevinc"
+    },
+    {
+     "k": "bayt",
+     "m": "To the harbor.",
+     "d": "sevinc",
+     "bit": "11111111"
+    }
+   ],
+   "kod": null,
+   "secim": null,
+   "bulmaca": null,
+   "sonraki": "b1-15"
+  },
+  {
+   "id": "b1-15",
+   "yer": "deniz-oda",
+   "baslik": "Tag scene · 03:12",
+   "kitapRef": "0",
+   "satirlar": [
+    {
+     "k": "anlatici",
+     "m": "The empty room. The chair is still turning slightly."
+    },
+    {
+     "k": "anlatici",
+     "m": "The terminal is open on the screen. A new line appears without anyone typing: `./score`, and below it `0`."
+    },
+    {
+     "k": "anlatici",
+     "m": "The cursor blinks. One, two, three."
+    },
+    {
+     "k": "anlatici",
+     "m": "On the fourth, a small eight-lamp icon in the corner of the screen lights up, as if winking: `00000001`."
+    }
+   ],
+   "kod": null,
+   "secim": null,
+   "bulmaca": null,
+   "sonraki": null
+  }
+ ],
+ "akilda": [
+  "C is the language Dennis Ritchie developed at Bell Laboratories in 1972 to write UNIX; today it sits underneath kernels, embedded devices and languages like Python.",
+  "Four things make C special: it's low-level (direct access to addresses), fast (translated into machine language in advance, no interpreter), small (few rules, the rest from libraries), and it doesn't protect you.",
+  "UB (undefined behavior): a situation where the standard doesn't say what will happen. The program might crash, give a wrong result, or seem to work.",
+  "Seeming to work doesn't prove it's correct.",
+  "C99, C11, C17, C23 are versions of the standard; the number shows the year. Your course is based on C17 and notes C23 differences separately.",
+  "Pattern lines are skeletons, not examples: placeholder words like `type`, `name`, `value` get replaced by your own code."
+ ],
+ "fragman": "A mailbox at the harbor, and a letter dropped into it: `hello.c`. The expected reply never comes; the letter has gone missing at one of four stations. Deniz will learn to tell, from an error message, who wrote it: Episode 2 · Four Stations."
+}

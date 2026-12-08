@@ -1,0 +1,980 @@
+{
+  "no": 4,
+  "ad": "Numaralı Sokak",
+  "kitap": [
+    "3.1",
+    "3.2",
+    "3.3",
+    "3.4"
+  ],
+  "ozet": "Durum kodu her gece değişen bir programın izi seni Bellek Sokağı'na, Bayt'ın doğduğu yere götürüyor. Boş sanılan evlerden biri hiç de boş değil.",
+  "baslangic": "b4-01",
+  "sahneler": [
+    {
+      "id": "b4-01",
+      "yer": "bellek-sokagi",
+      "baslik": "Soğuk açılış · Numaralı kapılar",
+      "kitapRef": "3.1",
+      "satirlar": [
+        {
+          "k": "anlatici",
+          "m": "Ufka kadar uzanan dümdüz bir sokak; birbirine yapışık, tıpatıp aynı minik evler."
+        },
+        {
+          "k": "anlatici",
+          "m": "Her kapıda pirinç bir numara: 1998, 1999, 2000... Her cephede sekiz küçük pencere."
+        },
+        {
+          "k": "deniz",
+          "m": "Kapı Görevlisi'nin defterindeki adres burası. `kiraci` programı bu sokakta bir ev kiralamış.",
+          "d": "dusunceli"
+        },
+        {
+          "k": "bayt",
+          "m": "Bu kaldırım taşları... Ben burada yandım ilk kez. Şu köşede.",
+          "d": "dusunceli",
+          "bit": "00111100"
+        },
+        {
+          "k": "sis",
+          "m": "2048 numaralı evin kapısının altından ince, alçak bir Sis süzülüyor. Tabelada: `kiraci`."
+        },
+        {
+          "k": "deniz",
+          "m": "Durum kodu bir gece 0, bir gece 112, bir gece 64. Aynı kod, farklı sonuç. Pilot bölümdeki gibi.",
+          "d": "gergin"
+        }
+      ],
+      "kod": null,
+      "secim": null,
+      "bulmaca": null,
+      "sonraki": "b4-02"
+    },
+    {
+      "id": "b4-02",
+      "yer": "bellek-sokagi",
+      "baslik": "Soğuk açılış · Boş olmayan ev",
+      "kitapRef": "3.3",
+      "satirlar": [
+        {
+          "k": "anlatici",
+          "m": "Deniz kapıyı itiyor. İçerisi karanlık ama boş değil: masada yarım bir çay bardağı, duvarda tanımadık birinin fotoğrafı, yerde kutular."
+        },
+        {
+          "k": "deniz",
+          "m": "Burada biri yaşıyor.",
+          "d": "saskin"
+        },
+        {
+          "k": "bayt",
+          "m": "Hayır. Burada biri **yaşamıştı**.",
+          "d": "gergin",
+          "bit": "00011000"
+        },
+        {
+          "k": "anlatici",
+          "m": "Jenerik: sekiz nokta yan yana; biri yanıyor, sonra iki, sonra dört. C: MAKİNENİN DİLİ — Bölüm 4: Numaralı Sokak."
+        }
+      ],
+      "kod": null,
+      "secim": null,
+      "bulmaca": null,
+      "sonraki": "b4-03"
+    },
+    {
+      "id": "b4-03",
+      "yer": "arsiv",
+      "baslik": "Arşiv · Halkalardan baytlara",
+      "kitapRef": "3.1",
+      "satirlar": [
+        {
+          "k": "arsivci",
+          "m": "**Bit** (binary digit), 0 ya da 1 olabilen en küçük bilgi birimidir. 1950'lerden 1970'lere kadar ana bellek çoğunlukla minik ferrit halkalardan yapılırdı: manyetik çekirdek belleği (magnetic core memory). Her halka bir bit tutardı."
+        },
+        {
+          "k": "arsivci",
+          "m": "Programcıların bugün hâlâ \"core dump\" dediği bellek dökümü, adını bu çekirdeklerden alır."
+        },
+        {
+          "k": "arsivci",
+          "m": "1956'da IBM'de Stretch bilgisayarının tasarımı sırasında Werner Buchholz, birlikte işlenen bit grubu için **bayt** (byte) kelimesini ortaya atar; \"bit\"le karışmasın diye \"y\" ile yazılır."
+        },
+        {
+          "k": "arsivci",
+          "m": "Bir baytın kaç bit olduğu önceleri makineden makineye değişiyordu. 1964'te IBM System/360 ailesi 8 bitlik baytı kullandı ve 8 bit neredeyse her yerde kabul gördü."
+        }
+      ],
+      "kod": null,
+      "secim": null,
+      "bulmaca": null,
+      "sonraki": "b4-04"
+    },
+    {
+      "id": "b4-04",
+      "yer": "arsiv",
+      "baslik": "Arşiv · B'nin sözcükleri, C'nin baytları",
+      "kitapRef": "3.1",
+      "satirlar": [
+        {
+          "k": "arsivci",
+          "m": "UNIX ilk olarak bir PDP-7 üzerinde yazıldı. Bu makinenin belleği 18 bitlik **sözcüklerden** (word) oluşuyordu. B dilinin türleri yoktu; her şey bir makine sözcüğüydü."
+        },
+        {
+          "k": "arsivci",
+          "m": "Sonra PDP-11 geldi. Bu makine belleği bayt bayt numaralandırıyordu: her baytın kendi adresi vardı. Türsüz B, karakterlerle çalışırken zorlanıyordu."
+        },
+        {
+          "k": "arsivci",
+          "m": "1971'de Dennis Ritchie B'ye bir karakter türü eklemeye başladı. Türler eklendikçe dil değişti ve C ortaya çıktı."
+        },
+        {
+          "k": "arsivci",
+          "m": "Yani C'nin türleri, biraz da baytları tek tek numaralanan bir makineden doğdu."
+        }
+      ],
+      "kod": null,
+      "secim": null,
+      "bulmaca": null,
+      "sonraki": "b4-05"
+    },
+    {
+      "id": "b4-05",
+      "yer": "bellek-sokagi",
+      "baslik": "Perde 1 · Eve dönüş",
+      "kitapRef": "3.1",
+      "satirlar": [
+        {
+          "k": "anlatici",
+          "m": "Bayt avuçtan kayıp yan sokağa yuvarlanıyor. Küçük bir ev, 1999 numara. Cephesinde sekiz pencere; Bayt'ın lambalarıyla aynı anda yanıp sönüyor."
+        },
+        {
+          "k": "bayt",
+          "m": "Burası benim evim. Bu sokakta her ev tek bayt: sekiz oda, her odada bir lamba.",
+          "d": "sevinc",
+          "bit": "11111111"
+        },
+        {
+          "k": "bayt",
+          "m": "Ben evde oturan biri değilim, Deniz. Ben evin kendisiyim.",
+          "d": "sevinc",
+          "bit": "11111111"
+        },
+        {
+          "k": "deniz",
+          "m": "Hoş geldin.",
+          "d": "sevinc"
+        },
+        {
+          "k": "bayt",
+          "m": "Hoş buldum.",
+          "d": "sevinc",
+          "bit": "00111100"
+        },
+        {
+          "k": "bayt",
+          "m": "Bu sokak bilgisayarın belleği, **RAM**. Numaralı kutucuklardan oluşan uzun bir sokak. Her kutucuk 1 bayt, yani 8 bit tutar ve bir **adresi** (address), kapı numarası vardır.",
+          "d": "notr",
+          "bit": "00001111"
+        },
+        {
+          "k": "deniz",
+          "m": "8 lamba, her biri açık ya da kapalı. Kaç farklı desen olur?",
+          "d": "dusunceli"
+        },
+        {
+          "k": "bayt",
+          "m": "Bir lamba 2 durum, iki lamba 4, üç lamba 8. Her lamba ikiye katlıyor: sekiz lamba 2⁸ = 256. Bir bayt 256 farklı değer tutabilir.",
+          "d": "notr",
+          "bit": "10000000"
+        }
+      ],
+      "kod": null,
+      "secim": null,
+      "bulmaca": {
+        "tur": "bit",
+        "kitapRef": "3.1",
+        "soru": "Bayt'ın evinin 256 farklı ışık deseni var; en küçüğü 0. Lambaları, tek bir baytın tutabileceği en büyük değeri gösterecek şekilde yak.",
+        "baslangic": "00000000",
+        "hedef": "11111111",
+        "ipucu": "0'dan başlayan 256 değerin sonuncusu kaçtır? Lambaların değerleri 128, 64, 32, 16, 8, 4, 2, 1.",
+        "aciklama": "Sekiz lambanın değerleri 128 + 64 + 32 + 16 + 8 + 4 + 2 + 1 = 255. 0'dan 255'e kadar toplam 256 değer vardır, çünkü 8 bit 2⁸ = 256 farklı desen oluşturur.",
+        "basari": [
+          {
+            "k": "bayt",
+            "m": "Evde en mutlu hâlim bu.",
+            "d": "sevinc",
+            "bit": "11111111"
+          },
+          {
+            "k": "deniz",
+            "m": "Yani: her kutucuk 1 bayt, 1 bayt 8 bit, 8 bit 256 farklı değer.",
+            "d": "sevinc"
+          }
+        ]
+      },
+      "sonraki": "b4-06"
+    },
+    {
+      "id": "b4-06",
+      "yer": "bellek-sokagi",
+      "baslik": "Perde 1 · Dört evli aile",
+      "kitapRef": "3.1",
+      "satirlar": [
+        {
+          "k": "anlatici",
+          "m": "2000'den 2003'e dört bitişik ev aynı anda ışık yakıyor. Dört kapının üstüne tek bir tabela asılıyor: `int yas`."
+        },
+        {
+          "k": "bayt",
+          "m": "`int` ailesi. Bir `int` genelde 4 bayt kaplar, yani yan yana 4 kutucuk.",
+          "d": "notr",
+          "bit": "00000100"
+        },
+        {
+          "k": "deniz",
+          "m": "Postacı mektubu hangi kapıya bırakır? Dört kapı var.",
+          "d": "dusunceli"
+        },
+        {
+          "k": "bayt",
+          "m": "Hep ilkine. Değişkenin adresi, ilk kutucuğunun numarasıdır: 2000. Gerçek adresler çok daha büyük sayılardır ve genelde onaltılık (hexadecimal) yazılır; burada okunaklı olsun diye 2000.",
+          "d": "notr",
+          "bit": "00001111"
+        },
+        {
+          "k": "bayt",
+          "m": "Değişkene ad verdiğinde derleyici o adı bir adresle eşleştirir. Sen adı kullanırsın, bilgisayar adresi.",
+          "d": "notr",
+          "bit": "00001111"
+        },
+        {
+          "k": "bayt",
+          "m": "İleriki bir konudan: `yas` 27 ise, x86-64 ve çoğu ARM bilgisayarda baytlar küçük uçtan dizilir (little-endian). İlk evde 27 yanar, öbür üçü sönük.",
+          "d": "notr",
+          "bit": "00011011"
+        },
+        {
+          "k": "deniz",
+          "m": "Yani: bir `int` genelde 4 kutucuk kaplar ve adresi ilk kutucuğun numarası.",
+          "d": "sevinc"
+        }
+      ],
+      "kod": "2000: 00011011   (27)\n2001: 00000000\n2002: 00000000\n2003: 00000000",
+      "secim": null,
+      "bulmaca": null,
+      "sonraki": "b4-07"
+    },
+    {
+      "id": "b4-07",
+      "yer": "bellek-sokagi",
+      "baslik": "Perde 1 · Dört parçalı kimlik",
+      "kitapRef": "3.1",
+      "satirlar": [
+        {
+          "k": "anlatici",
+          "m": "`yas` ailesinin kapısının yanında bir kimlik çerçevesi; dört boş yuva."
+        },
+        {
+          "k": "bayt",
+          "m": "Her kiracının dört parçalı bir kimliği var. **Değişken** (variable), bellekte adı olan bir kutudur.",
+          "d": "notr",
+          "bit": "00000100"
+        },
+        {
+          "k": "deniz",
+          "m": "Ad, tür... başka?",
+          "d": "dusunceli"
+        },
+        {
+          "k": "bayt",
+          "m": "Çerçeveyi sen doldur.",
+          "d": "sevinc",
+          "bit": "11110000"
+        }
+      ],
+      "kod": null,
+      "secim": null,
+      "bulmaca": {
+        "tur": "eslestir",
+        "kitapRef": "3.1",
+        "soru": "`int yas = 27;` adresi 2000 olan bir değişken. Kimlik çerçevesindeki her parçayı karşılığıyla eşleştir.",
+        "ciftler": [
+          [
+            "ad",
+            "yas"
+          ],
+          [
+            "tür",
+            "int"
+          ],
+          [
+            "değer",
+            "27"
+          ],
+          [
+            "adres",
+            "2000"
+          ]
+        ],
+        "ipucu": "Biri senin kullandığın, biri bilgisayarın kullandığı; biri kutunun cinsi, biri içindeki.",
+        "aciklama": "Değişken = ad + tür + değer + adres. Ad senin için, adres bilgisayar için. Tür kutunun kaç bayt olduğunu ve içine ne konabileceğini belirler; değer kutuda o an duran şeydir.",
+        "basari": [
+          {
+            "k": "deniz",
+            "m": "Yani: bir değişkenin dört şeyi var: adı, türü, değeri ve adresi.",
+            "d": "sevinc"
+          },
+          {
+            "k": "bayt",
+            "m": "Çerçeve tamam.",
+            "d": "sevinc",
+            "bit": "11111111"
+          }
+        ]
+      },
+      "sonraki": "b4-08"
+    },
+    {
+      "id": "b4-08",
+      "yer": "bellek-sokagi",
+      "baslik": "Perde 2 · Kira sözleşmesi",
+      "kitapRef": "3.2",
+      "satirlar": [
+        {
+          "k": "anlatici",
+          "m": "Sokağın başında küçük bir emlak ofisi. Masada Dilek; önünde sözleşmeler."
+        },
+        {
+          "k": "dilek",
+          "m": "Üç çeşit kâğıt gelir. **Bildirim** (declaration), `tür ad;`: kiracıyı tanıtır, yer ayırır. Tabela asılır, içeri eşya konmaz.",
+          "d": "notr"
+        },
+        {
+          "k": "dilek",
+          "m": "**Atama** (assignment), `ad = değer;`: var olan kiracının evine eşya koyar.",
+          "d": "notr"
+        },
+        {
+          "k": "dilek",
+          "m": "**İlklendirme** (initialization), `tür ad = değer;`: taşındığı gün eşyalarıyla gelir.",
+          "d": "notr"
+        },
+        {
+          "k": "deniz",
+          "m": "`int kat = 3, daire = 12;` İki kiracı tek kâğıtta?",
+          "d": "saskin"
+        },
+        {
+          "k": "dilek",
+          "m": "Aynı türdense olur. Virgülle ayırırsın.",
+          "d": "notr"
+        }
+      ],
+      "kod": null,
+      "secim": null,
+      "bulmaca": {
+        "tur": "cikti",
+        "kitapRef": "3.2",
+        "soru": "Deniz'in yazdığı bu program ne yazdırır?",
+        "kod": "#include <stdio.h>\n\nint main(void)\n{\n    int yas;\n    int kat = 3, daire = 12;\n    yas = 26;\n    yas = yas + 1;\n    printf(\"%d %d %d\\n\", yas, kat, daire);\n    return 0;\n}",
+        "secenekler": [
+          "`26 3 12`",
+          "`27 3 12`",
+          "`27 12 3`",
+          "Derlenmez; `yas = yas + 1` matematikte imkânsız."
+        ],
+        "dogru": 1,
+        "ipucu": "`yas = yas + 1` satırında önce sağ taraf hesaplanır.",
+        "aciklama": "`yas` önce bildirilir, sonra 26 atanır. `yas = yas + 1` sağdaki `yas + 1`'i hesaplar (27) ve sonucu soldaki kutuya koyar. `kat` ve `daire` tek satırda ilklendirilmiştir; `printf` onları sırayla yazar: `27 3 12`.",
+        "yanlisTepki": {
+          "0": [
+            {
+              "k": "bayt",
+              "m": "26 ilk atamaydı. Bir satır sonra kutu güncellendi.",
+              "d": "dusunceli",
+              "bit": "00011010"
+            }
+          ],
+          "2": [
+            {
+              "k": "dilek",
+              "m": "`printf` değerleri yazıldıkları sırayla basar: önce `kat`, sonra `daire`.",
+              "d": "notr"
+            }
+          ],
+          "3": [
+            {
+              "k": "bayt",
+              "m": "Matematikteki `=` alışkanlığı. C'de `=` \"sağı hesapla, sola koy\" demek.",
+              "d": "dusunceli",
+              "bit": "00001111"
+            }
+          ]
+        },
+        "basari": [
+          {
+            "k": "deniz",
+            "m": "Yani: bildirim yer ayırır, atama var olan kutuya değer koyar, ilklendirme ikisini aynı anda yapar.",
+            "d": "sevinc"
+          }
+        ]
+      },
+      "sonraki": "b4-09"
+    },
+    {
+      "id": "b4-09",
+      "yer": "bellek-sokagi",
+      "baslik": "Perde 2 · Eşittir bir ok",
+      "kitapRef": "3.2",
+      "satirlar": [
+        {
+          "k": "deniz",
+          "m": "`yas = yas + 1`. Bir şey kendisinin bir fazlasına eşit olamaz ki.",
+          "d": "saskin"
+        },
+        {
+          "k": "bayt",
+          "m": "Çünkü `=` eşitlik değil, **atama**. \"Sağdaki değeri hesapla, soldaki kutuya koy.\"",
+          "d": "notr",
+          "bit": "00000110"
+        },
+        {
+          "k": "anlatici",
+          "m": "Bayt komşu bir evde gösteriyor: içindeki 6'yı okuyor, bir ekliyor, sonucu aynı eve geri koyuyor."
+        },
+        {
+          "k": "bayt",
+          "m": "Altı artı bir. Aynı kutuya.",
+          "d": "sevinc",
+          "bit": "00000111"
+        },
+        {
+          "k": "bayt",
+          "m": "Bir değişkeni kendi eski değerine göre güncellemek. C'de bunu çok sık göreceksin.",
+          "d": "notr",
+          "bit": "00000111"
+        }
+      ],
+      "kod": "#include <stdio.h>\n\nint main(void)\n{\n    int sayac = 0;\n    sayac = sayac + 1;\n    sayac = sayac + 1;\n    printf(\"%d\\n\", sayac);\n    return 0;\n}\n\n$ ./sayac\n2",
+      "secim": {
+        "soru": "Deniz ne soruyor?",
+        "secenekler": [
+          {
+            "m": "Peki eşit mi diye sormak istersem?",
+            "tepki": [
+              {
+                "k": "bayt",
+                "m": "İki eşittir: `==`. O bir karşılaştırma; ona ileriki bir konuda geleceğiz. Tek `=` koyar, çift `==` sorar.",
+                "d": "notr",
+                "bit": "00001111"
+              }
+            ]
+          },
+          {
+            "m": "Altında ne oluyor? Kutu bir anlığına boş mu kalıyor?",
+            "tepki": [
+              {
+                "k": "bayt",
+                "m": "Hayır. Önce eski değer okunur ve sağ taraf hesaplanır, sonra sonuç kutuya yazılır. Kutu hiç boş kalmaz.",
+                "d": "dusunceli",
+                "bit": "00000111"
+              }
+            ]
+          }
+        ]
+      },
+      "bulmaca": null,
+      "sonraki": "b4-10"
+    },
+    {
+      "id": "b4-10",
+      "yer": "bellek-sokagi",
+      "baslik": "Perde 2 · Duvardaki beş",
+      "kitapRef": "3.2",
+      "satirlar": [
+        {
+          "k": "anlatici",
+          "m": "Sokağın sonunda bir duvara kocaman bir `5` boyanmış. Bir hamal, `x` yazan bir koliyi duvara yapıştırmaya çalışıyor."
+        },
+        {
+          "k": "bayt",
+          "m": "`5 = x;` yazılmış bir sözleşme: \"x'in değerini 5'in içine koy.\"",
+          "d": "saskin",
+          "bit": "00000101"
+        },
+        {
+          "k": "dilek",
+          "m": "O sözleşmeyi ben reddettim.",
+          "d": "kizgin"
+        },
+        {
+          "k": "deniz",
+          "m": "Neden? Ne var bunda?",
+          "d": "dusunceli"
+        }
+      ],
+      "kod": "int main(void)\n{\n    int x;\n    5 = x;\n    return 0;\n}\n\nlv.c: In function 'main':\nlv.c:4:7: error: lvalue required as left operand of assignment\n    4 |     5 = x;\n      |       ^",
+      "secim": null,
+      "bulmaca": {
+        "tur": "coktan",
+        "kitapRef": "3.2",
+        "soru": "Dilek `5 = x;` sözleşmesini neden reddetti?",
+        "secenekler": [
+          "`=` eşitliktir; 5 ile x eşit değil.",
+          "Atamanın sol tarafı bir kutu (yazılabilir bir yer) olmalı; `5` bir kutu değil, bir değer.",
+          "`x` ilklendirilmedi; sorun bu.",
+          "Sayılar her zaman sağ tarafa yazılır; bu bir yazım kuralı."
+        ],
+        "dogru": 1,
+        "ipucu": "Hata mesajındaki \"lvalue\" kelimesi sol tarafta ne olması gerektiğini söylüyor.",
+        "aciklama": "Atamada sol taraf yazılabilir bir yer, yani bir kutu olmalıdır; buna **lvalue** denir. `5`'in adresi yoktur, içine bir şey konamaz. Bu yüzden gcc \"lvalue required as left operand of assignment\" der.",
+        "yanlisTepki": {
+          "0": [
+            {
+              "k": "bayt",
+              "m": "Matematikteki `=` alışkanlığı; mantıklı bir düşünce. Ama C'de `=` koymak demek, karşılaştırmak değil.",
+              "d": "dusunceli",
+              "bit": "00001111"
+            }
+          ],
+          "2": [
+            {
+              "k": "dilek",
+              "m": "`x`'in ilklendirilmemesi ayrı bir sorun. Ama hata mesajım sol tarafı gösteriyor.",
+              "d": "notr"
+            }
+          ],
+          "3": [
+            {
+              "k": "bayt",
+              "m": "`x = 5;` olabilir, `sayac = sayac + 1;` de olabilir. Kural yazım sırası değil, solda bir kutu olması.",
+              "d": "dusunceli",
+              "bit": "00001111"
+            }
+          ]
+        },
+        "basari": [
+          {
+            "k": "deniz",
+            "m": "Yani: atamanın solunda bir kutu olmalı, lvalue. Duvara boyanmış sayı ev değil.",
+            "d": "sevinc"
+          },
+          {
+            "k": "anlatici",
+            "m": "Hamal koliyi bırakıp kamyona dönüyor."
+          }
+        ]
+      },
+      "sonraki": "b4-11"
+    },
+    {
+      "id": "b4-11",
+      "yer": "bellek-sokagi",
+      "baslik": "Perde 3 · Önceki kiracı",
+      "kitapRef": "3.3",
+      "satirlar": [
+        {
+          "k": "anlatici",
+          "m": "2048 numara. Masada yarım çay, duvarda yabancı bir fotoğraf. Kapının yanında `kiraci` programının sözleşmesi asılı."
+        },
+        {
+          "k": "deniz",
+          "m": "`int kiraci;` Bildirim var. Atama yok, ilklendirme yok.",
+          "d": "dusunceli"
+        },
+        {
+          "k": "bayt",
+          "m": "Tabela asılmış ama içeri kimse bir şey koymamış. Ve C kutuyu senin için temizlemez.",
+          "d": "gergin",
+          "bit": "01110000"
+        },
+        {
+          "k": "deniz",
+          "m": "O zaman içinde 0 olmalı. Boş ev.",
+          "d": "dusunceli"
+        },
+        {
+          "k": "bayt",
+          "m": "Bu sokakta boş ev yok. Her lambanın bir durumu vardır. Senin \"boş\" sandığın, önceki kiracıdan kalan ışık: **çöp değer** (garbage value).",
+          "d": "gergin",
+          "bit": "01110000"
+        }
+      ],
+      "kod": "int main(void)\n{\n    int kiraci;\n    return kiraci;\n}",
+      "secim": null,
+      "bulmaca": {
+        "tur": "coktan",
+        "kitapRef": "3.3",
+        "soru": "Bu program bittiğinde Kapı Görevlisi'nin defterine, yani `echo $?` çıktısına hangi durum kodu düşer?",
+        "secenekler": [
+          "`0`, çünkü C her değişkeni otomatik olarak 0 yapar.",
+          "Tahmin edilemez: ilklendirilmemiş değişkeni okumak hatadır ve tanımsız davranışa (UB) yol açabilir.",
+          "Hiçbiri; program derlenmez.",
+          "Her çalıştırmada aynı sayı; yalnızca hangisi olduğunu önceden bilmiyoruz."
+        ],
+        "dogru": 1,
+        "ipucu": "Kapı Görevlisi'nin defteri: 0, 0, 112, 0, 64.",
+        "aciklama": "Fonksiyon içinde bildirilip değer verilmemiş değişkende o kutuda daha önce ne kaldıysa o vardır. C kutuyu temizlemez. Bu değeri okumak hatadır ve bazı durumlarda UB'dir: program bir gün doğru, ertesi gün yanlış sonuç verebilir.",
+        "yanlisTepki": {
+          "0": [
+            {
+              "k": "bayt",
+              "m": "Bu yalnızca global ve `static` değişkenler için doğru. Fonksiyon içindekiler 0 ile başlamaz.",
+              "d": "dusunceli",
+              "bit": "00001111"
+            }
+          ],
+          "2": [
+            {
+              "k": "dilek",
+              "m": "Derleniyor. Ama `-Wall -Wextra` ile uyarıyorum. Uyarıyı duymak yetmez, dinlemek gerekir.",
+              "d": "notr"
+            }
+          ],
+          "3": [
+            {
+              "k": "deniz",
+              "m": "Defterde 0, 112, 64 var. Aynı sayı değil.",
+              "d": "dusunceli"
+            }
+          ]
+        },
+        "basari": [
+          {
+            "k": "sis",
+            "m": "Kapının altındaki Sis odaya bir adım atıyor. Duvardaki fotoğraf soluyor, yerine başka bir fotoğraf geliyor."
+          },
+          {
+            "k": "deniz",
+            "m": "Program `kiraci`'nın içinde ne bulduysa onu kapıya bırakıyor. Bu yüzden her gece başka bir sayı.",
+            "d": "gergin"
+          },
+          {
+            "k": "bayt",
+            "m": "Ve standart bunun ne yapacağını söylemiyor. İşte Sis bu.",
+            "d": "gergin",
+            "bit": "00011000"
+          }
+        ]
+      },
+      "sonraki": "b4-12"
+    },
+    {
+      "id": "b4-12",
+      "yer": "bellek-sokagi",
+      "baslik": "Perde 3 · Vaka kapanıyor",
+      "kitapRef": "3.3",
+      "satirlar": [
+        {
+          "k": "dilek",
+          "m": "Uyarmıştım. `-Wall -Wextra` olmadan derleseydin tek kelime etmezdim.",
+          "d": "kizgin"
+        },
+        {
+          "k": "anlatici",
+          "m": "Deniz sözleşmeyi masaya koyuyor ve tek bir değişiklik yapıyor: `int kiraci = 0;`"
+        },
+        {
+          "k": "anlatici",
+          "m": "Ev bir anda aydınlanıyor. Kutular, fotoğraf, yarım çay buharlaşıyor. Pencereler: hepsi sönük, temiz."
+        },
+        {
+          "k": "bayt",
+          "m": "Kural: değişkeni ilk kullanımdan önce mutlaka ilklendir. En sağlam yolu, bildirirken değer vermek.",
+          "d": "sevinc",
+          "bit": "00000000"
+        },
+        {
+          "k": "deniz",
+          "m": "Sis gitti mi?",
+          "d": "dusunceli"
+        },
+        {
+          "k": "bayt",
+          "m": "Sis hiç gitmez. Ama bu eve artık giremez.",
+          "d": "notr",
+          "bit": "00001111"
+        },
+        {
+          "k": "deniz",
+          "m": "Yani: değişkeni bildirdiğim satırda ilklendirirsem içine ne koyduğumu ben seçerim, önceki kiracı değil.",
+          "d": "sevinc"
+        }
+      ],
+      "kod": "kiraci.c: In function 'main':\nkiraci.c:4:12: warning: 'kiraci' is used uninitialized [-Wuninitialized]\n    4 |     return kiraci;\n      |            ^~~~~~\nkiraci.c:3:9: note: 'kiraci' was declared here\n    3 |     int kiraci;\n      |         ^~~~~~\n\nint main(void)\n{\n    int kiraci = 0;\n    return kiraci;\n}\n\n$ ./kiraci\n$ echo $?\n0",
+      "secim": null,
+      "bulmaca": null,
+      "sonraki": "b4-13"
+    },
+    {
+      "id": "b4-13",
+      "yer": "bellek-sokagi",
+      "baslik": "Perde 3 · Belediye evleri",
+      "kitapRef": "3.3",
+      "satirlar": [
+        {
+          "k": "anlatici",
+          "m": "Sokağın başında ayrı bir sıra ev. Pencereleri tertemiz, hepsi sönük. Tabelalar: `sokak_sayaci`, `kapi_zili`."
+        },
+        {
+          "k": "bayt",
+          "m": "Belediye evleri. Fonksiyonların dışında bildirilen **global** değişkenler ve `static` değişkenler otomatik olarak 0 ile başlar.",
+          "d": "notr",
+          "bit": "00000000"
+        },
+        {
+          "k": "deniz",
+          "m": "O zaman her şeyi global yapsam?",
+          "d": "dusunceli"
+        },
+        {
+          "k": "bayt",
+          "m": "Bunun bedeli var; o ileriki bir konu. Şimdilik istisnayı bil.",
+          "d": "notr",
+          "bit": "00011000"
+        },
+        {
+          "k": "deniz",
+          "m": "Yani: global ve `static` değişkenler 0 ile başlar. Fonksiyon içindekiler başlamaz.",
+          "d": "sevinc"
+        }
+      ],
+      "kod": "#include <stdio.h>\n\nint sokak_sayaci;\n\nint main(void)\n{\n    static int kapi_zili;\n    printf(\"%d\\n\", sokak_sayaci);\n    printf(\"%d\\n\", kapi_zili);\n    return 0;\n}\n\n$ ./glob\n0\n0",
+      "secim": null,
+      "bulmaca": null,
+      "sonraki": "b4-14"
+    },
+    {
+      "id": "b4-14",
+      "yer": "bellek-sokagi",
+      "baslik": "Perde 3 · Tabelacı",
+      "kitapRef": "3.4",
+      "satirlar": [
+        {
+          "k": "anlatici",
+          "m": "Emlak ofisinin arkasında bir tabelacı atölyesi. Dilek bazı tabelalara kırmızı mühür basıyor."
+        },
+        {
+          "k": "dilek",
+          "m": "Tabela kuralları kesindir. Harf, rakam ve alt çizgi kullanabilirsin. Ad harf ya da `_` ile başlar, rakamla başlayamaz.",
+          "d": "notr"
+        },
+        {
+          "k": "dilek",
+          "m": "Anahtar kelimeler (`int`, `return`, `if`, `while`) ad olamaz. Tire eksi sanılır; boşluk da olmaz.",
+          "d": "notr"
+        },
+        {
+          "k": "dilek",
+          "m": "Türkçe karakter (`ç`, `ş`, `ı`) kullanma. Bazı yeni derleyiciler kabul etse de taşınabilir değil.",
+          "d": "notr"
+        },
+        {
+          "k": "deniz",
+          "m": "Bu listede bir tanesini mühürlemişsin. Hangisi?",
+          "d": "dusunceli"
+        }
+      ],
+      "kod": "ad3.c:3:9: error: expected identifier or '(' before 'return'\n    3 |     int return = 5;\n      |         ^~~~~~\nad2.c:3:15: error: expected '=', ',', ';', 'asm' or '__attribute__' before '-' token\n    3 |     int bellek-sokagi = 5;\n      |               ^",
+      "secim": null,
+      "bulmaca": {
+        "tur": "hata",
+        "kitapRef": "3.4",
+        "soru": "Dilek'in derlemeyi durdurduğu satır hangisi?",
+        "kod": "int main(void)\n{\n    int ogrenci_sayisi = 30;\n    int _sayac = 0;\n    int 2sokak = 5;\n    int kat3 = 3;\n    return 0;\n}",
+        "hataSatiri": 5,
+        "secenekler": [
+          "Ad rakamla başlayamaz; `2sokak` bir sayı gibi okunur.",
+          "Ad alt çizgiyle başlayamaz; sorun `_sayac`.",
+          "Adın içinde rakam olamaz; sorun `kat3`.",
+          "`ogrenci_sayisi` çok uzun bir ad."
+        ],
+        "dogru": 0,
+        "ipucu": "Rakam adın neresinde olabilir, neresinde olamaz?",
+        "aciklama": "5. satır: ad rakamla başlayamaz. gcc `2sokak`'ı bir sayı sanar ve \"invalid suffix \\\"sokak\\\" on integer constant\" der. `kat3` geçerlidir, rakam adın içinde olabilir. `_sayac` da derlenir.",
+        "yanlisTepki": {
+          "1": [
+            {
+              "k": "dilek",
+              "m": "Alt çizgiyle başlamak serbest. Ama yaldızlı tabelalara dikkat; birazdan göreceksin.",
+              "d": "notr"
+            }
+          ],
+          "2": [
+            {
+              "k": "bayt",
+              "m": "Rakam adın içinde ya da sonunda olabilir. Yalnızca başta olamaz.",
+              "d": "dusunceli",
+              "bit": "00000011"
+            }
+          ],
+          "3": [
+            {
+              "k": "dilek",
+              "m": "Uzun ama amacını anlatıyor. İyi bir tabela.",
+              "d": "sevinc"
+            }
+          ]
+        },
+        "basari": [
+          {
+            "k": "deniz",
+            "m": "Yani: harf, rakam, `_`; ilk karakter rakam olamaz; anahtar kelime olamaz.",
+            "d": "sevinc"
+          }
+        ]
+      },
+      "sonraki": "b4-15"
+    },
+    {
+      "id": "b4-15",
+      "yer": "bellek-sokagi",
+      "baslik": "Perde 3 · Kraliyet tabelaları",
+      "kitapRef": "3.4",
+      "satirlar": [
+        {
+          "k": "anlatici",
+          "m": "Atölyenin köşesinde yaldızlı iki tabela: `_Deger` ve `__kiraci`. Dilek mühür basmıyor ama dokunmuyor da."
+        },
+        {
+          "k": "deniz",
+          "m": "Bunlar derlenmez mi?",
+          "d": "dusunceli"
+        },
+        {
+          "k": "dilek",
+          "m": "Derlenir. Çıktı bile verir.",
+          "d": "notr"
+        },
+        {
+          "k": "bayt",
+          "m": "Alt çizgi ve büyük harfle (`_Deger`) ya da iki alt çizgiyle (`__deger`) başlayan adlar derleyiciye ve standart kütüphaneye **ayrılmıştır** (reserved).",
+          "d": "gergin",
+          "bit": "00011000"
+        },
+        {
+          "k": "bayt",
+          "m": "Bugün boş olabilir; yarın kütüphane aynı adı kullanırsa iki kiracı aynı tabelaya sahip çıkar.",
+          "d": "gergin",
+          "bit": "00011000"
+        },
+        {
+          "k": "deniz",
+          "m": "Dünkü iki `main` gibi.",
+          "d": "dusunceli"
+        },
+        {
+          "k": "bayt",
+          "m": "Benzer bir kavga. `printf` ya da `max` gibi yaygın standart fonksiyon adlarını da değişkenlerine verme.",
+          "d": "notr",
+          "bit": "00001111"
+        }
+      ],
+      "kod": "#include <stdio.h>\n\nint main(void)\n{\n    int _Deger = 5;\n    int __kiraci = 6;\n    printf(\"%d %d\\n\", _Deger, __kiraci);\n    return 0;\n}\n\n$ ./kral\n5 6",
+      "secim": null,
+      "bulmaca": null,
+      "sonraki": "b4-16"
+    },
+    {
+      "id": "b4-16",
+      "yer": "bellek-sokagi",
+      "baslik": "Perde 3 · İyi bir tabela",
+      "kitapRef": "3.4",
+      "satirlar": [
+        {
+          "k": "anlatici",
+          "m": "Gün doğuyor. Tabelalar düzenli: `ogrenci_sayisi`, `kat_sayisi`, `yas`. Bir köşede büyük harfli bir tabela: `KAT_SAYISI`."
+        },
+        {
+          "k": "bayt",
+          "m": "Amacı anlatan ad seç: `x` yerine `ogrenci_sayisi` ya da `ogrenciSayisi`.",
+          "d": "notr",
+          "bit": "00001111"
+        },
+        {
+          "k": "deniz",
+          "m": "Hangisi?",
+          "d": "dusunceli"
+        },
+        {
+          "k": "bayt",
+          "m": "Bir projede birini seç, ona sadık kal. C dünyasında `snake_case` daha yaygın. Sabitler ve `#define` adları gelenek olarak `BUYUK_HARF`.",
+          "d": "notr",
+          "bit": "00001111"
+        },
+        {
+          "k": "bayt",
+          "m": "`i`, `j`, `n` gibi kısa adlar yalnızca kısa döngü sayaçlarında kabul görür. Döngülere Sezon 2'de geleceğiz.",
+          "d": "notr",
+          "bit": "00000011"
+        },
+        {
+          "k": "deniz",
+          "m": "Yani: ad, kutuda ne durduğunu anlatmalı. Bir stil seç, değiştirme. Sabitler büyük harfle.",
+          "d": "sevinc"
+        }
+      ],
+      "kod": null,
+      "secim": null,
+      "bulmaca": null,
+      "sonraki": "b4-17"
+    },
+    {
+      "id": "b4-17",
+      "yer": "bellek-sokagi",
+      "baslik": "Kapanış · Kalmak mı, gitmek mi?",
+      "kitapRef": "3.1",
+      "satirlar": [
+        {
+          "k": "anlatici",
+          "m": "Bayt'ın evinin önü, 1999. Deniz kaldırıma oturmuş; Bayt evinin basamağında."
+        },
+        {
+          "k": "deniz",
+          "m": "Evindesin. Kalmak ister misin?",
+          "d": "dusunceli"
+        },
+        {
+          "k": "bayt",
+          "m": "Her bayt bir yere aittir, bir adresi vardır. Ama kim olduğunu adres değil, içindeki değer belirler.",
+          "d": "dusunceli",
+          "bit": "00111100"
+        },
+        {
+          "k": "bayt",
+          "m": "Ve benim değerim, seninle yürüdüğüm yolda. Geliyorum.",
+          "d": "sevinc",
+          "bit": "11111111"
+        },
+        {
+          "k": "anlatici",
+          "m": "Sokağın bittiği yerde bir çarşı kapısı: TÜRLER ÇARŞISI. Vitrinlerde aynı bit desenleri, ama her camda farklı bir gözlük asılı."
+        },
+        {
+          "k": "deniz",
+          "m": "Aynı lambalar. Farklı okunuyor.",
+          "d": "saskin"
+        },
+        {
+          "k": "bayt",
+          "m": "Çünkü tür, bitlerin nasıl okunacağını belirler. Orası çarşının işi.",
+          "d": "notr",
+          "bit": "00001111"
+        }
+      ],
+      "kod": null,
+      "secim": null,
+      "bulmaca": null,
+      "sonraki": null
+    }
+  ],
+  "akilda": [
+    "Değişken = ad + tür + değer + adres. Bellek numaralı kutucuklardan oluşur; her kutucuk 1 bayt = 8 bit ve 256 farklı değer tutar.",
+    "Bir `int` genelde 4 kutucuk kaplar; adresi ilk kutucuğun numarasıdır. Sen adı kullanırsın, bilgisayar adresi.",
+    "Bildirim yer ayırır, atama değer koyar, ilklendirme ikisini aynı anda yapar.",
+    "`=` atamadır (\"sağı hesapla, sola koy\"), `==` karşılaştırmadır. Atamanın solu bir kutu olmalı (lvalue).",
+    "Fonksiyon içindeki değişkeni ilklendirmezsen içinde çöp değer olur; global ve `static` değişkenler 0 ile başlar.",
+    "Adlar harf veya `_` ile başlar; `_Büyük` ve `__` ile başlayanlardan uzak dur. Bir stil seç; sabitler `BUYUK_HARF`."
+  ],
+  "fragman": "Türler Çarşısı: aynı dört bayt bir dükkânda tamsayı, öbüründe bambaşka bir şey. Bir sayaç 0'dan geriye sayınca en büyük sayıya sarılıyor; bir başka sayı sınırın bir adım ötesinde Sis'e düşüyor."
+}

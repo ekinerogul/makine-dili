@@ -1,0 +1,1113 @@
+{
+ "no": 2,
+ "ad": "Four Stations",
+ "kitap": [
+  "1.2",
+  "1.3",
+  "1.4"
+ ],
+ "ozet": "Deniz sends a letter home, but the letter goes missing at the harbor. All she has are return slips; every slip carries the handwriting of the station that wrote it.",
+ "baslangic": "b2-01",
+ "sahneler": [
+  {
+   "id": "b2-01",
+   "yer": "liman",
+   "baslik": "Cold open · The harbor at dawn",
+   "kitapRef": "1.3",
+   "satirlar": [
+    {
+     "k": "anlatici",
+     "m": "A purple dawn. Cranes, ropes, crates; a file name on top of every crate. On the docks, a red mailbox with a brass plate: **INCOMING LETTERS — `gcc`**."
+    },
+    {
+     "k": "bayt",
+     "m": "If you want to send word home, write a letter. The harbor translates every letter into the language the machine understands; when the translated letter runs, your voice gets out.",
+     "d": "notr",
+     "bit": "00111100"
+    },
+    {
+     "k": "deniz",
+     "m": "If my folks see one line on the screen in the morning, that's enough.",
+     "d": "dusunceli"
+    },
+    {
+     "k": "bayt",
+     "m": "Put your age in too. So they know who's sitting in front of the screen.",
+     "d": "sevinc",
+     "bit": "00011010"
+    },
+    {
+     "k": "anlatici",
+     "m": "Sleepy, in a hurry, Deniz writes: `hello.c`. A greeting, an age, a `return 0;`."
+    },
+    {
+     "k": "anlatici",
+     "m": "Deniz folds the paper and drops it in the mailbox. Gears turn, a bell rings. A few seconds later a **return slip** with a red stamp shoots out of the box's mouth."
+    }
+   ],
+   "kod": null,
+   "secim": null,
+   "bulmaca": null,
+   "sonraki": "b2-02"
+  },
+  {
+   "id": "b2-02",
+   "yer": "liman",
+   "baslik": "The return slip",
+   "kitapRef": "1.3",
+   "satirlar": [
+    {
+     "k": "deniz",
+     "m": "Where… is my letter? What does this mean?",
+     "d": "saskin"
+    },
+    {
+     "k": "bayt",
+     "m": "It means the letter was stopped somewhere.",
+     "d": "gergin",
+     "bit": "00000001"
+    },
+    {
+     "k": "bayt",
+     "m": "Here's the good news: every station writes its return slips in its own handwriting. Learn to read the slip and you'll find where the letter got lost.",
+     "d": "notr",
+     "bit": "00111100"
+    },
+    {
+     "k": "deniz",
+     "m": "Then we follow the trail.",
+     "d": "dusunceli"
+    }
+   ],
+   "kod": "$ gcc hello.c -o hello\nhello.c:1:10: fatal error: stdoi.h: No such file or directory\n    1 | #include <stdoi.h>\n      |          ^~~~~~~~~\ncompilation terminated.",
+   "secim": null,
+   "bulmaca": null,
+   "sonraki": "b2-03"
+  },
+  {
+   "id": "b2-03",
+   "yer": "arsiv",
+   "baslik": "Archive · The programs behind the curtain",
+   "kitapRef": "1.3",
+   "satirlar": [
+    {
+     "k": "anlatici",
+     "m": "Black-and-white footage. A terminal with green letters, punched paper, the clatter of a teletype."
+    },
+    {
+     "k": "arsivci",
+     "m": "On the first UNIX systems, turning a C program into something the machine can run is not a single step. Separate programs run in sequence: one handles the `#` lines, one translates C into assembly, one casts it into machine code, and the last joins the pieces together."
+    },
+    {
+     "k": "arsivci",
+     "m": "Today it is still the same. The most widely used compilers are gcc and clang. You type one word, `gcc`; behind the curtain, separate programs still run in sequence. On a Linux system today their names are `cc1` (preprocessing and compilation together), `as`, and `collect2`, which calls the linker."
+    },
+    {
+     "k": "arsivci",
+     "m": "Not every language works this way. In languages like Python, an **interpreter** reads the code line by line while it runs and carries it out. That interpreter is itself usually a program written in C and compiled in advance."
+    },
+    {
+     "k": "deniz",
+     "m": "So while Python runs, there's a C program behind it, translating out of breath.",
+     "d": "dusunceli"
+    },
+    {
+     "k": "bayt",
+     "m": "And when you write C, that person in the back isn't there. The translation is already finished.",
+     "d": "sevinc",
+     "bit": "10101010"
+    }
+   ],
+   "kod": null,
+   "secim": null,
+   "bulmaca": null,
+   "sonraki": "b2-04"
+  },
+  {
+   "id": "b2-04",
+   "yer": "liman",
+   "baslik": "Two translator booths",
+   "kitapRef": "1.2",
+   "satirlar": [
+    {
+     "k": "anlatici",
+     "m": "At the entrance to the docks, two booths side by side: **BOOK TRANSLATOR** and **SIMULTANEOUS INTERPRETER**. In one, silence and a bound book; in the other, headphones, a microphone, a red \"LIVE\" light."
+    },
+    {
+     "k": "deniz",
+     "m": "I know this one. One night I read about it online; it used a translator analogy. I loved it.",
+     "d": "sevinc"
+    },
+    {
+     "k": "bayt",
+     "m": "Go on, then. I'd like to hear it too.",
+     "d": "sevinc",
+     "bit": "10101010"
+    },
+    {
+     "k": "deniz",
+     "m": "A compiled language is like a book translator: she translates the whole book **in advance**, once. A separate book comes out of it; the reader never even sees the translator again.",
+     "d": "dusunceli"
+    },
+    {
+     "k": "bayt",
+     "m": "The `.exe` files on Windows are that finished book. A file that runs on its own.",
+     "d": "notr",
+     "bit": "00001111"
+    },
+    {
+     "k": "deniz",
+     "m": "An interpreted language is the simultaneous interpreter: she translates **during** the speech, sentence by sentence. You need both the text and the interpreter. And because she translates every sentence in the moment, it's slower.",
+     "d": "dusunceli"
+    },
+    {
+     "k": "bayt",
+     "m": "Something's missing. Mistakes.",
+     "d": "dusunceli",
+     "bit": "00011000"
+    },
+    {
+     "k": "deniz",
+     "m": "The book translator spots a nonsense sentence before the book is printed. The simultaneous interpreter only trips over that sentence when she gets to it.",
+     "d": "dusunceli"
+    }
+   ],
+   "kod": null,
+   "secim": null,
+   "bulmaca": null,
+   "sonraki": "b2-05"
+  },
+  {
+   "id": "b2-05",
+   "yer": "liman",
+   "baslik": "When do errors show up?",
+   "kitapRef": "1.2",
+   "satirlar": [
+    {
+     "k": "anlatici",
+     "m": "On a board between the booths, a four-row comparison is written in chalk."
+    },
+    {
+     "k": "anlatici",
+     "m": "**When it's translated:** compiled — before running, once; interpreted — while running, line by line."
+    },
+    {
+     "k": "anlatici",
+     "m": "**Result:** a file that runs on its own / source code + interpreter. **Errors:** mostly during compilation / when that line is reached. **Speed:** very fast / slower."
+    },
+    {
+     "k": "bayt",
+     "m": "There's a question under the board. Looks like it was left for you.",
+     "d": "notr",
+     "bit": "00100100"
+    }
+   ],
+   "kod": null,
+   "secim": null,
+   "bulmaca": {
+    "tur": "coktan",
+    "soru": "A Python program has a typo on line 50. The program starts running from line 1. When is the error noticed?",
+    "ipucu": "When does the simultaneous interpreter trip over that sentence?",
+    "aciklama": "The interpreter translates the code line by line while it runs; it only trips over the error when its turn comes. In C, most errors are caught during compilation, before the program has run at all.",
+    "secenekler": [
+     "Before the program runs at all, during compilation",
+     "When execution reaches that line; the first 49 lines will already have run",
+     "Never; the interpreter skips errors",
+     "When the computer boots up"
+    ],
+    "dogru": 1,
+    "yanlisTepki": {
+     "0": [
+      {
+       "k": "bayt",
+       "m": "That's C's way, the book translator's. In Python nobody translates in advance; the interpreter works during the speech.",
+       "d": "dusunceli",
+       "bit": "00000001"
+      }
+     ],
+     "2": [
+      {
+       "k": "bayt",
+       "m": "The interpreter doesn't skip a nonsense sentence; she stops when she reaches it. But only when she reaches it.",
+       "d": "dusunceli",
+       "bit": "00000001"
+      }
+     ],
+     "3": [
+      {
+       "k": "bayt",
+       "m": "It has nothing to do with the computer booting up. The question is when the translation happens.",
+       "d": "dusunceli",
+       "bit": "00000001"
+      }
+     ]
+    },
+    "basari": [
+     {
+      "k": "deniz",
+      "m": "So: C is a compiled language. It's translated once before it runs, producing a file that runs on its own; most errors show up during that translation.",
+      "d": "sevinc"
+     },
+     {
+      "k": "bayt",
+      "m": "And your letter got stuck during that translation. After the slip.",
+      "d": "sevinc",
+      "bit": "11111111"
+     }
+    ],
+    "kitapRef": "1.2"
+   },
+   "sonraki": "b2-06"
+  },
+  {
+   "id": "b2-06",
+   "yer": "gumruk",
+   "baslik": "Customs · Number one",
+   "kitapRef": "1.3",
+   "satirlar": [
+    {
+     "k": "anlatici",
+     "m": "A dim customs house. Yellow lamps, a long counter, shelves up to the ceiling; labelled parcels on them: `stdio.h`, `stdlib.h`, `math.h`. Three stamps on the counter: COPIED, REPLACED, SHREDDED."
+    },
+    {
+     "k": "kazim",
+     "m": "Queue number?",
+     "d": "notr"
+    },
+    {
+     "k": "deniz",
+     "m": "There's no queue. There's nobody here.",
+     "d": "saskin"
+    },
+    {
+     "k": "kazim",
+     "m": "Procedure is procedure. Here you are, number one. I am the **preprocessor**. Regulation, article one: every line that starts with `#` is my business.",
+     "d": "notr"
+    },
+    {
+     "k": "anlatici",
+     "m": "Kazim reads the slip, turns to the shelves, runs his finger along the `s` section."
+    },
+    {
+     "k": "kazim",
+     "m": "`stdoi.h`. There is no such parcel, ma'am. There is `stdio.h`: standard input/output. Yours has swapped two letters.",
+     "d": "dusunceli"
+    },
+    {
+     "k": "kazim",
+     "m": "When I can't find the parcel you asked for, I'm obliged to stop: \"No such file or directory\". If you see that sentence on a slip, come straight here. I'll have written it.",
+     "d": "notr"
+    }
+   ],
+   "kod": null,
+   "secim": null,
+   "bulmaca": {
+    "tur": "hata",
+    "soru": "Kazim spreads the letter out on the counter. Which line got stuck at customs, and why? (There are other mishaps in the letter too; but customs only minds its own business.)",
+    "ipucu": "The preprocessor's job is the lines that start with `#`.",
+    "aciklama": "An `#include` line tells the preprocessor \"copy the contents of this file here\"; if the file doesn't exist, preprocessing stops and the later stations never see the letter. `#` lines don't end with `;`; they aren't C statements, they're preprocessor instructions.",
+    "kod": "#include <stdoi.h>\n\n#define GREETING \"Hello, Machine!\\n\"\n\n/* Prints a greeting on the screen */\nint main(void)\n{\n    int age = 26                // 4-byte box\n    printf(GREETING);\n    prinf(\"%d\\n\", age);\n    return 0;                   // to the operating system: success\n}",
+    "hataSatiri": 1,
+    "secenekler": [
+     "There is no header file called `stdoi.h`; the preprocessor can't find the file to copy",
+     "The `#include` line is missing a `;` at the end",
+     "`#include` can only be written inside `main`",
+     "Header files must be written in quotes, not with `< >`"
+    ],
+    "dogru": 0,
+    "basari": [
+     {
+      "k": "deniz",
+      "m": "I wrote `oi` instead of `io`.",
+      "d": "saskin"
+     },
+     {
+      "k": "kazim",
+      "m": "It happens, it happens. Half the letters written at night get stuck with me.",
+      "d": "sevinc"
+     }
+    ],
+    "kitapRef": "1.3"
+   },
+   "sonraki": "b2-07"
+  },
+  {
+   "id": "b2-07",
+   "yer": "gumruk",
+   "baslik": "Customs · Copied, replaced, shredded",
+   "kitapRef": "1.3",
+   "satirlar": [
+    {
+     "k": "anlatici",
+     "m": "Deniz fixes it: `#include <stdio.h>`. Kazim processes the letter, narrating as he goes; every move comes with the thump of a stamp."
+    },
+    {
+     "k": "kazim",
+     "m": "Article one: `#include <stdio.h>`. I copy the parcel's contents onto the top of the letter exactly as they are. Copied.",
+     "d": "notr"
+    },
+    {
+     "k": "anlatici",
+     "m": "The letter grows longer and longer; it spills off the counter, paper all the way to the door."
+    },
+    {
+     "k": "kazim",
+     "m": "Article two: `#define GREETING`. Everywhere it says `GREETING`, I put in its value: `\"Hello, Machine!\\n\"`. Replaced.",
+     "d": "notr"
+    },
+    {
+     "k": "kazim",
+     "m": "Article three: comments. These are for people; they don't go to the machine. Shredded.",
+     "d": "notr"
+    },
+    {
+     "k": "deniz",
+     "m": "But I wrote those carefully.",
+     "d": "dusunceli"
+    },
+    {
+     "k": "kazim",
+     "m": "They're still in your file, ma'am. I only clean the copy that passes through here.",
+     "d": "sevinc"
+    },
+    {
+     "k": "bayt",
+     "m": "Your twelve-line letter is now eight hundred and twenty-five lines.",
+     "d": "saskin",
+     "bit": "11001110"
+    },
+    {
+     "k": "deniz",
+     "m": "And it's still C. `GREETING` is gone, the text itself is in its place; the comments are gone.",
+     "d": "dusunceli"
+    },
+    {
+     "k": "kazim",
+     "m": "I am not a translator. I copy, I replace, I clean. Translation is one floor up.",
+     "d": "notr"
+    },
+    {
+     "k": "deniz",
+     "m": "So: preprocessing is the first stage. The `#` lines are handled, files are copied in, `#define` names are replaced with their values, comments are removed. If I see \"No such file\", I look at preprocessing.",
+     "d": "sevinc"
+    }
+   ],
+   "kod": "$ gcc -E hello.c\n# 1 \"hello.c\"\n# 1 \"/usr/include/stdio.h\" 1 3 4\n… stdio.h and the headers it pulls in: hundreds of lines …\nextern int printf (const char *__restrict __format, ...);\nextern int puts (const char *__s);\n…\n# 6 \"hello.c\"\nint main(void)\n{\n    int age = 26;\n    printf(\"Hello, Machine!\\n\");\n    printf(\"%d\\n\", age);\n    return 0;\n}\n\n(12 lines → 825 lines)",
+   "secim": null,
+   "bulmaca": null,
+   "sonraki": "b2-08"
+  },
+  {
+   "id": "b2-08",
+   "yer": "liman",
+   "baslik": "The second slip",
+   "kitapRef": "1.3",
+   "satirlar": [
+    {
+     "k": "anlatici",
+     "m": "Deniz drops the letter in again. Bell. Waiting. Another slip; this time with a blue stamp."
+    },
+    {
+     "k": "deniz",
+     "m": "It's not Kazim this time. It doesn't say \"No such file\". It got past customs.",
+     "d": "dusunceli"
+    },
+    {
+     "k": "anlatici",
+     "m": "At the bottom of the slip there's another small yellow note: `warning: implicit declaration of function 'prinf'`. Deniz looks at the red stamp first; she'll come back to the yellow one later."
+    },
+    {
+     "k": "bayt",
+     "m": "Whose handwriting is it, then?",
+     "d": "notr",
+     "bit": "00100100"
+    },
+    {
+     "k": "deniz",
+     "m": "\"expected ';'\"… Like saying a sentence is missing its full stop.",
+     "d": "dusunceli"
+    }
+   ],
+   "kod": "$ gcc hello.c -o hello\nhello.c: In function 'main':\nhello.c:9:5: error: expected ',' or ';' before 'printf'\n    9 |     printf(GREETING);\n      |     ^~~~~~",
+   "secim": {
+    "soru": "Who could have written the slip? Where are you going?",
+    "secenekler": [
+     {
+      "m": "To customs, to Kazim.",
+      "tepki": [
+       {
+        "k": "kazim",
+        "m": "(without looking up) Not my stamp, ma'am. I don't meddle with grammar. One floor up.",
+        "d": "notr"
+       }
+      ],
+      "git": "b2-09"
+     },
+     {
+      "m": "To the translation room. A grammar complaint is a translator's job.",
+      "tepki": [
+       {
+        "k": "bayt",
+        "m": "One floor up. The right trail.",
+        "d": "sevinc",
+        "bit": "11111111"
+       }
+      ],
+      "git": "b2-09"
+     },
+     {
+      "m": "To the docks, to Riza.",
+      "tepki": [
+       {
+        "k": "bayt",
+        "m": "Riza's slips say \"undefined reference\". This is the sentence of an earlier station; someone who deals with grammar.",
+        "d": "dusunceli",
+        "bit": "00000001"
+       }
+      ],
+      "git": "b2-09"
+     }
+    ]
+   },
+   "bulmaca": null,
+   "sonraki": "b2-09"
+  },
+  {
+   "id": "b2-09",
+   "yer": "tercume",
+   "baslik": "Translation room · The missing full stop",
+   "kitapRef": "1.3",
+   "satirlar": [
+    {
+     "k": "anlatici",
+     "m": "A high-ceilinged room like a library. Dictionaries on the walls. On one side of the table, C text; on the other, short clipped instructions, line by line. A red pen behind her ear: **DILEK**."
+    },
+    {
+     "k": "dilek",
+     "m": "I wrote your slip. Sit.",
+     "d": "notr"
+    },
+    {
+     "k": "dilek",
+     "m": "Line eight. You wrote `int age = 26`; there's no semicolon at the end. In C, every statement ends with `;`.",
+     "d": "notr"
+    },
+    {
+     "k": "dilek",
+     "m": "I couldn't tell the sentence had ended. Only when I reached the next word, `printf`, did I realize something was missing.",
+     "d": "dusunceli"
+    },
+    {
+     "k": "deniz",
+     "m": "But the slip points to line nine.",
+     "d": "saskin"
+    },
+    {
+     "k": "dilek",
+     "m": "Because that's where I noticed. The line number on the slip tells you where to **start looking**; the mistake is sometimes on the line before.",
+     "d": "notr"
+    },
+    {
+     "k": "deniz",
+     "m": "So: \"expected ;\" comes from the compilation stage. I also check the line above the line number.",
+     "d": "sevinc"
+    }
+   ],
+   "kod": null,
+   "secim": null,
+   "bulmaca": null,
+   "sonraki": "b2-10"
+  },
+  {
+   "id": "b2-10",
+   "yer": "tercume",
+   "baslik": "Translation room · From C to assembly",
+   "kitapRef": "1.3",
+   "satirlar": [
+    {
+     "k": "anlatici",
+     "m": "Deniz fixes it: `int age = 26;`. Dilek takes the paper; with every stroke of her pen, an instruction drops onto the other side of the table."
+    },
+    {
+     "k": "dilek",
+     "m": "I am the **compiler**. I translate preprocessed C code into **assembly**: a human-readable way of writing the processor's instructions.",
+     "d": "notr"
+    },
+    {
+     "k": "deniz",
+     "m": "`int age = 26` has become \"write 26 into four bytes\": `movl $26`.",
+     "d": "saskin"
+    },
+    {
+     "k": "deniz",
+     "m": "Wait. I wrote `printf`, and here it says `puts`.",
+     "d": "saskin"
+    },
+    {
+     "k": "dilek",
+     "m": "Your `printf` only printed a piece of text and moved to a new line. It has a lighter sibling that does the same job: `puts`. A translator doesn't translate word for word; she keeps the meaning.",
+     "d": "sevinc"
+    },
+    {
+     "k": "bayt",
+     "m": "She won't tell you, but she's secretly proud of that.",
+     "d": "sevinc",
+     "bit": "00100100"
+    },
+    {
+     "k": "dilek",
+     "m": "This is a translation for x86-64. Your Mac's processor is from the ARM family; there the instruction names look different. On a Mac, typing `gcc` usually runs clang behind the scenes, and the wording on the slips changes a little. But the stations and their order are the same.",
+     "d": "notr"
+    },
+    {
+     "k": "deniz",
+     "m": "So: compilation is the second stage. C code is translated into assembly; syntax errors like a forgotten `;` are caught here.",
+     "d": "sevinc"
+    }
+   ],
+   "kod": "$ gcc -S hello.c\nmain:\n\tpushq\t%rbp\n\tmovq\t%rsp, %rbp\n\tsubq\t$16, %rsp         # make room for local variables\n\tmovl\t$26, -4(%rbp)     # int age = 26 → write 26 into 4 bytes\n\tleaq\t.LC0(%rip), %rax  # address of the text \"Hello, Machine!\"\n\tmovq\t%rax, %rdi\n\tcall\tputs@PLT          # printf(GREETING) → became puts\n\tmovl\t-4(%rbp), %eax    # read the age box\n\t…\n\tcall\tprintf@PLT\n\tmovl\t$0, %eax          # return 0\n\tleave\n\tret",
+   "secim": null,
+   "bulmaca": null,
+   "sonraki": "b2-11"
+  },
+  {
+   "id": "b2-11",
+   "yer": "dokumhane",
+   "baslik": "The foundry · Hot bytes",
+   "kitapRef": "1.3",
+   "satirlar": [
+    {
+     "k": "anlatici",
+     "m": "An orange heat. Assembly lines arrive on a conveyor belt and are poured into moulds; shiny bytes come out. Nobody speaks: the roar of the furnaces, the clang of metal, the crackle of cooling metal."
+    },
+    {
+     "k": "bayt",
+     "m": "This is… where my kind are born.",
+     "d": "sevinc",
+     "bit": "11111111"
+    },
+    {
+     "k": "deniz",
+     "m": "Who works here? I can't see anyone.",
+     "d": "saskin"
+    },
+    {
+     "k": "bayt",
+     "m": "The **assembler**. It doesn't talk, it casts. Every instruction in assembly has a counterpart in machine code; it casts them into 0s and 1s: **machine code**.",
+     "d": "notr",
+     "bit": "01010101"
+    },
+    {
+     "k": "bayt",
+     "m": "The result is an **object file**: `hello.o`.",
+     "d": "notr",
+     "bit": "01010101"
+    },
+    {
+     "k": "deniz",
+     "m": "`c7 45 fc 1a 00 00 00`. Is that \"write 26 into the age box\"?",
+     "d": "dusunceli"
+    },
+    {
+     "k": "bayt",
+     "m": "The very same. These are written in hexadecimal, each pair one byte. `1a` in hexadecimal is 26. Hexadecimal is a later topic; but you can see the byte itself right now. In my lamps.",
+     "d": "sevinc",
+     "bit": "00001111"
+    }
+   ],
+   "kod": "$ gcc -c hello.c\n$ objdump -d hello.o\n0000000000000000 <main>:\n   4:  55                     push   %rbp\n   5:  48 89 e5               mov    %rsp,%rbp\n   8:  48 83 ec 10            sub    $0x10,%rsp\n   c:  c7 45 fc 1a 00 00 00   movl   $0x1a,-0x4(%rbp)   ← 1a = 26\n  1d:  e8 00 00 00 00         call   …   ← address of puts: empty\n  36:  e8 00 00 00 00         call   …   ← address of printf: empty\n  41:  c3                     ret",
+   "secim": null,
+   "bulmaca": {
+    "tur": "bit",
+    "soru": "The byte fresh out of the foundry is still hot. Byte wants to set his lamps to its value: Deniz's age, **26**. Light the lamps.",
+    "ipucu": "From the right the values are 1, 2, 4, 8, 16…; find the lamps that add up to 26.",
+    "aciklama": "16 + 8 + 2 = 26, so 00011010. The `1a` byte from the foundry is exactly these eight bits in memory. The 26 in the source code is now a byte the processor will read.",
+    "baslangic": "00000000",
+    "hedef": "00011010",
+    "basari": [
+     {
+      "k": "bayt",
+      "m": "The 26 from your letter is now a byte, like me.",
+      "d": "sevinc",
+      "bit": "00011010"
+     }
+    ],
+    "kitapRef": "1.3"
+   },
+   "sonraki": "b2-12"
+  },
+  {
+   "id": "b2-12",
+   "yer": "dokumhane",
+   "baslik": "The foundry · Empty addresses",
+   "kitapRef": "1.3",
+   "satirlar": [
+    {
+     "k": "deniz",
+     "m": "And what about those `00 00 00 00`s? Next to the `call` lines.",
+     "d": "dusunceli"
+    },
+    {
+     "k": "bayt",
+     "m": "That's the thing the foundry doesn't know. Your letter says \"call `printf`\", but `printf` itself isn't in your letter.",
+     "d": "notr",
+     "bit": "00000000"
+    },
+    {
+     "k": "bayt",
+     "m": "Nobody told anyone here where it is. So instead of the address they cast zeros and hang a tag on it: \"To be filled in later.\"",
+     "d": "notr",
+     "bit": "00000000"
+    },
+    {
+     "k": "anlatici",
+     "m": "On the label list at the end of the belt, two letters: **T** \"defined here\", **U** \"undefined, will come from elsewhere\"."
+    },
+    {
+     "k": "deniz",
+     "m": "So: assembly is the third stage. The assembly is cast into machine code, 0s and 1s; the result is an object file with a `.o` extension. But the addresses of ready-made functions like `printf` are still empty.",
+     "d": "sevinc"
+    }
+   ],
+   "kod": "$ nm hello.o\n0000000000000000 T main     ← T: defined here\n                 U printf   ← U: undefined, will come from elsewhere\n                 U puts",
+   "secim": null,
+   "bulmaca": null,
+   "sonraki": "b2-13"
+  },
+  {
+   "id": "b2-13",
+   "yer": "rihtim",
+   "baslik": "The docks · A part that isn't on the shelves",
+   "kitapRef": "1.3",
+   "satirlar": [
+    {
+     "k": "anlatici",
+     "m": "Deniz drops the letter in once more and runs after it: customs, the translation room, the foundry. At the docks, the third slip falls in front of her; a yellow note is pinned to it."
+    },
+    {
+     "k": "anlatici",
+     "m": "At the foot of a huge crane, a big man with grimy arms: **RIZA**. Behind him, numbered drawers: `printf`, `puts`, `strlen`… The sign says: **C LIBRARY (libc)**."
+    },
+    {
+     "k": "riza",
+     "m": "Ah, you the one looking for someone called \"prinf\"? Kid, I've combed every shelf three times. No such part.",
+     "d": "notr"
+    },
+    {
+     "k": "deniz",
+     "m": "`prinf`. A `t` is missing.",
+     "d": "saskin"
+    },
+    {
+     "k": "riza",
+     "m": "I'm the **linker**. I fill the empty addresses in the file from the foundry with the real parts from the library.",
+     "d": "notr"
+    },
+    {
+     "k": "riza",
+     "m": "If I can't find one, I write **undefined reference** on the slip: \"You referred to this name, but its definition is nowhere to be found.\"",
+     "d": "notr"
+    },
+    {
+     "k": "deniz",
+     "m": "What's `ld`, then? What's `collect2`?",
+     "d": "dusunceli"
+    },
+    {
+     "k": "riza",
+     "m": "`collect2` is the foreman who calls me. `ld` is me. If you see `ld returned 1` at the bottom of a slip, that's my signature.",
+     "d": "sevinc"
+    }
+   ],
+   "kod": "$ gcc hello.c -o hello\nhello.c:10:5: warning: implicit declaration of function 'prinf'; did you mean 'printf'?\n/usr/bin/ld: /tmp/ccTRJDZT.o: in function `main':\nhello.c:(.text+0x37): undefined reference to `prinf'\ncollect2: error: ld returned 1 exit status",
+   "secim": null,
+   "bulmaca": null,
+   "sonraki": "b2-14"
+  },
+  {
+   "id": "b2-14",
+   "yer": "rihtim",
+   "baslik": "The docks · The yellow note",
+   "kitapRef": "1.3",
+   "satirlar": [
+    {
+     "k": "bayt",
+     "m": "And this yellow note? \"warning\", \"did you mean 'printf'?\"",
+     "d": "dusunceli",
+     "bit": "00011000"
+    },
+    {
+     "k": "deniz",
+     "m": "That's Dilek's pen. She noticed it upstairs: \"I don't know a function like this; did you mean `printf`?\" But she didn't stop it; she let it through.",
+     "d": "dusunceli"
+    },
+    {
+     "k": "riza",
+     "m": "She let it through, and I crashed into it. If someone had read the note, I'd never have had to bother.",
+     "d": "notr"
+    },
+    {
+     "k": "anlatici",
+     "m": "Deniz fixes it. Riza opens the `printf` and `puts` drawers and fits the parts into the `00 00 00 00` gaps. The crane lifts the crate."
+    },
+    {
+     "k": "riza",
+     "m": "There you go. An **executable**. Now it walks on its own.",
+     "d": "sevinc"
+    },
+    {
+     "k": "deniz",
+     "m": "So: linking is the last stage. My object file is joined with the libraries that hold ready-made functions like `printf`, and becomes an executable.",
+     "d": "sevinc"
+    }
+   ],
+   "kod": "#include <stdio.h>\n\n#define GREETING \"Hello, Machine!\\n\"\n\n/* Prints a greeting on the screen */\nint main(void)\n{\n    int age = 26;               // 4-byte box\n    printf(GREETING);\n    printf(\"%d\\n\", age);\n    return 0;                   // to the operating system: success\n}",
+   "secim": null,
+   "bulmaca": {
+    "tur": "eslestir",
+    "soru": "On Riza's table there are four traces and four stations. Match each trace with the station that left it.",
+    "ipucu": "Each station uses different words on its slips: file, grammar, address.",
+    "aciklama": "\"No such file\" comes from preprocessing, \"expected ;\" from compilation, \"undefined reference\" from linking. The object file (.o) is the product of assembly. If you know which stage it is, you know where to look for the mistake.",
+    "ciftler": [
+     [
+      "`fatal error: stdoi.h: No such file or directory`",
+      "Customs house · Kazim (preprocessing)"
+     ],
+     [
+      "`error: expected ',' or ';' before 'printf'`",
+      "Translation room · Dilek (compilation)"
+     ],
+     [
+      "0s and 1s cast from assembly: `hello.o`",
+      "The foundry (assembly)"
+     ],
+     [
+      "`undefined reference to 'prinf'`",
+      "The docks · Riza (linking)"
+     ]
+    ],
+    "basari": [
+     {
+      "k": "riza",
+      "m": "You read slips better than I do now.",
+      "d": "sevinc"
+     },
+     {
+      "k": "bayt",
+      "m": "A slip speaks the language of the station that wrote it.",
+      "d": "sevinc",
+      "bit": "11111111"
+     }
+    ],
+    "kitapRef": "1.3"
+   },
+   "sonraki": "b2-15"
+  },
+  {
+   "id": "b2-15",
+   "yer": "tercume",
+   "baslik": "Translation room · The watch log",
+   "kitapRef": "1.4",
+   "satirlar": [
+    {
+     "k": "anlatici",
+     "m": "On the back wall of the translation room, a huge corkboard: hundreds of yellow notes, most of them folded shut. A sign above it: **WATCH LOG**."
+    },
+    {
+     "k": "deniz",
+     "m": "Why didn't you stop me? You wrote the note, but you let the letter through.",
+     "d": "dusunceli"
+    },
+    {
+     "k": "dilek",
+     "m": "I write two kinds of slips. Red: an **error**. I can't produce the program; you can't go on until you fix it.",
+     "d": "notr"
+    },
+    {
+     "k": "dilek",
+     "m": "Yellow: a **warning**. I produce the program, but I tell you \"this is most likely wrong\".",
+     "d": "notr"
+    },
+    {
+     "k": "dilek",
+     "m": "C doesn't protect you; I do what you say. But take my warnings **as seriously as errors**. A lot of undefined behavior starts out as a warning.",
+     "d": "dusunceli"
+    },
+    {
+     "k": "deniz",
+     "m": "And the folded ones?",
+     "d": "dusunceli"
+    },
+    {
+     "k": "dilek",
+     "m": "I'm also this harbor's night watch. I write down every suspicious thing; but unless you ask, I don't read most of them out loud.",
+     "d": "notr"
+    },
+    {
+     "k": "bayt",
+     "m": "I told you at the lighthouse. You have to ask for the notes.",
+     "d": "sevinc",
+     "bit": "01010101"
+    },
+    {
+     "k": "dilek",
+     "m": "When you compile, add two flags: `-Wall -Wextra`. It's called \"all\", but on its own it isn't all of them; `-Wextra` adds more on top. Together they put most of the watch log on the table.",
+     "d": "notr"
+    }
+   ],
+   "kod": null,
+   "secim": null,
+   "bulmaca": null,
+   "sonraki": "b2-16"
+  },
+  {
+   "id": "b2-16",
+   "yer": "tercume",
+   "baslik": "Translation room · The Fog's first trace",
+   "kitapRef": "1.4",
+   "satirlar": [
+    {
+     "k": "anlatici",
+     "m": "From her pocket Deniz takes her old file from the lighthouse, the first version of `score.c`. `int score;` and right below it, `printf`."
+    },
+    {
+     "k": "deniz",
+     "m": "I compiled this last night without flags. You didn't say a word.",
+     "d": "dusunceli"
+    },
+    {
+     "k": "dilek",
+     "m": "Ask now.",
+     "d": "notr"
+    },
+    {
+     "k": "anlatici",
+     "m": "One of the folded notes on the board opens by itself. On it, the same sentence, in Dilek's handwriting. There's no telling how long it has been hanging there."
+    },
+    {
+     "k": "deniz",
+     "m": "\"'score' is used uninitialized.\" The Fog's first trace was a warning. It was there all along.",
+     "d": "gergin"
+    },
+    {
+     "k": "dilek",
+     "m": "I always write. Whether it gets read is up to you.",
+     "d": "dusunceli"
+    }
+   ],
+   "kod": "$ gcc -Wall -Wextra score.c -o score\nscore.c: In function 'main':\nscore.c:6:5: warning: 'score' is used uninitialized [-Wuninitialized]\n    6 |     printf(\"%d\\n\", score);\n      |     ^~~~~~~~~~~~~~~~~~~~~\nscore.c:5:9: note: 'score' was declared here\n    5 |     int score;\n      |         ^~~~~",
+   "secim": null,
+   "bulmaca": {
+    "tur": "coktan",
+    "soru": "Deniz compiles a file. The screen shows only a message starting with `warning:`, no `error:`. What has happened?",
+    "ipucu": "Does a yellow note stop the letter?",
+    "aciklama": "An error stops the program from being produced; a warning doesn't, but it tells you something is most likely wrong. In C, a lot of UB starts as a warning; that's why warnings are taken as seriously as errors.",
+    "secenekler": [
+     "The program wasn't produced; you can't go on without fixing the warning",
+     "The program was produced; but the compiler is saying \"this is most likely wrong\", and you should take it seriously",
+     "The program was produced and will definitely run correctly; warnings are decoration",
+     "With `-Wall`, warnings also stop the program from being produced"
+    ],
+    "dogru": 1,
+    "yanlisTepki": {
+     "0": [
+      {
+       "k": "dilek",
+       "m": "What stops it is my red pen, an error. A yellow note lets the letter through.",
+       "d": "notr"
+      }
+     ],
+     "2": [
+      {
+       "k": "dilek",
+       "m": "The program was produced, yes. But your `score` file was produced too, and it was heading into the Fog. A warning isn't decoration.",
+       "d": "dusunceli"
+      }
+     ],
+     "3": [
+      {
+       "k": "dilek",
+       "m": "`-Wall -Wextra` makes me read the notes out; it doesn't stop the letter. Warnings stay warnings.",
+       "d": "notr"
+      }
+     ]
+    },
+    "basari": [
+     {
+      "k": "deniz",
+      "m": "So: an error stops the program; a warning doesn't, but it says \"most likely wrong\". I turn warnings on with `-Wall -Wextra` and take all of them seriously.",
+      "d": "sevinc"
+     }
+    ],
+    "kitapRef": "1.4"
+   },
+   "sonraki": "b2-17"
+  },
+  {
+   "id": "b2-17",
+   "yer": "islemci",
+   "baslik": "Clock · The letter walks",
+   "kitapRef": "1.3",
+   "satirlar": [
+    {
+     "k": "anlatici",
+     "m": "Night. The crane carries the crate toward a giant tower reaching for the sky: **CLOCK**."
+    },
+    {
+     "k": "saat",
+     "m": "Clock doesn't speak. As they get closer, a hum can be heard: steps so fast they've merged into a single note. Lights on his surface blink row by row, like a wave."
+    },
+    {
+     "k": "bayt",
+     "m": "The processor. Takes billions of steps per second. It carries out the bytes cast in the foundry, one by one.",
+     "d": "notr",
+     "bit": "00111100"
+    },
+    {
+     "k": "deniz",
+     "m": "Can we meet him?",
+     "d": "dusunceli"
+    },
+    {
+     "k": "bayt",
+     "m": "He doesn't talk. He only takes orders. But he sends his regards.",
+     "d": "sevinc",
+     "bit": "00111100"
+    },
+    {
+     "k": "anlatici",
+     "m": "At the foot of the tower, a tall arched gate. Beside it, in shadow, a figure in a long coat. The crate is taken in."
+    },
+    {
+     "k": "saat",
+     "m": "Clock's lights hold steady for a moment. Two lines appear on the screen: `Hello, Machine!` and `26`."
+    },
+    {
+     "k": "kapi",
+     "m": "Status code: zero. Received.",
+     "d": "notr"
+    },
+    {
+     "k": "deniz",
+     "m": "Zero… `return 0`. The thing I wrote at the end of the letter.",
+     "d": "saskin"
+    },
+    {
+     "k": "bayt",
+     "m": "Success. The operating system opened your program, closed it, and received the result.",
+     "d": "sevinc",
+     "bit": "11111111"
+    }
+   ],
+   "kod": "$ ./hello\nHello, Machine!\n26\n$ echo $?\n0",
+   "secim": null,
+   "bulmaca": null,
+   "sonraki": "b2-18"
+  },
+  {
+   "id": "b2-18",
+   "yer": "deniz-oda",
+   "baslik": "Cut · Deniz's room",
+   "kitapRef": "1.3",
+   "satirlar": [
+    {
+     "k": "anlatici",
+     "m": "The empty room. On the screen, two lines in the terminal: `Hello, Machine!` and `26`."
+    },
+    {
+     "k": "anlatici",
+     "m": "Footsteps approach down the hallway. The door opens a crack; a strip of light falls inside."
+    },
+    {
+     "k": "anlatici",
+     "m": "Nobody can be seen. The door slowly closes."
+    },
+    {
+     "k": "anlatici",
+     "m": "In the corner of the screen, eight small lamps light up for a moment: `00011010`."
+    }
+   ],
+   "kod": null,
+   "secim": null,
+   "bulmaca": null,
+   "sonraki": "b2-19"
+  },
+  {
+   "id": "b2-19",
+   "yer": "liman",
+   "baslik": "The harbor · Night, late",
+   "kitapRef": "1.3",
+   "satirlar": [
+    {
+     "k": "anlatici",
+     "m": "Deniz sits at the foot of the mailbox. She sticks the three slips side by side in her notebook and writes the station's name under each one. She doesn't put a **?** in the margin."
+    },
+    {
+     "k": "deniz",
+     "m": "Do you think my folks saw it?",
+     "d": "dusunceli"
+    },
+    {
+     "k": "bayt",
+     "m": "A light came on. A door opened. I think someone looked.",
+     "d": "sevinc",
+     "bit": "00011010"
+    },
+    {
+     "k": "anlatici",
+     "m": "Voices from the direction of the gate: two people at once saying \"I'm main.\" Then a third voice, polite and resonant: \"No. I'm Main.\" Somehow you can hear that \"M\" as a capital letter."
+    },
+    {
+     "k": "deniz",
+     "m": "There's a problem at the gate.",
+     "d": "gergin"
+    },
+    {
+     "k": "bayt",
+     "m": "There's always a problem at the gate.",
+     "d": "dusunceli",
+     "bit": "10000001"
+    }
+   ],
+   "kod": null,
+   "secim": null,
+   "bulmaca": {
+    "tur": "sirala",
+    "soru": "Before you go, write the letter's journey in your notebook, from start to finish. Put the stages in order.",
+    "ipucu": "Each station takes the output of the one before it: the `#` lines first, the libraries last.",
+    "aciklama": "Source code → preprocessing → compilation → assembly → linking → executable. Each station works on the output of the one before it; that's why the first mistake stops the letter right there, and the later stations never see it.",
+    "ogeler": [
+     "Source code (hello.c)",
+     "Preprocessing (customs house)",
+     "Compilation (translation room)",
+     "Assembly (foundry, .o)",
+     "Linking (docks, libraries)",
+     "Executable (./hello)"
+    ],
+    "basari": [
+     {
+      "k": "deniz",
+      "m": "It came back three times, because each time it only got as far as the next station.",
+      "d": "dusunceli"
+     },
+     {
+      "k": "bayt",
+      "m": "And on the fourth, it made it home.",
+      "d": "sevinc",
+      "bit": "11111111"
+     }
+    ],
+    "kitapRef": "1.3"
+   },
+   "sonraki": null
+  }
+ ],
+ "akilda": [
+  "C is a compiled language: source code → preprocessing → compilation → assembly → linking → executable.",
+  "`#` lines are handled before the compiler, by the preprocessor: `#include` copies a file in, `#define` replaces a name with its value, comments are removed.",
+  "An error message tells you its stage: \"No such file\" comes from preprocessing, \"expected ;\" from compilation, \"undefined reference\" from linking.",
+  "An error stops the program from being produced; a warning doesn't, but it says \"this is most likely wrong\".",
+  "Always turn warnings on (`-Wall -Wextra`) and take them as seriously as errors: a lot of UB first shows up as a warning."
+ ],
+ "fragman": "At the Main Gate, two people make the same claim: \"The program starts with me.\" A third has written his name with a capital letter. Is the card in the Gatekeeper's hand a 0 or a 1? Episode 3 · The Stranger at the Gate."
+}

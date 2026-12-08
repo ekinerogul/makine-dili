@@ -1,0 +1,980 @@
+{
+  "no": 5,
+  "ad": "Same Bits, Different Eyes",
+  "kitap": [
+    "4",
+    "4.1",
+    "4.2",
+    "4.3",
+    "4.4"
+  ],
+  "ozet": "In the Type Bazaar, the same four bytes turn into two different numbers in two shops; a counter wraps around to zero and a balance falls into the Fog. Deniz discovers how a type looks at bits.",
+  "baslangic": "b5-01",
+  "sahneler": [
+    {
+      "id": "b5-01",
+      "yer": "carsi",
+      "baslik": "Cold open · The Type Bazaar at sunset",
+      "kitapRef": "4",
+      "satirlar": [
+        {
+          "k": "anlatici",
+          "m": "At the end of Memory Street, awnings are stretched over the numbered boxes. The Type Bazaar: a sign on every shop door, a pair of glasses on every counter."
+        },
+        {
+          "k": "anlatici",
+          "m": "In the square, a crate four boxes wide, with 32 lamps on top. On the left, the INT shop's board reads `1078530011`; on the right, the FLOAT shop's board reads `3.14159274…`."
+        },
+        {
+          "k": "deniz",
+          "m": "Wait a minute. They're both looking at the same crate. How are they reading two different numbers?",
+          "d": "saskin"
+        },
+        {
+          "k": "bayt",
+          "m": "Welcome to the Type Bazaar. The fight here is always the same: same bits, different glasses.",
+          "d": "sevinc",
+          "bit": "10101010"
+        },
+        {
+          "k": "deniz",
+          "m": "Thirty-two lamps. Four bytes. Four houses on Memory Street, the space an `int` takes.",
+          "d": "dusunceli"
+        },
+        {
+          "k": "bayt",
+          "m": "Or a `float`. That's four bytes too.",
+          "d": "notr",
+          "bit": "00000100"
+        }
+      ],
+      "kod": "01000000 01001001 00001111 11011011",
+      "secim": null,
+      "bulmaca": null,
+      "sonraki": "b5-02"
+    },
+    {
+      "id": "b5-02",
+      "yer": "carsi",
+      "baslik": "Cold open · Two missing notices",
+      "kitapRef": "4",
+      "satirlar": [
+        {
+          "k": "anlatici",
+          "m": "A bell rings. Two notices are pasted onto the wall."
+        },
+        {
+          "k": "anlatici",
+          "m": "Notice 1: The odometer shop's counter went from 999999 to 000000 overnight."
+        },
+        {
+          "k": "anlatici",
+          "m": "Notice 2: At the bank shop, a balance disappeared after a deposit. Last seen: beyond the Shore Lighthouse."
+        },
+        {
+          "k": "deniz",
+          "m": "Beyond the Shore Lighthouse... It's back.",
+          "d": "gergin"
+        },
+        {
+          "k": "bayt",
+          "m": "It's back. The Fog.",
+          "d": "gergin",
+          "bit": "00011000"
+        }
+      ],
+      "kod": null,
+      "secim": null,
+      "bulmaca": null,
+      "sonraki": "b5-03"
+    },
+    {
+      "id": "b5-03",
+      "yer": "arsiv",
+      "baslik": "Archive · Machines were not the same size",
+      "kitapRef": "4.1",
+      "satirlar": [
+        {
+          "k": "arsivci",
+          "m": "At the end of the 1960s, at Bell Labs, the first version of UNIX ran on a PDP-7. That machine's memory word was 18 bits."
+        },
+        {
+          "k": "arsivci",
+          "m": "Then came the PDP-11: a 16-bit machine whose memory was addressed in 8-bit bytes. C matured on this machine; in the first C compilers, `int` was 16 bits."
+        },
+        {
+          "k": "arsivci",
+          "m": "C was soon carried to other machines. Each machine had its own natural size."
+        },
+        {
+          "k": "deniz",
+          "m": "So the same `int` could be 2 bytes on one machine and 4 bytes on another.",
+          "d": "dusunceli"
+        }
+      ],
+      "kod": null,
+      "secim": null,
+      "bulmaca": null,
+      "sonraki": "b5-04"
+    },
+    {
+      "id": "b5-04",
+      "yer": "arsiv",
+      "baslik": "Archive · \"At least\" and \"exactly\"",
+      "kitapRef": "4.4",
+      "satirlar": [
+        {
+          "k": "arsivci",
+          "m": "In 1989 the ANSI C standard was published. It did not set the exact size of the types, but their **minimum** size: `int` at least 16 bits, `long` at least 32 bits. `<limits.h>`, for the limits, was also part of the standard."
+        },
+        {
+          "k": "arsivci",
+          "m": "In 1999 came C99. For jobs that need \"exactly 32 bits\", it added `<stdint.h>` and exact-size types such as `int32_t`; `long long` also officially entered the language."
+        },
+        {
+          "k": "deniz",
+          "m": "The standard says \"at least\" because machines were not the same size.",
+          "d": "dusunceli"
+        },
+        {
+          "k": "bayt",
+          "m": "You can't tell every machine \"this is my size.\" You say \"don't go smaller than this,\" and the machine picks the rest.",
+          "d": "notr",
+          "bit": "00001111"
+        }
+      ],
+      "kod": null,
+      "secim": null,
+      "bulmaca": null,
+      "sonraki": "b5-05"
+    },
+    {
+      "id": "b5-05",
+      "yer": "carsi",
+      "baslik": "Act 1 · The optician's shop",
+      "kitapRef": "4",
+      "satirlar": [
+        {
+          "k": "anlatici",
+          "m": "Hundreds of pairs of glasses on the walls, with type names on their arms: `char`, `short`, `int`, `long`, `float`, `double`. On the counter, the four bytes from the crate."
+        },
+        {
+          "k": "anlatici",
+          "m": "Deniz puts on the `int` glasses: `1078530011`. Takes them off, puts on the `float` glasses: `3.14159274…`"
+        },
+        {
+          "k": "deniz",
+          "m": "The bits didn't move. The only thing that changed is my glasses.",
+          "d": "saskin"
+        },
+        {
+          "k": "bayt",
+          "m": "A type has two jobs: how many bytes the box will take up, and how the 0s and 1s inside will be read.",
+          "d": "notr",
+          "bit": "00000010"
+        },
+        {
+          "k": "bayt",
+          "m": "The `float` glasses split the bits into three groups: sign, exponent and fraction. You'll see that map next episode, in the floating point's shop.",
+          "d": "dusunceli",
+          "bit": "11100000"
+        },
+        {
+          "k": "deniz",
+          "m": "Then the fight over the crate is pointless. Each one is right according to their own glasses.",
+          "d": "sevinc"
+        },
+        {
+          "k": "deniz",
+          "m": "So: the type decides how many bytes the box takes up and how the bits are interpreted. The same 4 bytes are an integer as an `int`, and an entirely different decimal number as a `float`.",
+          "d": "dusunceli"
+        }
+      ],
+      "kod": "bits:              01000000 01001001 00001111 11011011\nthrough int:       1078530011\nthrough float:     3.14159274...  (very close to π)",
+      "secim": null,
+      "bulmaca": {
+        "tur": "coktan",
+        "soru": "Why did the two shops read two different values from the same four bytes?",
+        "secenekler": [
+          "Some bits changed while the crate was being moved.",
+          "The bits are the same; the type decides how those bits are interpreted.",
+          "The `float` shop miscounted the bits.",
+          "Because `int` is 4 bytes and `float` is 8 bytes."
+        ],
+        "dogru": 1,
+        "yanlisTepki": {
+          "0": [
+            {
+              "k": "bayt",
+              "m": "We checked the lamps one by one; none of them changed. What changed was the glasses looking at them.",
+              "d": "notr",
+              "bit": "00000001"
+            }
+          ],
+          "2": [
+            {
+              "k": "bayt",
+              "m": "They both counted the same 32 lamps. The difference isn't in the counting; it's in the reading rule.",
+              "d": "notr",
+              "bit": "00000001"
+            }
+          ],
+          "3": [
+            {
+              "k": "bayt",
+              "m": "`float` is typically 4 bytes too. The 8-byte one is `double`. The boxes are the same size.",
+              "d": "notr",
+              "bit": "00000100"
+            }
+          ]
+        },
+        "ipucu": "None of the lamps changed; so what did?",
+        "aciklama": "A type decides two things: how many bytes the box takes up and how the bits inside are interpreted. `int` and `float` are typically 4 bytes; the same 32 bits read by the `int` rule give 1078530011, and by the `float` rule 3.14159274.",
+        "basari": [
+          {
+            "k": "deniz",
+            "m": "Same bits, different glasses. The fight is over.",
+            "d": "sevinc"
+          },
+          {
+            "k": "bayt",
+            "m": "That's the bazaar's first lesson.",
+            "d": "sevinc",
+            "bit": "11111111"
+          }
+        ],
+        "kitapRef": "4"
+      },
+      "sonraki": "b5-06"
+    },
+    {
+      "id": "b5-06",
+      "yer": "carsi",
+      "baslik": "Act 1 · The row of sizes",
+      "kitapRef": "4.1",
+      "satirlar": [
+        {
+          "k": "anlatici",
+          "m": "The main street. The shops are lined up by size: `char` 1 room, `short` 2 rooms, `int` 4 rooms, `long long` 8 rooms. Instead of a room count, the `long` shop's sign has two plates."
+        },
+        {
+          "k": "anlatici",
+          "m": "One plate reads WINDOWS: 4 ROOMS, the other LINUX / macOS: 8 ROOMS."
+        },
+        {
+          "k": "deniz",
+          "m": "Does this shop grow and shrink depending on which city it opens in?",
+          "d": "saskin"
+        },
+        {
+          "k": "bayt",
+          "m": "Exactly. On 64-bit Linux and macOS, `long` is 8 bytes; on 64-bit Windows, 4 bytes. The standard allows both; its only condition is at least 32 bits.",
+          "d": "notr",
+          "bit": "00001000"
+        },
+        {
+          "k": "bayt",
+          "m": "I measured it on this bazaar's machine. We get on the `sizeof` scale next episode; for now, we answer \"how many bytes?\" with this, not from memory.",
+          "d": "notr",
+          "bit": "00000100"
+        }
+      ],
+      "kod": "#include <stdio.h>\n\nint main(void)\n{\n    printf(\"%zu\\n\", sizeof(char));\n    printf(\"%zu\\n\", sizeof(short));\n    printf(\"%zu\\n\", sizeof(int));\n    printf(\"%zu\\n\", sizeof(long));\n    printf(\"%zu\\n\", sizeof(long long));\n    return 0;\n}\n\n$ ./sizes      (64-bit Linux, gcc 13)\n1\n2\n4\n8\n8",
+      "secim": {
+        "soru": "What does Deniz ask?",
+        "secenekler": [
+          {
+            "m": "Why doesn't the standard give exact sizes?",
+            "tepki": [
+              {
+                "k": "bayt",
+                "m": "Remember the archive: C was carried to 16-bit, 18-bit and 32-bit machines. The standard only draws the floor: `char` at least 8, `short` and `int` at least 16, `long` at least 32, `long long` at least 64 bits.",
+                "d": "dusunceli",
+                "bit": "00010000"
+              }
+            ]
+          },
+          {
+            "m": "What if I put 3 billion in a `long`?",
+            "tepki": [
+              {
+                "k": "bayt",
+                "m": "On your Mac it's 8 bytes, so it fits. But if someone compiles the same code on Windows, `long` is 4 bytes and the box overflows. That's why the advice is: use it with care.",
+                "d": "gergin",
+                "bit": "00000100"
+              }
+            ]
+          }
+        ]
+      },
+      "bulmaca": null,
+      "sonraki": "b5-07"
+    },
+    {
+      "id": "b5-07",
+      "yer": "carsi",
+      "baslik": "Act 1 · Typical values",
+      "kitapRef": "4.1",
+      "satirlar": [
+        {
+          "k": "anlatici",
+          "m": "Deniz copies the table of typical sizes into a notebook and puts a question mark on the `long` row."
+        },
+        {
+          "k": "deniz",
+          "m": "So the \"typical\" values in the table are the values of today's 64-bit computers.",
+          "d": "dusunceli"
+        },
+        {
+          "k": "bayt",
+          "m": "Yes. The default choice for an integer is `int`: 4 bytes, about ±2.1 billion.",
+          "d": "notr",
+          "bit": "00000100"
+        },
+        {
+          "k": "bayt",
+          "m": "`short` is 2 bytes and rarely needed. `long long` is 8 bytes, for very large numbers.",
+          "d": "notr",
+          "bit": "00001000"
+        },
+        {
+          "k": "deniz",
+          "m": "So: the C standard sets the minimum size of the types, not their exact size. The size of `long` depends on the system.",
+          "d": "dusunceli"
+        }
+      ],
+      "kod": null,
+      "secim": null,
+      "bulmaca": {
+        "tur": "eslestir",
+        "soru": "Match the shops with their sizes on a typical 64-bit system.",
+        "ciftler": [
+          [
+            "`char`",
+            "1 byte"
+          ],
+          [
+            "`short`",
+            "2 bytes"
+          ],
+          [
+            "`int`",
+            "4 bytes"
+          ],
+          [
+            "`long long`",
+            "8 bytes"
+          ],
+          [
+            "`long`",
+            "depends on the system: 4 on Windows, 8 on Linux/macOS"
+          ]
+        ],
+        "ipucu": "One shop doesn't have a single number.",
+        "aciklama": "The table of typical sizes gives the values of a typical 64-bit system. The standard sets only the minimum size; that's why `long` is 4 bytes on Windows and 8 on Linux/macOS. Measuring with `sizeof` instead of memorizing sizes makes code portable.",
+        "basari": [
+          {
+            "k": "bayt",
+            "m": "Now you have the bazaar's map.",
+            "d": "sevinc",
+            "bit": "11110000"
+          }
+        ],
+        "kitapRef": "4.1"
+      },
+      "sonraki": "b5-08"
+    },
+    {
+      "id": "b5-08",
+      "yer": "carsi",
+      "baslik": "Act 2 · The odometer shop",
+      "kitapRef": "4.2",
+      "satirlar": [
+        {
+          "k": "anlatici",
+          "m": "The shop from the first notice. The dashboard of an old car, with a six-digit counter in the middle: `000000`. On the wall: UNSIGNED · NO NEGATIVE NUMBERS."
+        },
+        {
+          "k": "deniz",
+          "m": "Last night it was 999999. It went one more kilometer, and now it's 000000. Is this a bug?",
+          "d": "saskin"
+        },
+        {
+          "k": "bayt",
+          "m": "No, it's the shop's rule. Unsigned types hold only 0 and positive numbers; the room that would go to negatives is added to the positive side. A 4-byte `unsigned int` holds from 0 to about 4.29 billion.",
+          "d": "notr",
+          "bit": "00000000"
+        },
+        {
+          "k": "deniz",
+          "m": "And if I subtract 1 from 0?",
+          "d": "dusunceli"
+        },
+        {
+          "k": "bayt",
+          "m": "There's no room called −1. The counter wraps backward, to the largest value.",
+          "d": "notr",
+          "bit": "11111111"
+        },
+        {
+          "k": "bayt",
+          "m": "Think of me as an `unsigned char`: eight lamps, 256 states, 0 to 255. Light me up to my largest value.",
+          "d": "sevinc",
+          "bit": "00000000"
+        }
+      ],
+      "kod": null,
+      "secim": null,
+      "bulmaca": {
+        "tur": "bit",
+        "soru": "Bring Byte's lamps to the largest value an `unsigned char` can hold: 255.",
+        "baslangic": "00000000",
+        "hedef": "11111111",
+        "ipucu": "There are 256 states, and counting starts at 0.",
+        "aciklama": "With all eight bits lit, the value is 128+64+32+16+8+4+2+1 = 255. A byte holds 2⁸ = 256 different values; read as unsigned, they are 0–255.",
+        "basari": [
+          {
+            "k": "anlatici",
+            "m": "Byte's eight lamps glow. Deniz touches him once more: +1. All eight lamps go dark at the same moment."
+          },
+          {
+            "k": "bayt",
+            "m": "There it is. The odometer. I don't have a ninth lamp.",
+            "d": "saskin",
+            "bit": "00000000"
+          }
+        ],
+        "kitapRef": "4.2"
+      },
+      "sonraki": "b5-09"
+    },
+    {
+      "id": "b5-09",
+      "yer": "carsi",
+      "baslik": "Act 2 · Wrap-around is defined",
+      "kitapRef": "4.3",
+      "satirlar": [
+        {
+          "k": "bayt",
+          "m": "Let's have a program do the same thing. `uint8_t` is an unsigned type of exactly 8 bits; you'll see its shop shortly.",
+          "d": "notr",
+          "bit": "11111111"
+        },
+        {
+          "k": "deniz",
+          "m": "Does it come out the same every time?",
+          "d": "dusunceli"
+        },
+        {
+          "k": "bayt",
+          "m": "Every time, on every machine. With unsigned types, overflow is **defined**: the result wraps around. This shop never goes near the Fog.",
+          "d": "sevinc",
+          "bit": "00000000"
+        },
+        {
+          "k": "deniz",
+          "m": "So: an unsigned number can't go below 0; subtract 1 from 0 and it wraps around to the largest value. The counter didn't go missing; it followed the rule.",
+          "d": "sevinc"
+        }
+      ],
+      "kod": "#include <stdio.h>\n#include <stdint.h>\n\nint main(void)\n{\n    uint8_t counter = 255;\n    counter = counter + 1;\n    printf(\"%d\\n\", counter);\n    return 0;\n}\n\n$ ./counter\n0",
+      "secim": null,
+      "bulmaca": {
+        "tur": "cikti",
+        "soru": "What do these lines print?",
+        "kod": "unsigned char empty = 0;\nempty = empty - 1;\nprintf(\"%d\\n\", empty);",
+        "secenekler": [
+          "-1",
+          "0",
+          "255",
+          "Undefined behavior"
+        ],
+        "dogru": 2,
+        "yanlisTepki": {
+          "0": [
+            {
+              "k": "bayt",
+              "m": "In math, 0 − 1 = −1. But an `unsigned char` has no room for −1.",
+              "d": "notr",
+              "bit": "00000001"
+            }
+          ],
+          "1": [
+            {
+              "k": "bayt",
+              "m": "The counter doesn't stop; it wraps backward.",
+              "d": "notr",
+              "bit": "00000001"
+            }
+          ],
+          "3": [
+            {
+              "k": "bayt",
+              "m": "That would be true for signed overflow. With unsigned types, overflow is defined: it wraps around.",
+              "d": "notr",
+              "bit": "00000001"
+            }
+          ]
+        },
+        "ipucu": "Turn the odometer backward.",
+        "aciklama": "An `unsigned char` holds only 0–255. Subtract 1 from 0 and the result wraps around to the largest value, 255. With unsigned types this behavior is defined; it gives the same result every time.",
+        "basari": [
+          {
+            "k": "deniz",
+            "m": "255. The first half of the case is closed.",
+            "d": "sevinc"
+          },
+          {
+            "k": "bayt",
+            "m": "The odometer shop can sleep soundly.",
+            "d": "sevinc",
+            "bit": "11111111"
+          }
+        ],
+        "kitapRef": "4.2"
+      },
+      "sonraki": "b5-10"
+    },
+    {
+      "id": "b5-10",
+      "yer": "carsi",
+      "baslik": "Act 2 · The two-faced inn",
+      "kitapRef": "4.2",
+      "satirlar": [
+        {
+          "k": "anlatici",
+          "m": "A stone inn. The door at the entrance says SIGNED on the front and UNSIGNED on the back. It keeps turning in the wind."
+        },
+        {
+          "k": "deniz",
+          "m": "Why does the `char` shop keep turning its door like someone who can't make up their mind?",
+          "d": "saskin"
+        },
+        {
+          "k": "bayt",
+          "m": "The standard didn't give it a fixed face. `int`, `short` and `long` are signed by default; whether `char` is signed or unsigned depends on the system.",
+          "d": "notr",
+          "bit": "11001000"
+        },
+        {
+          "k": "deniz",
+          "m": "The same 200. −56 on one machine, 200 on the other. And not even `-Wall -Wextra` said anything.",
+          "d": "gergin"
+        },
+        {
+          "k": "bayt",
+          "m": "On x86-64 machines and on Apple's Macs, `char` is usually signed; on Linux machines with ARM processors, usually unsigned. Your code doesn't know which one it will run on.",
+          "d": "dusunceli",
+          "bit": "11001000"
+        },
+        {
+          "k": "deniz",
+          "m": "If I'm working with raw bytes, like a byte read from a file or the color of a pixel...",
+          "d": "dusunceli"
+        },
+        {
+          "k": "bayt",
+          "m": "...you fix the door yourself: you write `unsigned char` explicitly. 0–255 stays the same everywhere.",
+          "d": "sevinc",
+          "bit": "11001000"
+        }
+      ],
+      "kod": "#include <stdio.h>\n\nint main(void)\n{\n    char c = 200;\n    unsigned char u = 200;\n    printf(\"%d\\n\", c);\n    printf(\"%d\\n\", u);\n    return 0;\n}\n\n$ gcc -std=c17 -Wall -Wextra inn.c -o inn && ./inn\n-56\n200\n$ gcc -std=c17 -Wall -Wextra -funsigned-char inn.c -o inn && ./inn\n200\n200",
+      "secim": null,
+      "bulmaca": null,
+      "sonraki": "b5-11"
+    },
+    {
+      "id": "b5-11",
+      "yer": "carsi",
+      "baslik": "Act 3 · The bank shop",
+      "kitapRef": "4.3",
+      "satirlar": [
+        {
+          "k": "anlatici",
+          "m": "A marble counter, and behind it a safe four boxes wide: `int` · SIGNED. The balance behind the glass: `2147483647`. The safe has no back wall; it opens straight onto the Fog."
+        },
+        {
+          "k": "bayt",
+          "m": "`INT_MAX`. The largest number a 4-byte `int` can hold.",
+          "d": "gergin",
+          "bit": "01111111"
+        },
+        {
+          "k": "anlatici",
+          "m": "A slip goes into the safe: \"Deposit: 1.\" The digits tremble, then the Fog fills the safe."
+        },
+        {
+          "k": "anlatici",
+          "m": "Dilek comes in through the door, the Harbor's master translator, a thick ledger in her hand."
+        },
+        {
+          "k": "dilek",
+          "m": "Did you call me, or did the Fog?"
+        },
+        {
+          "k": "deniz",
+          "m": "Dilek, you're the compiler. In the odometer shop the number wrapped around. Here it goes to the smallest number, negative, doesn't it?",
+          "d": "dusunceli"
+        },
+        {
+          "k": "dilek",
+          "m": "Don't think \"it goes negative.\" Overflow in a signed type is undefined behavior: the standard doesn't say what happens. And I say, \"The author follows the rules; the overflow will never happen,\" and arrange the code accordingly.",
+          "d": "notr"
+        }
+      ],
+      "kod": null,
+      "secim": null,
+      "bulmaca": null,
+      "sonraki": "b5-12"
+    },
+    {
+      "id": "b5-12",
+      "yer": "sis",
+      "baslik": "Act 3 · Same calculation, two answers",
+      "kitapRef": "4.3",
+      "satirlar": [
+        {
+          "k": "anlatici",
+          "m": "Dilek tears a page from the ledger and pastes it into the terminal. `>` is a comparison that comes later in the course: 1 if true, 0 if not."
+        },
+        {
+          "k": "deniz",
+          "m": "The second line says `y` is not greater than `x`: 0. The third line says `x + 1` is greater than `x`: 1. The same calculation, in the same program, two answers.",
+          "d": "saskin"
+        },
+        {
+          "k": "bayt",
+          "m": "My lamps are all mixed up.",
+          "d": "gergin",
+          "bit": "01101001"
+        },
+        {
+          "k": "dilek",
+          "m": "On the third line I didn't calculate anything. I said, \"Add 1 and it gets bigger; overflow doesn't happen; so it's always 1,\" and wrote 1 there."
+        },
+        {
+          "k": "deniz",
+          "m": "So if I see −2147483648 and think \"it wrapped around,\" I've seen what this machine did this time. Not the rule.",
+          "d": "dusunceli"
+        },
+        {
+          "k": "dilek",
+          "m": "There is no rule. That's why it's the Fog."
+        }
+      ],
+      "kod": "#include <stdio.h>\n#include <limits.h>\n\nint main(void)\n{\n    int x = INT_MAX;\n    int y = x + 1;\n    printf(\"%d\\n\", y);\n    printf(\"%d\\n\", y > x);\n    printf(\"%d\\n\", x + 1 > x);\n    return 0;\n}\n\n$ ./bank        (-O0 and -O2, same result)\n-2147483648\n0\n1",
+      "secim": null,
+      "bulmaca": {
+        "tur": "cikti",
+        "soru": "What do these lines print?",
+        "kod": "int x = INT_MAX;\nx = x + 1;\nprintf(\"%d\\n\", x);",
+        "secenekler": [
+          "-2147483648",
+          "0",
+          "2147483648",
+          "Undefined behavior: can't be predicted"
+        ],
+        "dogru": 3,
+        "yanlisTepki": {
+          "0": [
+            {
+              "k": "dilek",
+              "m": "It looked like that once, on this machine. But it isn't a rule; there's no guarantee on the next compile or on another machine."
+            }
+          ],
+          "1": [
+            {
+              "k": "bayt",
+              "m": "The odometer shop's logic was for unsigned types. Here there's no rule at all.",
+              "d": "notr",
+              "bit": "00000001"
+            }
+          ],
+          "2": [
+            {
+              "k": "bayt",
+              "m": "2147483648 doesn't fit in an `int`; it's one more than `INT_MAX`.",
+              "d": "notr",
+              "bit": "00000001"
+            }
+          ]
+        },
+        "ipucu": "Signed or unsigned?",
+        "aciklama": "`int` is a signed type, and signed overflow is UB. The standard doesn't say what the result will be; the compiler may assume the overflow never happens and change the code. That's why the correct answer isn't a number but \"undefined behavior\".",
+        "basari": [
+          {
+            "k": "deniz",
+            "m": "The missing balance didn't disappear. It walked into a place where it could never exist.",
+            "d": "dusunceli"
+          },
+          {
+            "k": "dilek",
+            "m": "You've seen the edge of the map."
+          }
+        ],
+        "kitapRef": "4.3"
+      },
+      "sonraki": "b5-13"
+    },
+    {
+      "id": "b5-13",
+      "yer": "carsi",
+      "baslik": "Act 3 · The Fog detector",
+      "kitapRef": "4.3",
+      "satirlar": [
+        {
+          "k": "bayt",
+          "m": "I have a detector: `-fsanitize=undefined`. It watches the program while it runs and catches the moment it steps into undefined behavior. A later topic, in the toolbox.",
+          "d": "notr",
+          "bit": "10000001"
+        },
+        {
+          "k": "deniz",
+          "m": "\"2147483647 + 1 cannot be represented in type `int`.\" The Fog's footprint.",
+          "d": "dusunceli"
+        },
+        {
+          "k": "dilek",
+          "m": "If you write it with constants, I'll warn you too: for `int z = INT_MAX + 1;` I leave a `-Woverflow` note. Don't be fooled by the number in the note; that's what I do with this constant on this machine."
+        },
+        {
+          "k": "dilek",
+          "m": "Take warnings as seriously as errors. A lot of UB starts out as a warning."
+        },
+        {
+          "k": "deniz",
+          "m": "So: signed overflow is UB; the compiler assumes the overflow will never happen. Unsigned overflow, on the other hand, is defined: it wraps around.",
+          "d": "dusunceli"
+        }
+      ],
+      "kod": "$ gcc -std=c17 -Wall -Wextra -fsanitize=undefined of2.c -o of2 && ./of2\nof2.c:7:9: runtime error: signed integer overflow: 2147483647 + 1 cannot be represented in type 'int'\n-2147483648\n0\n1",
+      "secim": null,
+      "bulmaca": null,
+      "sonraki": "b5-14"
+    },
+    {
+      "id": "b5-14",
+      "yer": "carsi",
+      "baslik": "Act 3 · Kazim's parcel of limits",
+      "kitapRef": "4.3",
+      "satirlar": [
+        {
+          "k": "anlatici",
+          "m": "Next to the bank shop, a customs booth. Kazim has opened a branch here, away from the Harbor."
+        },
+        {
+          "k": "kazim",
+          "m": "A matter of limits? Limits are my department. Here you are, the `<limits.h>` parcel."
+        },
+        {
+          "k": "anlatici",
+          "m": "Kazim opens the parcel and pours the cards onto the counter exactly as they are: `INT_MAX` 2147483647, `INT_MIN` -2147483648, `UCHAR_MAX` 255."
+        },
+        {
+          "k": "kazim",
+          "m": "You write `#include <limits.h>`, and I copy these cards into your code. You don't write numbers from memory; whatever limit the machine has, the card tells you."
+        },
+        {
+          "k": "deniz",
+          "m": "So what should have been done to save the balance?",
+          "d": "dusunceli"
+        },
+        {
+          "k": "bayt",
+          "m": "There are two ways. If the result might not fit, choose a bigger type: the `long long` safe has eight rooms. Or check **before** the operation.",
+          "d": "notr",
+          "bit": "00001000"
+        }
+      ],
+      "kod": null,
+      "secim": {
+        "soru": "What does Deniz ask?",
+        "secenekler": [
+          {
+            "m": "Why check before, and not after?",
+            "tepki": [
+              {
+                "k": "bayt",
+                "m": "Looking after the overflow is no use. By then you're already in the Fog, and the compiler may delete your check as \"can't happen\".",
+                "d": "gergin",
+                "bit": "00011000"
+              }
+            ]
+          },
+          {
+            "m": "What if I write 2147483647 myself instead of using the card?",
+            "tepki": [
+              {
+                "k": "kazim",
+                "m": "On this machine it would be right. But on a machine where `int` is 2 bytes, it would be wrong. The card brings the right number for the machine."
+              }
+            ]
+          }
+        ]
+      },
+      "bulmaca": null,
+      "sonraki": "b5-15"
+    },
+    {
+      "id": "b5-15",
+      "yer": "carsi",
+      "baslik": "Act 3 · Measure first, then add",
+      "kitapRef": "4.3",
+      "satirlar": [
+        {
+          "k": "bayt",
+          "m": "Let's first measure how much free room is left in the safe.",
+          "d": "notr",
+          "bit": "00000011"
+        },
+        {
+          "k": "deniz",
+          "m": "`INT_MAX - balance` tells me the room left: 647. Because it's a subtraction, it can't overflow itself. A deposit of 500 fits.",
+          "d": "sevinc"
+        },
+        {
+          "k": "bayt",
+          "m": "If you'd wanted to deposit 700, you'd see 647 and not do the operation. We'll turn \"deposit if there's room\" into code when conditions arrive. That's the idea: measure first, then add.",
+          "d": "notr",
+          "bit": "00000011"
+        },
+        {
+          "k": "deniz",
+          "m": "So: to protect against overflow, use a bigger type or check before the operation. The limits are in `<limits.h>`: `INT_MAX`, `INT_MIN`.",
+          "d": "dusunceli"
+        }
+      ],
+      "kod": "#include <stdio.h>\n#include <limits.h>\n\nint main(void)\n{\n    int balance = 2147483000;\n    int deposit = 500;\n    printf(\"%d\\n\", INT_MAX - balance);\n    balance = balance + deposit;\n    printf(\"%d\\n\", balance);\n    return 0;\n}\n\n$ ./vault\n647\n2147483500",
+      "secim": null,
+      "bulmaca": null,
+      "sonraki": "b5-16"
+    },
+    {
+      "id": "b5-16",
+      "yer": "carsi",
+      "baslik": "Act 3 · The exact-size workshop",
+      "kitapRef": "4.4",
+      "satirlar": [
+        {
+          "k": "anlatici",
+          "m": "The quietest shop in the bazaar. Molds precise to the millimeter on the shelves: `int8_t`, `int16_t`, `int32_t`, `int64_t`; next to them `uint8_t`, `uint16_t`, `uint32_t`, `uint64_t`."
+        },
+        {
+          "k": "deniz",
+          "m": "This shop's plates don't say \"at least.\"",
+          "d": "saskin"
+        },
+        {
+          "k": "bayt",
+          "m": "Here they say \"exactly.\" `int32_t` is a signed integer of exactly 32 bits, everywhere. The `u` at the front means unsigned: `uint8_t` is exactly 8 bits, unsigned.",
+          "d": "sevinc",
+          "bit": "00100000"
+        },
+        {
+          "k": "deniz",
+          "m": "Isn't `int` already 4 bytes? Why a separate shop?",
+          "d": "dusunceli"
+        },
+        {
+          "k": "bayt",
+          "m": "Today, on your machine. But the standard still says at least 16 bits. If a file format, a network packet or the tiny processor inside a washing machine says \"this field is 4 bytes\", there's no room for guessing.",
+          "d": "notr",
+          "bit": "00100000"
+        },
+        {
+          "k": "anlatici",
+          "m": "At the end of the shelf, a mold with a long shadow: `size_t`."
+        },
+        {
+          "k": "bayt",
+          "m": "The unsigned type that holds sizes in memory and array indexes. The result of `sizeof` is of this type. Unsigned, because a size can't be negative.",
+          "d": "notr",
+          "bit": "00000100"
+        }
+      ],
+      "kod": "#include <stdio.h>\n#include <stdint.h>\n\nint main(void)\n{\n    int32_t vault = 2000000000;\n    printf(\"%d\\n\", vault);\n    printf(\"%zu\\n\", sizeof(vault));\n    return 0;\n}\n\n$ ./workshop\n2000000000\n4",
+      "secim": null,
+      "bulmaca": {
+        "tur": "bosluk",
+        "soru": "A file format says \"this field is a signed integer of exactly 32 bits,\" and `INT_MAX` will be used as well. What goes in the blanks?",
+        "kod": "#include <stdio.h>\n#include <___>\n#include <stdint.h>\n\nint main(void)\n{\n    ___ vault = 2000000000;\n    printf(\"%d\\n\", INT_MAX - vault);\n    return 0;\n}",
+        "kabul": [
+          [
+            "limits.h"
+          ],
+          [
+            "int32_t"
+          ]
+        ],
+        "ipucu": "The limits come in a parcel, the exact sizes in a workshop.",
+        "aciklama": "Limits such as `INT_MAX` are in `<limits.h>`. Where size matters (file formats, networking, embedded systems), you use exact-size types such as `int32_t` from `<stdint.h>`; the size of `int`, by contrast, can change from system to system.",
+        "basari": [
+          {
+            "k": "bayt",
+            "m": "Exact sizes, exact limits. Kazim would be proud.",
+            "d": "sevinc",
+            "bit": "11111111"
+          }
+        ],
+        "kitapRef": "4.4"
+      },
+      "sonraki": "b5-17"
+    },
+    {
+      "id": "b5-17",
+      "yer": "carsi",
+      "baslik": "Closing · Dawn",
+      "kitapRef": "4",
+      "satirlar": [
+        {
+          "k": "anlatici",
+          "m": "The crate is still in the square. Deniz puts up three signs in front of it: THROUGH INT GLASSES: 1078530011 · THROUGH FLOAT GLASSES: 3.14159274… · THE BITS: THE SAME."
+        },
+        {
+          "k": "deniz",
+          "m": "Two cases, two endings. The counter followed the rule and wrapped around. The balance walked to where the rules end.",
+          "d": "dusunceli"
+        },
+        {
+          "k": "deniz",
+          "m": "The two different numbers in the pilot, the garbage value on Memory Street, and now the overflowing balance... Every case points to the Fog.",
+          "d": "gergin"
+        },
+        {
+          "k": "sis",
+          "m": "In the distance, in the light of the Shore Lighthouse, a shape seems to appear inside the Fog, then it's gone."
+        },
+        {
+          "k": "bayt",
+          "m": "There's one more thing. The scale of the jeweler in the far corner of the bazaar always weighs a speck of dust short. Cents are going missing.",
+          "d": "dusunceli",
+          "bit": "00111100"
+        },
+        {
+          "k": "deniz",
+          "m": "A jeweler?",
+          "d": "saskin"
+        },
+        {
+          "k": "bayt",
+          "m": "The floating-point jeweler.",
+          "d": "notr",
+          "bit": "00111100"
+        }
+      ],
+      "kod": null,
+      "secim": null,
+      "bulmaca": null,
+      "sonraki": null
+    }
+  ],
+  "akilda": [
+    "A type tells you two things: how many bytes the box takes up, and how the bits inside are read. The same 4 bytes are an integer through `int` glasses and an entirely different decimal number through `float` glasses.",
+    "The C standard sets a minimum size, not an exact one. The default choice for an integer is `int`. `long` is 4 bytes on Windows and 8 on Linux/macOS.",
+    "`unsigned` types can't go below 0; when they overflow they wrap around like an odometer, and this is defined.",
+    "Signed overflow is UB; the compiler assumes overflow won't happen. Check beforehand or choose a bigger type; the limits are in `<limits.h>`.",
+    "The sign of `char` depends on the system; for raw bytes, write `unsigned char`. If size matters, `<stdint.h>`: `int32_t`, `uint8_t`. For sizes, the unsigned `size_t`."
+  ],
+  "fragman": "On the jeweler's scale, 0.1 and 0.2 add up but won't come to 0.3; at the ID office, \"ş\" can't fit through the door on its own. And at the Shore Lighthouse, the season's question finally gets its answer: what is the Fog? Season finale: The Floating Point."
+}

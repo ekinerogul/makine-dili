@@ -1,0 +1,906 @@
+{
+ "no": 1,
+ "ad": "Sis Kıyısı",
+ "kitap": [
+  "0",
+  "1.1"
+ ],
+ "ozet": "Gece yarısı iki kez çalıştırılan bir program iki farklı sayı söyler. Cevabı arayan Deniz kendini ekranın içinde, bir fenerin dibinde bulur.",
+ "baslangic": "b1-01",
+ "sahneler": [
+  {
+   "id": "b1-01",
+   "yer": "deniz-oda",
+   "baslik": "Soğuk açılış · Gece 02:47",
+   "kitapRef": "0",
+   "satirlar": [
+    {
+     "k": "anlatici",
+     "m": "Oda karanlık. Tek ışık Mac mini'nin ekranından geliyor. Masada elle, eksiksiz geçirilmiş bir defter; kenarda iki küçük **?** işareti."
+    },
+    {
+     "k": "anlatici",
+     "m": "Dışarıda Bodrum susmuş. Yalnız buzdolabının uğultusu ve klavyenin tıkırtısı."
+    },
+    {
+     "k": "deniz",
+     "m": "Kutuyu açtım, içine bakıyorum. Ne olabilir ki?",
+     "d": "dusunceli"
+    },
+    {
+     "k": "anlatici",
+     "m": "Deniz terminale `gcc puan.c -o puan` yazar. Derleyici tek kelime etmez; sessizlik bir onay gibi durur."
+    },
+    {
+     "k": "anlatici",
+     "m": "`./puan`. Ekranda: `21845`. (Buradaki sayılar örnektir; gerçekte ne çıkacağını kimse söyleyemez.)"
+    },
+    {
+     "k": "deniz",
+     "m": "Yirmi bir bin… Ben oraya hiçbir şey koymadım.",
+     "d": "saskin"
+    }
+   ],
+   "kod": "#include <stdio.h>\n\nint main(void)\n{\n    int puan;\n    printf(\"%d\\n\", puan);\n    return 0;\n}",
+   "secim": null,
+   "bulmaca": null,
+   "sonraki": "b1-02"
+  },
+  {
+   "id": "b1-02",
+   "yer": "deniz-oda",
+   "baslik": "Aynı komut, başka bir sayı",
+   "kitapRef": "0",
+   "satirlar": [
+    {
+     "k": "anlatici",
+     "m": "Deniz bir kez daha Enter'a basar. Ekranda bu kez: `-1294016`. (Yine örnek bir sayı.)"
+    },
+    {
+     "k": "deniz",
+     "m": "Aynı dosya. Aynı komut. İki farklı cevap.",
+     "d": "saskin"
+    },
+    {
+     "k": "anlatici",
+     "m": "İmleç yanıp söner: bir, iki, üç. Dördüncüde sönmez. Ekranın ortasında küçük bir nokta belirir, sonra bir girdap gibi açılır."
+    },
+    {
+     "k": "deniz",
+     "m": "Neden iki kere çalıştırınca farklı sayı çıkıyor?",
+     "d": "gergin"
+    },
+    {
+     "k": "anlatici",
+     "m": "Cevap yerine ekran onu içine çeker. Sandalye boş kalır. Terminalde imleç yeniden yanıp sönmeye başlar."
+    }
+   ],
+   "kod": "$ ./puan\n21845\n$ ./puan\n-1294016\n\n(örnek çıktı: bu sayılara güvenilemez)",
+   "secim": null,
+   "bulmaca": null,
+   "sonraki": "b1-03"
+  },
+  {
+   "id": "b1-03",
+   "yer": "ekran-ici",
+   "baslik": "Sekiz lambalı yabancı",
+   "kitapRef": "1.1",
+   "satirlar": [
+    {
+     "k": "anlatici",
+     "m": "Deniz ışıktan bir boşlukta yavaşça düşer. Etrafından harfler geçer: `i`, `n`, `t`, `;`. Ayakları numaralı karelerden oluşan karanlık bir ızgaraya değer."
+    },
+    {
+     "k": "anlatici",
+     "m": "Önünde avuç içi kadar bir şey asılı: yan yana sekiz küçük lamba. Deniz'i görünce hepsi birden parlar."
+    },
+    {
+     "k": "bayt",
+     "m": "Sonunda biri geldi. Hem de gece üçte. Saygı duydum.",
+     "d": "sevinc",
+     "bit": "11111111"
+    },
+    {
+     "k": "deniz",
+     "m": "Sen… ne kadar küçüksün. Ne olduğunu sorabilir miyim?",
+     "d": "saskin"
+    },
+    {
+     "k": "bayt",
+     "m": "Ben Bayt'ım. Sekiz lambam var; her biri ya yanar ya söner. Lamba dediğin **bit** (bit): 0 ya da 1.",
+     "d": "notr",
+     "bit": "10101010"
+    },
+    {
+     "k": "bayt",
+     "m": "Sekizi bir araya gelince ben olurum: bir **bayt** (byte). Bellekteki her kutucukta benim gibi biri oturur.",
+     "d": "notr",
+     "bit": "00000001"
+    },
+    {
+     "k": "deniz",
+     "m": "Peki ben neredeyim?",
+     "d": "dusunceli"
+    },
+    {
+     "k": "bayt",
+     "m": "Makine Diyarı'nda. Senin yazdığın her şeyin yaşadığı yerde.",
+     "d": "sevinc",
+     "bit": "00111100"
+    }
+   ],
+   "kod": null,
+   "secim": null,
+   "bulmaca": {
+    "tur": "bit",
+    "soru": "Bayt: \"Kaç lambam olduğunu yine lambalarımla göster.\" Lambalara dokunarak **8** sayısını yak.",
+    "ipucu": "Sağdan sola lambaların değeri 1, 2, 4, 8, 16, 32, 64, 128.",
+    "aciklama": "8 için yalnız sağdan dördüncü lamba yanar: 00001000. Her lamba bir bit; sekiz bit bir bayt eder. İkilik sistemin ayrıntısı ileriki bir konu.",
+    "baslangic": "00000000",
+    "hedef": "00001000",
+    "basari": [
+     {
+      "k": "bayt",
+      "m": "İşte: sekiz. Az önce bir baytın içine bir sayı yazdın.",
+      "d": "sevinc",
+      "bit": "00001000"
+     },
+     {
+      "k": "deniz",
+      "m": "Yani: bit tek bir 0 ya da 1; sekiz bit yan yana bir bayt.",
+      "d": "sevinc"
+     }
+    ],
+    "kitapRef": "1.1"
+   },
+   "sonraki": "b1-04"
+  },
+  {
+   "id": "b1-04",
+   "yer": "arsiv",
+   "baslik": "Arşiv · 1969, Bell Laboratuvarları",
+   "kitapRef": "1.1",
+   "satirlar": [
+    {
+     "k": "anlatici",
+     "m": "Görüntü siyah-beyaza döner. Film tanesi, projektör vızıltısı. Dolap büyüklüğünde makineler, delikli kâğıt şeritler."
+    },
+    {
+     "k": "arsivci",
+     "m": "New Jersey. Bell Laboratuvarları (Bell Labs). 1969."
+    },
+    {
+     "k": "arsivci",
+     "m": "Ken Thompson ve Dennis Ritchie burada küçük bir işletim sistemi üzerinde çalışmaya başlar. Adı sonradan UNIX olacaktır."
+    },
+    {
+     "k": "arsivci",
+     "m": "İlk sürüm PDP-7 adlı bir bilgisayarda, assembly diliyle yazılır. Bir makine için yazılan assembly başka bir makinede çalışmaz."
+    },
+    {
+     "k": "arsivci",
+     "m": "Thompson bu dönemde B adında bir dil yazar. B'de tür yoktur: her değer makinenin tek bir \"kelimesi\" sayılır."
+    },
+    {
+     "k": "deniz",
+     "m": "Tür yoksa bilgisayar bir sayının ne olduğunu nasıl biliyor?",
+     "d": "dusunceli"
+    },
+    {
+     "k": "bayt",
+     "m": "Bilmiyor. Hikâyenin geri kalanı tam da bu.",
+     "d": "notr",
+     "bit": "00011000"
+    }
+   ],
+   "kod": null,
+   "secim": null,
+   "bulmaca": null,
+   "sonraki": "b1-05"
+  },
+  {
+   "id": "b1-05",
+   "yer": "arsiv",
+   "baslik": "Arşiv · 1972–1978, B'den C'ye",
+   "kitapRef": "1.1",
+   "satirlar": [
+    {
+     "k": "arsivci",
+     "m": "Yeni makine PDP-11, belleği baytlarla adresler. B'nin \"her şey bir kelime\" fikri burada zorlanır."
+    },
+    {
+     "k": "arsivci",
+     "m": "Dennis Ritchie B'nin üzerine türler ekler: karakter için bir tür, tam sayı için bir tür."
+    },
+    {
+     "k": "arsivci",
+     "m": "1972. Bell Laboratuvarları'nda, UNIX'i yazmak için geliştirilen bu dilin adı: C."
+    },
+    {
+     "k": "arsivci",
+     "m": "1973'te UNIX'in büyük kısmı C ile yeniden yazılır. 1978'de Kernighan ve Ritchie'nin *The C Programming Language* kitabı çıkar; okurlar ona K&R der."
+    },
+    {
+     "k": "arsivci",
+     "m": "Bugün Linux çekirdeği, Windows çekirdeğinin büyük kısmı, gömülü cihazlar ve Python gibi başka dillerin kendisi C ile yazılıdır."
+    }
+   ],
+   "kod": null,
+   "secim": {
+    "soru": "Deniz'in aklında bir soru var:",
+    "secenekler": [
+     {
+      "m": "Python'un kendisi mi? Python'u çalıştıran program C ile mi yazılı?",
+      "tepki": [
+       {
+        "k": "bayt",
+        "m": "Python'a sorarsan \"ben özgürüm\" der. Altına bakarsan C görürsün.",
+        "d": "sevinc",
+        "bit": "10101010"
+       },
+       {
+        "k": "deniz",
+        "m": "Yani: C, başka dillerin bile altında duruyor.",
+        "d": "dusunceli"
+       }
+      ]
+     },
+     {
+      "m": "Türler neden PDP-11'le birlikte geldi?",
+      "tepki": [
+       {
+        "k": "bayt",
+        "m": "Çünkü yeni makine belleği bayt bayt numaralandırıyordu. Bir karakter bir bayt, bir tamsayı başka bir boy. Dilin bunları ayırması gerekti.",
+        "d": "notr",
+        "bit": "00001000"
+       },
+       {
+        "k": "deniz",
+        "m": "Yani: C, B'nin üzerine türler eklenerek doğdu.",
+        "d": "dusunceli"
+       }
+      ]
+     }
+    ]
+   },
+   "bulmaca": null,
+   "sonraki": "b1-06"
+  },
+  {
+   "id": "b1-06",
+   "yer": "kiyi-feneri",
+   "baslik": "Kıyı yolu · Dört sebep (I)",
+   "kitapRef": "1.1",
+   "satirlar": [
+    {
+     "k": "anlatici",
+     "m": "Renkler geri gelir. Bir kıyı yolu. Uzakta bir liman, bir kemer kapı, numaralı evler, renkli tenteli dükkânlar. Yolun sonunda bir fener."
+    },
+    {
+     "k": "deniz",
+     "m": "Neden herkes C'yi bu kadar ciddiye alıyor? Python da var, JavaScript de.",
+     "d": "dusunceli"
+    },
+    {
+     "k": "bayt",
+     "m": "Dört sebep. Yürürken göstereyim.",
+     "d": "sevinc",
+     "bit": "00001111"
+    },
+    {
+     "k": "anlatici",
+     "m": "Bayt bir evin kapısına süzülür. Kapının üstünde pirinç bir plaka: **0x7ffc…**"
+    },
+    {
+     "k": "bayt",
+     "m": "Bir: **düşük seviyeye yakın** (low-level). Bellekle doğrudan çalışırsın; bir değişkenin bellekte nerede durduğunu, yani **adresini**, görebilir, oraya doğrudan gidebilirsin.",
+     "d": "notr",
+     "bit": "00000001"
+    },
+    {
+     "k": "anlatici",
+     "m": "Yoldan bir kurye koşarak geçer; elinde kalın, önceden çevrilmiş bir kitap."
+    },
+    {
+     "k": "bayt",
+     "m": "İki: **hızlıdır.** Kod çalışmadan önce doğrudan makine diline çevrilir. Çalışırken onu satır satır okuyan başka bir program, **yorumlayıcı** (interpreter), yoktur.",
+     "d": "notr",
+     "bit": "00000010"
+    }
+   ],
+   "kod": null,
+   "secim": null,
+   "bulmaca": null,
+   "sonraki": "b1-07"
+  },
+  {
+   "id": "b1-07",
+   "yer": "kiyi-feneri",
+   "baslik": "Kıyı yolu · Dört sebep (II)",
+   "kitapRef": "1.1",
+   "satirlar": [
+    {
+     "k": "anlatici",
+     "m": "Bayt sırtındaki minicik çantayı gösterir. İçinde üç dört alet var; o kadar."
+    },
+    {
+     "k": "bayt",
+     "m": "Üç: **küçüktür.** Dilin kendisinde az kural var. Ekrana yazmak, matematik, metin işleri **kütüphanelerden** (library) gelir.",
+     "d": "notr",
+     "bit": "00000100"
+    },
+    {
+     "k": "anlatici",
+     "m": "Yol korkuluksuz bir iskeleye çıkar. Karşı kıyıdaki iskelede sarı korkuluklar ve bir tabela: *\"Python İskelesi — Dikkat, düşebilirsiniz.\"*"
+    },
+    {
+     "k": "bayt",
+     "m": "Dört: **seni korumaz.** Python bir hatada seni uyarır. C çoğu zaman sana güvenir ve söylediğini yapar. Yanlış adrese yazarsan, yazar.",
+     "d": "notr",
+     "bit": "00001000"
+    },
+    {
+     "k": "deniz",
+     "m": "Bu biraz ürkütücü.",
+     "d": "gergin"
+    },
+    {
+     "k": "bayt",
+     "m": "Ürkütücü değil, dürüst. Bu yüzden C öğrenmek dikkatli düşünmeyi de öğretir. Korkuluk yoksa nereye bastığına bakarsın.",
+     "d": "dusunceli",
+     "bit": "00111100"
+    }
+   ],
+   "kod": null,
+   "secim": null,
+   "bulmaca": {
+    "tur": "eslestir",
+    "soru": "Kıyı yolundaki dört görüntüyü C'nin dört özelliğiyle eşleştir.",
+    "ipucu": "Her görüntü bir özelliğin resmi: adres, çeviri, çanta, korkuluk.",
+    "aciklama": "C düşük seviyeye yakındır (belleğe ve adreslere doğrudan erişirsin), hızlıdır (önceden makine diline çevrilir, yorumlayıcı yoktur), küçüktür (az kural, gerisi kütüphanelerden) ve seni korumaz (söylediğini yapar).",
+    "ciftler": [
+     [
+      "Kapının üstündeki numara plakası",
+      "Düşük seviyeye yakın: adreslere doğrudan erişim"
+     ],
+     [
+      "Önceden çevrilmiş kitabı taşıyan kurye",
+      "Hızlı: önceden makine diline çevrilir, yorumlayıcı yok"
+     ],
+     [
+      "Üç aletli minik çanta",
+      "Küçük: az kural, gerisi kütüphanelerden"
+     ],
+     [
+      "Korkuluksuz iskele",
+      "Seni korumaz: yanlış adrese yazarsan yazar"
+     ]
+    ],
+    "basari": [
+     {
+      "k": "deniz",
+      "m": "Yani: düşük seviyeye yakın, hızlı, küçük ve beni korumayan bir dil. Gücü de tehlikesi de aynı yerden geliyor.",
+      "d": "dusunceli"
+     },
+     {
+      "k": "bayt",
+      "m": "Defterine bunu yaz.",
+      "d": "sevinc",
+      "bit": "11111111"
+     }
+    ],
+    "kitapRef": "1.1"
+   },
+   "sonraki": "b1-08"
+  },
+  {
+   "id": "b1-08",
+   "yer": "kiyi-feneri",
+   "baslik": "Fenerin içi · Yıllık yazıtlar",
+   "kitapRef": "0",
+   "satirlar": [
+    {
+     "k": "anlatici",
+     "m": "Dar, taş bir sarmal merdiven. Duvarlarda farklı renkte taşlara oyulmuş yazıtlar, bir ağacın yaşı gibi üst üste: **C89/C90**, **C99**, **C11**, **C17**, en üstte yepyeni **C23**."
+    },
+    {
+     "k": "deniz",
+     "m": "Bunlar ne? Mezar taşı gibi.",
+     "d": "saskin"
+    },
+    {
+     "k": "bayt",
+     "m": "Tam tersi, doğum yazıtları. Fener, C'nin kurallarının yazılı olduğu yer: **standart** (standard). Bütün derleyiciler bu kurallara göre çalışmaya söz verir.",
+     "d": "notr",
+     "bit": "00010001"
+    },
+    {
+     "k": "bayt",
+     "m": "Sayılar yıl: 1999, 2011, 2017, 2023. En alttaki taş, kuralların ilk kez ortak standart olarak yazıldığı zaman: 1989'da ANSI, 1990'da ISO.",
+     "d": "notr",
+     "bit": "00010001"
+    },
+    {
+     "k": "anlatici",
+     "m": "Deniz C99 taşına dokunur. Üstünde küçük bir kabartma: `//`. Bayt: \"Satır sonuna kadar süren yorum C99 ile geldi. Ayrıntısı Main Kapısı'nda.\""
+    },
+    {
+     "k": "deniz",
+     "m": "Ben hangisiyle öğreniyorum?",
+     "d": "dusunceli"
+    },
+    {
+     "k": "bayt",
+     "m": "Bu dizi **C17**'yi temel alıyor; C23 farklarını ayrıca not ediyor.",
+     "d": "sevinc",
+     "bit": "00010001"
+    },
+    {
+     "k": "deniz",
+     "m": "Yani: C99, C11, C17, C23 standardın sürümleri; sayı yılı gösteriyor.",
+     "d": "sevinc"
+    }
+   ],
+   "kod": null,
+   "secim": null,
+   "bulmaca": null,
+   "sonraki": "b1-09"
+  },
+  {
+   "id": "b1-09",
+   "yer": "kiyi-feneri",
+   "baslik": "Fenerin kapısı · Kalıp tableti",
+   "kitapRef": "0",
+   "satirlar": [
+    {
+     "k": "anlatici",
+     "m": "Merdivenin tepesinde ışık odasına açılan ağır bir kapı. Kilidin yerinde bir taş tablet: `tür ad = değer;`"
+    },
+    {
+     "k": "deniz",
+     "m": "Bu C mi? \"tür\" diye bir anahtar kelime yok ki.",
+     "d": "saskin"
+    },
+    {
+     "k": "bayt",
+     "m": "Doğru gördün. Bu bir **kalıp** (syntax) satırı. Örnek değil, bir yapının **iskeleti**. Türkçe kelimelerin yerine kendi kodun gelir.",
+     "d": "notr",
+     "bit": "00100100"
+    },
+    {
+     "k": "deniz",
+     "m": "Yani tableti olduğu gibi kopyalarsam kapı açılmaz.",
+     "d": "dusunceli"
+    },
+    {
+     "k": "bayt",
+     "m": "Açılmaz. Derleyici \"tür ne?\" diye sorar. İskeleti giydirmen gerek.",
+     "d": "sevinc",
+     "bit": "01000010"
+    },
+    {
+     "k": "anlatici",
+     "m": "Tabletin altında boş bir yuva belirir. Yuvada Deniz'in kendi programı parlıyor, bir satırı yarım."
+    }
+   ],
+   "kod": null,
+   "secim": null,
+   "bulmaca": {
+    "tur": "bosluk",
+    "soru": "Kalıp `tür ad = değer;`. Deniz, `puan` kutusunu bildirirken ona bir ilk değer vermek istiyor: tamsayı türünde, değeri sıfır.",
+    "ipucu": "Tamsayı türünün C'deki adı üç harf.",
+    "aciklama": "Kalıptaki `tür` yerine `int`, `ad` yerine `puan`, `değer` yerine `0` geldi. Kalıp satırı bir şablondur; Türkçe kelimeler yer tutucudur. Bu satırın adı (ilklendirme) Bölüm 4'te, Bellek Sokağı'nda.",
+    "kod": "#include <stdio.h>\n\nint main(void)\n{\n    ___ puan = ___;\n    printf(\"%d\\n\", puan);\n    return 0;\n}",
+    "kabul": [
+     [
+      "int"
+     ],
+     [
+      "0"
+     ]
+    ],
+    "basari": [
+     {
+      "k": "anlatici",
+      "m": "Kapı ağır ağır açılır. İçeriden döne döne bir ışık süpürür."
+     },
+     {
+      "k": "bayt",
+      "m": "Yani: kalıp satırı bir iskelet; Türkçe kelimeler yer tutucu, yerlerine gerçek C gelir.",
+      "d": "sevinc",
+      "bit": "11111111"
+     }
+    ],
+    "kitapRef": "0"
+   },
+   "sonraki": "b1-10"
+  },
+  {
+   "id": "b1-10",
+   "yer": "kiyi-feneri",
+   "baslik": "Işık odası · Işığın bittiği yer",
+   "kitapRef": "0",
+   "satirlar": [
+    {
+     "k": "anlatici",
+     "m": "Dev bir mercek dönüyor; ışığı denize uzun, beyaz bir yol çiziyor. Işığın bittiği çizginin ötesinde yoğun, sütlü bir **Sis**. Dalgaların sesi sise varınca boğuluyor."
+    },
+    {
+     "k": "deniz",
+     "m": "Işık neden oraya kadar gidiyor da daha öteye gitmiyor?",
+     "d": "dusunceli"
+    },
+    {
+     "k": "bayt",
+     "m": "Fenerin ışığı, standardın söylediği her şey. Işığın düştüğü yerde ne olacağı bellidir: `return 0;` yazarsan program başarıyla biter.",
+     "d": "notr",
+     "bit": "00011000"
+    },
+    {
+     "k": "bayt",
+     "m": "Sis ise standardın **hiçbir şey söylemediği** yer.",
+     "d": "dusunceli",
+     "bit": "00011000"
+    },
+    {
+     "k": "deniz",
+     "m": "Yasak mı yani?",
+     "d": "saskin"
+    },
+    {
+     "k": "bayt",
+     "m": "Daha tuhaf. Yasak olsa derleyici durdururdu. Burada ne olacağını standart söylemez. Buna **tanımsız davranış** (undefined behavior) denir, kısaca **UB**.",
+     "d": "notr",
+     "bit": "00011000"
+    },
+    {
+     "k": "anlatici",
+     "m": "Sisten küçük bir sandal çıkar, ışığın yoluna girer: sağlam. İkincisi sise girer ve bir daha görünmez. Üçüncüsü çıkar ama yelkeni ters takılmış."
+    }
+   ],
+   "kod": null,
+   "secim": null,
+   "bulmaca": {
+    "tur": "coktan",
+    "soru": "Bayt sisin kenarındaki bir şamandırayı gösterir: \"Buraya UB'nin tanımını asacağız. Hangisi?\"",
+    "ipucu": "Sandallara bak: biri sağlam, biri kayıp, biri tuhaf.",
+    "aciklama": "UB, C standardının ne olacağını söylemediği durumdur. Program çökebilir, yanlış sonuç verebilir ya da çalışıyor gibi görünebilir. Derleyici seni durdurmak zorunda değildir.",
+    "secenekler": [
+     "Derleyicinin programı durdurduğu bir hata",
+     "C standardının ne olacağını söylemediği durum: program çökebilir, yanlış sonuç verebilir ya da çalışıyor gibi görünebilir",
+     "Programın her seferinde çöktüğü durum",
+     "Uyarıların kapalı olduğu durum"
+    ],
+    "dogru": 1,
+    "yanlisTepki": {
+     "0": [
+      {
+       "k": "bayt",
+       "m": "Durdurulan program hiç üretilmez; o başka bir şey, hata. Sis seni durdurmaz, içeri alır.",
+       "d": "dusunceli",
+       "bit": "00000001"
+      }
+     ],
+     "2": [
+      {
+       "k": "bayt",
+       "m": "Her seferinde çökseydi en azından tahmin edilebilirdi. Sis'in tuhaflığı şu: bazen çöker, bazen doğru görünür.",
+       "d": "dusunceli",
+       "bit": "00000001"
+      }
+     ],
+     "3": [
+      {
+       "k": "bayt",
+       "m": "Uyarılar Sis'e giden yolun tabelaları olabilir, ama Sis'in kendisi değil. Bunu limanda göreceksin.",
+       "d": "dusunceli",
+       "bit": "00000001"
+      }
+     ]
+    },
+    "basari": [
+     {
+      "k": "deniz",
+      "m": "Yani: UB, standardın ne olacağını söylemediği yer. Sonuç her şey olabilir.",
+      "d": "dusunceli"
+     }
+    ],
+    "kitapRef": "0"
+   },
+   "sonraki": "b1-11"
+  },
+  {
+   "id": "b1-11",
+   "yer": "sis",
+   "baslik": "Sis Kıyısı · Önceki kiracı",
+   "kitapRef": "0",
+   "satirlar": [
+    {
+     "k": "anlatici",
+     "m": "Fenerin dibinde taşlık bir kıyı. Sis birkaç adım ötede bir duvar gibi duruyor. İçinden ara sıra bir sayı parlıyor: `21845`. Sonra başka bir yerde: `-1294016`."
+    },
+    {
+     "k": "deniz",
+     "m": "Benim `puan` değişkenim. Ona hiçbir değer vermedim. Sonra içine baktım.",
+     "d": "gergin"
+    },
+    {
+     "k": "bayt",
+     "m": "O kutu, kimin oturduğu bilinmeyen bir ev. Önceki kiracıdan ne kaldıysa o. C kutuyu senin için temizlemez.",
+     "d": "dusunceli",
+     "bit": "00000001"
+    },
+    {
+     "k": "bayt",
+     "m": "Böyle bir değeri okumak hata; bazı durumlarda doğrudan Sis'e girmek demek. Hikâyesi Numaralı Sokak'ta.",
+     "d": "dusunceli",
+     "bit": "10000001"
+    },
+    {
+     "k": "sis",
+     "m": "Sis kıpırdar. Konuşmaz. İçindeki sayılar bir yanar, bir söner; hiçbiri iki kez aynı yerde değil."
+    }
+   ],
+   "kod": "#include <stdio.h>\n\nint main(void)\n{\n    int puan;\n    printf(\"%d\\n\", puan);\n    return 0;\n}",
+   "secim": null,
+   "bulmaca": {
+    "tur": "cikti",
+    "soru": "Deniz bu programı üçüncü kez çalıştırırsa ekranda ne görür?",
+    "ipucu": "`puan` kutusuna hiç değer konmadı.",
+    "aciklama": "Değer verilmemiş kutunun içeriği, o kutuda daha önce ne kaldıysa odur (çöp değer). Bir gün 0 çıkabilir, ertesi gün başka bir sayı. Doğru cevap bir sayı değil, \"tahmin edilemez\"dir.",
+    "kod": "#include <stdio.h>\n\nint main(void)\n{\n    int puan;\n    printf(\"%d\\n\", puan);\n    return 0;\n}",
+    "secenekler": [
+     "0",
+     "21845",
+     "Her seferinde ilk çalıştırmadaki sayı",
+     "Tahmin edilemez: çöp değer okunuyor, standart ne olacağını söylemiyor"
+    ],
+    "dogru": 3,
+    "yanlisTepki": {
+     "0": [
+      {
+       "k": "bayt",
+       "m": "Bazen 0 çıkabilir, evet. Ama \"bazen\" bir söz değildir. C kutuyu sıfırlamaz.",
+       "d": "dusunceli",
+       "bit": "00000001"
+      }
+     ],
+     "1": [
+      {
+       "k": "bayt",
+       "m": "O sayı ilk gecenin örneğiydi. Sis aynı sayıyı tekrar vereceğine söz vermez.",
+       "d": "dusunceli",
+       "bit": "00000001"
+      }
+     ],
+     "2": [
+      {
+       "k": "bayt",
+       "m": "Program aynı olsa da kutudaki eski eşyalar aynı kalmak zorunda değil.",
+       "d": "dusunceli",
+       "bit": "00000001"
+      }
+     ]
+    },
+    "basari": [
+     {
+      "k": "deniz",
+      "m": "Tahmin edilemez. Program aynı, ama sonuç bir şans.",
+      "d": "dusunceli"
+     }
+    ],
+    "kitapRef": "0"
+   },
+   "sonraki": "b1-12"
+  },
+  {
+   "id": "b1-12",
+   "yer": "sis",
+   "baslik": "Sis Kıyısı · En sinsi numara",
+   "kitapRef": "0",
+   "satirlar": [
+    {
+     "k": "deniz",
+     "m": "Peki bir gün `0` çıksa? Tam istediğim sayı. O zaman çalışıyor sayılır mı?",
+     "d": "dusunceli"
+    },
+    {
+     "k": "bayt",
+     "m": "İşte Sis'in en sinsi numarası. Bazen tam istediğin sonucu verir.",
+     "d": "gergin",
+     "bit": "00000001"
+    },
+    {
+     "k": "bayt",
+     "m": "Ama **çalışıyor gibi görünmek, doğru olduğunu kanıtlamaz.** Yarın, başka bir bilgisayarda, başka bir ayarla aynı program başka bir şey yapabilir.",
+     "d": "dusunceli",
+     "bit": "00000001"
+    },
+    {
+     "k": "deniz",
+     "m": "Yani: UB'de sonuç doğru çıksa bile bu bir şans; program doğru değil.",
+     "d": "dusunceli"
+    }
+   ],
+   "kod": null,
+   "secim": {
+    "soru": "Deniz sise doğru bakıyor.",
+    "secenekler": [
+     {
+      "m": "İçeri girip sayılarıma bakayım.",
+      "tepki": [
+       {
+        "k": "bayt",
+        "m": "Girme. Sis kötü biri değil; konuşmaz, kızmaz, kandırmaya da çalışmaz. Kuralsız, o kadar. İçine giren bazen sağlam çıkar, bazen çıkmaz.",
+        "d": "gergin",
+        "bit": "10000001"
+       }
+      ]
+     },
+     {
+      "m": "Derleyici neden beni durdurmadı?",
+      "tepki": [
+       {
+        "k": "bayt",
+        "m": "Dördüncü sebep: seni korumaz. Ama limanda her mektubu okuyan bir tercüman var; kenara küçük notlar yazar. İstemezsen çoğunu cebinde tutar.",
+        "d": "notr",
+        "bit": "01010101"
+       },
+       {
+        "k": "deniz",
+        "m": "Notları nasıl isterim?",
+        "d": "dusunceli"
+       },
+       {
+        "k": "bayt",
+        "m": "Onu limanda öğrenirsin.",
+        "d": "sevinc",
+        "bit": "01010101"
+       }
+      ]
+     }
+    ]
+   },
+   "bulmaca": null,
+   "sonraki": "b1-13"
+  },
+  {
+   "id": "b1-13",
+   "yer": "sis",
+   "baslik": "Sis Kıyısı · Kutuya değer koymak",
+   "kitapRef": "0",
+   "satirlar": [
+    {
+     "k": "anlatici",
+     "m": "Deniz denize bakar ve dosyasını zihninde düzeltir. `int puan;` satırı `int puan = 0;` olur."
+    },
+    {
+     "k": "anlatici",
+     "m": "Sisin kenarındaki iki sayı söner. Fenerin ışığı kıyıyı yalar ve ışığın içinde tek bir sayı belirir, net: `0`. Her bakışta aynı."
+    },
+    {
+     "k": "deniz",
+     "m": "Kutuya değer vermeden içine bakmak beni Sis'e götürüyor.",
+     "d": "dusunceli"
+    },
+    {
+     "k": "deniz",
+     "m": "Yani: değişkene önce değer verirsem ışığın içinde kalıyorum.",
+     "d": "sevinc"
+    },
+    {
+     "k": "bayt",
+     "m": "Defterine.",
+     "d": "sevinc",
+     "bit": "11111111"
+    }
+   ],
+   "kod": "#include <stdio.h>\n\nint main(void)\n{\n    int puan = 0;\n    printf(\"%d\\n\", puan);\n    return 0;\n}",
+   "secim": null,
+   "bulmaca": null,
+   "sonraki": "b1-14"
+  },
+  {
+   "id": "b1-14",
+   "yer": "kiyi-feneri",
+   "baslik": "Fenerin balkonu · Yolun haritası",
+   "kitapRef": "1.1",
+   "satirlar": [
+    {
+     "k": "anlatici",
+     "m": "Uzakta diyarın ışıkları: liman vinçleri, yüksek bir kemer kapı, uzun numaralı bir sokak, renkli tenteli bir çarşı. Daha da uzakta, sisin içinde iki silik köy."
+    },
+    {
+     "k": "deniz",
+     "m": "Programı düzelttim. Artık eve dönebilir miyim? `return 0;` yazıp çıksam?",
+     "d": "dusunceli"
+    },
+    {
+     "k": "bayt",
+     "m": "`return 0;` gerçekten kapıdan çıkıştır. Ama o kapı, **Main Kapısı**, oradaki kemer. Sen şu an kapının yanlış tarafındasın.",
+     "d": "notr",
+     "bit": "00100100"
+    },
+    {
+     "k": "bayt",
+     "m": "Bir program evden buraya gelirken bir yol izler. Sen o yolu tersinden yürüyeceksin: liman, kapı, bellek evleri, türlerin çarşısı.",
+     "d": "notr",
+     "bit": "00100100"
+    },
+    {
+     "k": "bayt",
+     "m": "Ve her yerde birinin bir sorunu var. Son zamanlarda programlar ortadan kayboluyor; biri bir gün doğru, ertesi gün yanlış sonuç veriyor.",
+     "d": "gergin",
+     "bit": "10000001"
+    },
+    {
+     "k": "deniz",
+     "m": "Hepsinin izi Sis'e mi çıkıyor?",
+     "d": "gergin"
+    },
+    {
+     "k": "bayt",
+     "m": "Bilmiyorum. Ama sen soru sormayı biliyorsun. Burada en çok ihtiyaç duyulan şey o.",
+     "d": "dusunceli",
+     "bit": "00111100"
+    },
+    {
+     "k": "anlatici",
+     "m": "Deniz defterine yazar: *\"Sis = UB. Çalışıyor gibi görünmek ≠ doğru.\"* Kenara **?** koymaz."
+    },
+    {
+     "k": "deniz",
+     "m": "Tamam. Limana.",
+     "d": "sevinc"
+    },
+    {
+     "k": "bayt",
+     "m": "Limana.",
+     "d": "sevinc",
+     "bit": "11111111"
+    }
+   ],
+   "kod": null,
+   "secim": null,
+   "bulmaca": null,
+   "sonraki": "b1-15"
+  },
+  {
+   "id": "b1-15",
+   "yer": "deniz-oda",
+   "baslik": "Etiket sahnesi · 03:12",
+   "kitapRef": "0",
+   "satirlar": [
+    {
+     "k": "anlatici",
+     "m": "Boş oda. Sandalye hâlâ hafifçe dönüyor."
+    },
+    {
+     "k": "anlatici",
+     "m": "Ekranda terminal açık. Kimse yazmadan yeni bir satır beliriyor: `./puan`, altında `0`."
+    },
+    {
+     "k": "anlatici",
+     "m": "İmleç yanıp söner. Bir, iki, üç."
+    },
+    {
+     "k": "anlatici",
+     "m": "Dördüncüde, ekranın köşesinde sekiz lambalı küçük bir simge göz kırpar gibi yanar: `00000001`."
+    }
+   ],
+   "kod": null,
+   "secim": null,
+   "bulmaca": null,
+   "sonraki": null
+  }
+ ],
+ "akilda": [
+  "C, 1972'de Dennis Ritchie'nin Bell Laboratuvarları'nda UNIX'i yazmak için geliştirdiği dildir; bugün çekirdeklerin, gömülü cihazların ve Python gibi dillerin altında durur.",
+  "C'yi özel yapan dört şey: düşük seviyeye yakın (adreslere doğrudan erişim), hızlı (önceden makine diline çevrilir, yorumlayıcı yok), küçük (az kural, gerisi kütüphanelerden) ve seni korumaz.",
+  "UB (tanımsız davranış): standardın ne olacağını söylemediği durum. Program çökebilir, yanlış sonuç verebilir ya da çalışıyor gibi görünebilir.",
+  "Çalışıyor gibi görünmek doğru olduğunu kanıtlamaz.",
+  "C99, C11, C17, C23 standardın sürümleridir; sayı yılı gösterir. Bu dizi C17'yi temel alır, C23 farklarını ayrıca belirtir.",
+  "Kalıp satırları örnek değil iskelettir: `tür`, `ad`, `değer` gibi Türkçe kelimelerin yerine kendi kodun gelir."
+ ],
+ "fragman": "Limanda bir posta kutusu ve içine atılan bir mektup: `merhaba.c`. Beklenen cevap gelmez; mektup dört istasyondan birinde kaybolmuştur. Deniz, bir hata mesajından onu kimin yazdığını bulmayı öğrenecek: Bölüm 2 · Dört İstasyon."
+}

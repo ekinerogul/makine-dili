@@ -1,0 +1,1060 @@
+{
+  "no": 3,
+  "ad": "Kapıdaki Yabancı",
+  "kitap": [
+    "2.1",
+    "2.2",
+    "2.3",
+    "2.4",
+    "2.5",
+    "2.6",
+    "2.7"
+  ],
+  "ozet": "Programın Main Kapısı'na varıyor, ama kapıda \"main benim\" diyen biri fazla. Kapı Görevlisi kimi içeri alacak, programın ona bıraktığı sayı ne anlatıyor?",
+  "baslangic": "b3-01",
+  "sahneler": [
+    {
+      "id": "b3-01",
+      "yer": "main-kapisi",
+      "baslik": "Soğuk açılış · Kapıdaki iki main",
+      "kitapRef": "2.1",
+      "satirlar": [
+        {
+          "k": "anlatici",
+          "m": "Rıhtımın bittiği yerde taş bir kemer. Üstünde demir harflerle tek kelime: `main`. Kapının önünde elinde kalın bir defter tutan **Kapı Görevlisi**."
+        },
+        {
+          "k": "anlatici",
+          "m": "Kapının rıhtım tarafında Rıza, aynı lacivert ceketi giymiş iki adamı kolundan tutuyor. İkisinin yaka kartında da aynı yazı: `main`."
+        },
+        {
+          "k": "kapi",
+          "m": "Ben bir programı açtığımda tek bir kişiyi çağırırım. İki kişi gelirse kimi çağıracağım?",
+          "d": "dusunceli"
+        },
+        {
+          "k": "riza",
+          "m": "İkiniz de tamsınız, sorun o zaten. Bu programın iki giriş kapısı olamaz.",
+          "d": "gergin"
+        },
+        {
+          "k": "deniz",
+          "m": "Bunlar kim? İkiz mi?",
+          "d": "saskin"
+        },
+        {
+          "k": "bayt",
+          "m": "İkiz değil. İki ayrı dosyadan gelen iki ayrı `main`: biri `a.c`'den, öbürü `b.c`'den.",
+          "d": "gergin",
+          "bit": "10101010"
+        }
+      ],
+      "kod": "/usr/bin/ld: /tmp/cc3lI48G.o: in function `main':\nb.c:(.text+0x0): multiple definition of `main'; /tmp/ccaC37LR.o:a.c:(.text+0x0): first defined here\ncollect2: error: ld returned 1 exit status",
+      "secim": null,
+      "bulmaca": null,
+      "sonraki": "b3-02"
+    },
+    {
+      "id": "b3-02",
+      "yer": "main-kapisi",
+      "baslik": "Soğuk açılış · Büyük harfli yabancı",
+      "kitapRef": "2.7",
+      "satirlar": [
+        {
+          "k": "anlatici",
+          "m": "Rıhtım tarafında üçüncü bir gölge beliriyor. Kartında büyük harfle: `Main`. Kibarca şapkasını çıkarıyor."
+        },
+        {
+          "k": "deniz",
+          "m": "Bir tane daha mı?",
+          "d": "saskin"
+        },
+        {
+          "k": "kapi",
+          "m": "İyi akşamlar dedi. Kapıyı ona açacağımı sanıyor.",
+          "d": "notr"
+        },
+        {
+          "k": "anlatici",
+          "m": "Kapı Görevlisi gözlüğünü indiriyor. Tek bir harfe uzun uzun bakıyor."
+        },
+        {
+          "k": "anlatici",
+          "m": "Jenerik: siyah ekranda bir imleç dört harf yazıyor, `main`. C: MAKİNENİN DİLİ — Bölüm 3: Kapıdaki Yabancı."
+        }
+      ],
+      "kod": null,
+      "secim": null,
+      "bulmaca": null,
+      "sonraki": "b3-03"
+    },
+    {
+      "id": "b3-03",
+      "yer": "arsiv",
+      "baslik": "Arşiv · Bir programın son sözü",
+      "kitapRef": "2.2",
+      "satirlar": [
+        {
+          "k": "arsivci",
+          "m": "1970'lerin başı, Bell Laboratuvarları. UNIX büyüyor; 1973 yazında çekirdeği büyük ölçüde C ile yeniden yazılıyor."
+        },
+        {
+          "k": "arsivci",
+          "m": "UNIX'te her program bittiğinde arkasında küçük bir sayı bırakır: **çıkış durumu** (exit status). Komutları çalıştıran kabuk (shell) bu sayıya bakar."
+        },
+        {
+          "k": "arsivci",
+          "m": "Gelenek şudur: 0 \"sorun yok\" demektir; sıfırdan farklı her sayı \"bir şey oldu\" demektir."
+        },
+        {
+          "k": "arsivci",
+          "m": "1978'de Kernighan ve Ritchie'nin *The C Programming Language* kitabı çıkar. İlk programı \"hello, world\" yazar; o yıllarda `main` başına `int` yazmadan, sonuna `return` koymadan yazılabiliyordu."
+        }
+      ],
+      "kod": null,
+      "secim": null,
+      "bulmaca": null,
+      "sonraki": "b3-04"
+    },
+    {
+      "id": "b3-04",
+      "yer": "arsiv",
+      "baslik": "Arşiv · Kilit yeni",
+      "kitapRef": "2.6",
+      "satirlar": [
+        {
+          "k": "arsivci",
+          "m": "1989'da ANSI, 1990'da ISO C'yi standartlaştırır. 1999'daki C99 türü yazmadan bildirimi kaldırır; yalnızca `main` için bir ayrıcalık ekler: `return` yazılmazsa `return 0;` varsayılır."
+        },
+        {
+          "k": "arsivci",
+          "m": "C'nin atası B'de yorumlar `/*` ile açılıp `*/` ile kapanırdı. C bunu aynen aldı."
+        },
+        {
+          "k": "arsivci",
+          "m": "B'nin atası BCPL'de satır sonuna kadar süren `//` yorumu vardı. C++ onu geri getirdi; C de C99 ile resmen kabul etti."
+        },
+        {
+          "k": "arsivci",
+          "m": "Yani bu gece göreceğin kuralların bir kısmı 1970'lerden, bir kısmı 1999'dan. Kapı eski. Kilidi yeni."
+        }
+      ],
+      "kod": null,
+      "secim": null,
+      "bulmaca": null,
+      "sonraki": "b3-05"
+    },
+    {
+      "id": "b3-05",
+      "yer": "main-kapisi",
+      "baslik": "Perde 1 · Tek kapı, tek anahtar",
+      "kitapRef": "2.1",
+      "satirlar": [
+        {
+          "k": "deniz",
+          "m": "İkisi de doğru yazılmış, ikisi de `int main(void)`. Sorun ne?",
+          "d": "dusunceli"
+        },
+        {
+          "k": "kapi",
+          "m": "Programı çalıştırınca ilk olarak `main`'i çağırırım. Programın **giriş noktası** (entry point) odur ve her programda tam olarak bir tane olur.",
+          "d": "notr"
+        },
+        {
+          "k": "bayt",
+          "m": "Kapı Görevlisi \"ilk adımı kim atacak?\" diye sorduğunda tek bir cevap duymalı.",
+          "d": "notr",
+          "bit": "00000001"
+        },
+        {
+          "k": "riza",
+          "m": "Dilek her dosyayı ayrı ayrı çevirdi; ikisi de kendi içinde temiz. İkisini ilk kez yan yana koyan benim. Aynı ad iki kere çıkınca durdum.",
+          "d": "notr"
+        }
+      ],
+      "kod": null,
+      "secim": null,
+      "bulmaca": {
+        "tur": "coktan",
+        "kitapRef": "2.1",
+        "soru": "Bu iki `main` kavgasını hangi istasyon yakaladı?",
+        "secenekler": [
+          "Kâzım (önişleme)",
+          "Dilek (derleme)",
+          "Rıza (bağlama)",
+          "Kapı Görevlisi (çalışma anında)"
+        ],
+        "dogru": 2,
+        "ipucu": "\"multiple definition\" cümlesini kim söyler? Hata parçalar birleşirken mi, tek dosya çevrilirken mi çıkıyor?",
+        "aciklama": "Her `.c` dosyası ayrı derlenir ve tek başına geçerlidir. İki `main`'in çakışması ancak parçalar birleştirilirken, bağlamada (linking) görülür. Program hiç oluşmadığı için Kapı Görevlisi'ne kadar gelemez.",
+        "yanlisTepki": {
+          "0": [
+            {
+              "k": "kazim",
+              "m": "Ben paket açar, not atarım. Kimin kaç tane olduğunu saymam.",
+              "d": "notr"
+            }
+          ],
+          "1": [
+            {
+              "k": "dilek",
+              "m": "Ben her dosyayı ayrı okudum; ikisi de kendi içinde kusursuzdu. Yan yana gelince sorun çıktı.",
+              "d": "dusunceli"
+            }
+          ],
+          "3": [
+            {
+              "k": "bayt",
+              "m": "Mantıklı bir düşünce; ama dosya hiç üretilmedi ki kapıya gelsin.",
+              "d": "dusunceli",
+              "bit": "00000001"
+            }
+          ]
+        },
+        "basari": [
+          {
+            "k": "deniz",
+            "m": "Yani: tek program, tek `main`. İki tane olursa bağlayıcı başlangıcı seçemez ve program hiç oluşmaz.",
+            "d": "sevinc"
+          },
+          {
+            "k": "anlatici",
+            "m": "İki `main` sisin içinde soluklaşıp kayboluyor."
+          }
+        ]
+      },
+      "sonraki": "b3-06"
+    },
+    {
+      "id": "b3-06",
+      "yer": "main-kapisi",
+      "baslik": "Perde 1 · Listede olmayan ad",
+      "kitapRef": "2.7",
+      "satirlar": [
+        {
+          "k": "anlatici",
+          "m": "Kibar yabancı, `Main`, hâlâ bekliyor. Kapı Görevlisi listesini çeviriyor."
+        },
+        {
+          "k": "kapi",
+          "m": "Tek olabilirsin. Ama listede senin adın yok.",
+          "d": "notr"
+        },
+        {
+          "k": "deniz",
+          "m": "Adı Main, liste main diyor. Aynı kelime değil mi?",
+          "d": "saskin"
+        },
+        {
+          "k": "bayt",
+          "m": "Senin için aynı. C için değil. C **büyük-küçük harfe duyarlıdır** (case-sensitive): `main` ile `Main`, `printf` ile `Printf` ayrı adlardır.",
+          "d": "notr",
+          "bit": "00000001"
+        },
+        {
+          "k": "deniz",
+          "m": "\"In function `_start`\" ne? `_start` kim?",
+          "d": "dusunceli"
+        },
+        {
+          "k": "kapi",
+          "m": "İleriki bir konudan bir ayrıntı: programı açınca önce `_start` adlı küçük bir başlangıç kodu çalışır, o `main`'i çağırır. Bağlayıcı `main` adında kimseyi bulamadı.",
+          "d": "notr"
+        },
+        {
+          "k": "riza",
+          "m": "\"undefined reference\" benim cümlem. Bulamadım demek. Dilek sesini çıkarmadı, çünkü `Main` adında bir fonksiyon yazmak serbest.",
+          "d": "notr"
+        }
+      ],
+      "kod": "#include <stdio.h>\n\nint Main(void)\n{\n    printf(\"Kapiyi acin.\\n\");\n    return 0;\n}\n\n/usr/bin/ld: /usr/lib/gcc/x86_64-linux-gnu/13/../../../x86_64-linux-gnu/Scrt1.o: in function `_start':\n(.text+0x1b): undefined reference to `main'\ncollect2: error: ld returned 1 exit status",
+      "secim": null,
+      "bulmaca": {
+        "tur": "hata",
+        "kitapRef": "2.7",
+        "soru": "Rıza'nın rulosundaki dosyada sorunlu satır hangisi?",
+        "kod": "#include <stdio.h>\n\nint Main(void)\n{\n    printf(\"Kapiyi acin.\\n\");\n    return 0;\n}",
+        "hataSatiri": 3,
+        "secenekler": [
+          "`Main` büyük harfle yazılmış; C büyük-küçük harfe duyarlı olduğu için bu `main` değil, programda `main` yok.",
+          "`int` yerine `void` yazılmalıydı; `main` değer döndürmez.",
+          "`printf` için `<stdlib.h>` gerekir.",
+          "`return 0;` başarısızlık bildirir; kapı bu yüzden açılmadı."
+        ],
+        "dogru": 0,
+        "ipucu": "Kapı Görevlisi'nin listesindeki adla bu dosyadaki adı harf harf karşılaştır.",
+        "aciklama": "3. satırdaki `Main`, `main` değildir; C büyük-küçük harfe duyarlıdır. Derleyici bunu sıradan bir fonksiyon sayar. Programda başlangıç noktası `main` olmadığından bağlayıcı \"undefined reference to `main`\" der. Anahtar kelimeler ve standart fonksiyonlar hep küçük harflidir.",
+        "basari": [
+          {
+            "k": "deniz",
+            "m": "Yani: C harfleri tek tek okur. `Main` başka biri.",
+            "d": "sevinc"
+          },
+          {
+            "k": "anlatici",
+            "m": "`Main` şapkasını takıp sise yürüyor."
+          }
+        ]
+      },
+      "sonraki": "b3-07"
+    },
+    {
+      "id": "b3-07",
+      "yer": "main-kapisi",
+      "baslik": "Perde 1 · Kapı formu",
+      "kitapRef": "2.1",
+      "satirlar": [
+        {
+          "k": "kapi",
+          "m": "`int main(void)`. Üç kutu: dönüşte bir tamsayı bırakacaksın (`int`), adın `main`, yanında hiçbir şey getirmiyorsun (`void`).",
+          "d": "notr"
+        },
+        {
+          "k": "deniz",
+          "m": "Örneklerde hep `int main()` görüyorum. Boş parantez de \"hiçbir şey\" değil mi?",
+          "d": "dusunceli"
+        },
+        {
+          "k": "bayt",
+          "m": "C17'ye kadar boş parantez \"**belirtilmemiş**\" demek. Form boş bırakılmış; kontrol eden yok.",
+          "d": "notr",
+          "bit": "00001111"
+        },
+        {
+          "k": "anlatici",
+          "m": "Bayt'ın gösterisi: `selam` boş parantezle yazılmış ama ona üç değer uzatılıyor. `gcc -std=c17 -Wall -Wextra`: ne hata, ne uyarı."
+        },
+        {
+          "k": "bayt",
+          "m": "Parametre sayısı tutmayan böyle bir çağrının ne yapacağını standart söylemiyor.",
+          "d": "gergin",
+          "bit": "00011000"
+        },
+        {
+          "k": "sis",
+          "m": "Pencerenin dışında Sis bir parmak boyu kıyıya yaklaşıyor. Bekliyor."
+        },
+        {
+          "k": "bayt",
+          "m": "`int selam(void)` yazınca Dilek hemen durduruyor: \"too many arguments to function 'selam'\". `(void)` \"hiç parametre yok\" demek; kontrol mümkün.",
+          "d": "sevinc",
+          "bit": "11110000"
+        }
+      ],
+      "kod": "#include <stdio.h>\n\nint selam()\n{\n    return 7;\n}\n\nint main(void)\n{\n    printf(\"%d\\n\", selam(1, 2, 3));\n    return 0;\n}",
+      "secim": {
+        "soru": "Deniz ne sormak istiyor?",
+        "secenekler": [
+          {
+            "m": "C23'te de böyle mi?",
+            "tepki": [
+              {
+                "k": "bayt",
+                "m": "C23'ten itibaren `()` ve `(void)` aynı anlama geliyor. Ama sen C17 öğreniyorsun; `(void)` daha doğru.",
+                "d": "notr",
+                "bit": "00001111"
+              }
+            ]
+          },
+          {
+            "m": "`main` hiç dışarıdan bir şey almaz mı?",
+            "tepki": [
+              {
+                "k": "kapi",
+                "m": "Alabilir: `int main(int argc, char *argv[])`. Komut satırından bilgi alır. O yıldızlar işaretçi; onlara geldiğinde anlatırım.",
+                "d": "notr"
+              }
+            ]
+          },
+          {
+            "m": "Altında ne var? Neden kontrol etmiyor?",
+            "tepki": [
+              {
+                "k": "bayt",
+                "m": "Boş parantez, eski C'den kalan bir kapı: \"ne alacağını söylemiyorum\". Söylenmeyeni Dilek kontrol edemez.",
+                "d": "dusunceli",
+                "bit": "00011000"
+              }
+            ]
+          }
+        ]
+      },
+      "bulmaca": null,
+      "sonraki": "b3-08"
+    },
+    {
+      "id": "b3-08",
+      "yer": "islemci",
+      "baslik": "Perde 2 · Kapı açılıyor",
+      "kitapRef": "2.2",
+      "satirlar": [
+        {
+          "k": "anlatici",
+          "m": "Kapı Görevlisi mührü kırıyor. Kemerin ardında dev bir salon: **Saat**. Görevli bir ad söylüyor: \"main\"."
+        },
+        {
+          "k": "saat",
+          "m": "Göğsündeki ışık hızlanıyor; salon saniyede milyarlarca minik tıkırtıyla doluyor."
+        },
+        {
+          "k": "anlatici",
+          "m": "Duvara yazı düşüyor: `Kapidan gectim.` Sonra `return 0;` satırı parlak bir jetona dönüşüp Kapı Görevlisi'nin kutusuna düşüyor. Tık."
+        },
+        {
+          "k": "kapi",
+          "m": "`kapi`. Durum: 0.",
+          "d": "notr"
+        },
+        {
+          "k": "bayt",
+          "m": "`return` fonksiyonu bitirir ve bir değer geri verir. `main`'in döndürdüğü değer işletim sistemine bırakılır: **durum kodu** (exit code).",
+          "d": "notr",
+          "bit": "00000000"
+        },
+        {
+          "k": "bayt",
+          "m": "Son programın durum kodunu terminalde `echo $?` gösterir.",
+          "d": "sevinc",
+          "bit": "11110000"
+        }
+      ],
+      "kod": "#include <stdio.h>\n\nint main(void)\n{\n    printf(\"Kapidan gectim.\\n\");\n    return 0;\n}\n\n$ ./kapi\nKapidan gectim.\n$ echo $?\n0",
+      "secim": null,
+      "bulmaca": null,
+      "sonraki": "b3-09"
+    },
+    {
+      "id": "b3-09",
+      "yer": "main-kapisi",
+      "baslik": "Perde 2 · Neden sıfır?",
+      "kitapRef": "2.2",
+      "satirlar": [
+        {
+          "k": "deniz",
+          "m": "Dur, bende bir şey ters dönüyor. Sıfır \"hiç\" demek değil mi? Hiç başarı yok gibi.",
+          "d": "saskin"
+        },
+        {
+          "k": "kapi",
+          "m": "Ben bu jetona \"kazandın mı?\" diye bakmıyorum. \"**Ne kadar sorun var?**\" diye bakıyorum.",
+          "d": "notr"
+        },
+        {
+          "k": "bayt",
+          "m": "Bir işin yolunda gitmesinin tek yolu var: hiçbir şeyin ters gitmemesi. Ters gitmesinin yüz yolu var. Tek iyi habere tek sayı ayrılmış: 0.",
+          "d": "dusunceli",
+          "bit": "00000000"
+        },
+        {
+          "k": "kapi",
+          "m": "Program 0'dan farklı bir değer döndürürse \"bir sorun oldu\" anlarım. Genelde 1 kullanılır.",
+          "d": "notr"
+        },
+        {
+          "k": "deniz",
+          "m": "Ama başka yerlerde 0... Neyse, onu sonra soracağım.",
+          "d": "dusunceli"
+        },
+        {
+          "k": "bayt",
+          "m": "O başka bir kapının meselesi; Sezon 2'de oraya da gideceğiz. Bu kapıda 0 bir evet-hayır değil, bir sayım.",
+          "d": "notr",
+          "bit": "00001111"
+        },
+        {
+          "k": "kapi",
+          "m": "Okunaklı adlar da var: `<stdlib.h>` getirirsen `EXIT_SUCCESS` ve `EXIT_FAILURE` etiketlerini kullanabilirsin.",
+          "d": "notr"
+        },
+        {
+          "k": "deniz",
+          "m": "Yani: 0 başarı, 0'dan farklı (genelde 1) sorun. Bu bir doğru-yanlış cevabı değil, sorun bildirimi.",
+          "d": "sevinc"
+        }
+      ],
+      "kod": "#include <stdio.h>\n#include <stdlib.h>\n\nint main(void)\n{\n    printf(\"Okunakli ret.\\n\");\n    return EXIT_FAILURE;\n}\n\n$ ./exitf\nOkunakli ret.\n$ echo $?\n1",
+      "secim": null,
+      "bulmaca": null,
+      "sonraki": "b3-10"
+    },
+    {
+      "id": "b3-10",
+      "yer": "main-kapisi",
+      "baslik": "Perde 2 · Tek baytlık kutu",
+      "kitapRef": "2.2",
+      "satirlar": [
+        {
+          "k": "anlatici",
+          "m": "Jeton kutusunun üstünde sekiz minik pencere. Bayt kutuya çıkıp kendini aynada görür gibi inceliyor."
+        },
+        {
+          "k": "bayt",
+          "m": "Bu kutu... bana benziyor.",
+          "d": "saskin",
+          "bit": "10000001"
+        },
+        {
+          "k": "kapi",
+          "m": "İleriki bir konudan: Linux ve macOS'ta kabuk durum kodunun yalnızca son 8 bitini görür. Kutum tek bayt, 0'dan 255'e.",
+          "d": "notr"
+        },
+        {
+          "k": "deniz",
+          "m": "Ya 256 döndürürsem?",
+          "d": "dusunceli"
+        },
+        {
+          "k": "kapi",
+          "m": "Sekiz pencereye sığmaz; kutuda 0 kalır. `return 256;` sonrası `echo $?` 0 gösterir.",
+          "d": "notr"
+        },
+        {
+          "k": "bayt",
+          "m": "Bir sorun \"sorun yok\" gibi görünür. Durum kodlarını küçük tut; genelde 0 ve 1 yeter.",
+          "d": "gergin",
+          "bit": "00000000"
+        }
+      ],
+      "kod": "$ ./r256\n$ echo $?\n0",
+      "secim": null,
+      "bulmaca": {
+        "tur": "bit",
+        "kitapRef": "2.2",
+        "soru": "Bir program `return 42;` ile bitti. Bayt'ın lambalarını, Kapı Görevlisi'nin tek baytlık kutusunda görünecek 42'yi gösterecek şekilde yak.",
+        "baslangic": "00000000",
+        "hedef": "00101010",
+        "ipucu": "Lambaların değerleri soldan sağa 128, 64, 32, 16, 8, 4, 2, 1. Toplamı 42 olacak lambaları seç.",
+        "aciklama": "42 = 32 + 8 + 2, yani `00101010`. 42, 0–255 aralığında olduğu için kutuya olduğu gibi sığar; `echo $?` 42 gösterir. Durum kodu 0 değil, yani kabuk bunu \"bir sorun oldu\" diye okur.",
+        "basari": [
+          {
+            "k": "bayt",
+            "m": "Kırk iki. Kutuya tam oturdu.",
+            "d": "sevinc",
+            "bit": "00101010"
+          },
+          {
+            "k": "deniz",
+            "m": "Yani: durum kodu Kapı Görevlisi'nin defterine geçen küçük bir sayı; Linux'ta bir bayta sığmalı.",
+            "d": "sevinc"
+          }
+        ]
+      },
+      "sonraki": "b3-11"
+    },
+    {
+      "id": "b3-11",
+      "yer": "islemci",
+      "baslik": "Perde 2 · Unutulan son söz",
+      "kitapRef": "2.2",
+      "satirlar": [
+        {
+          "k": "anlatici",
+          "m": "Saat'in salonuna Deniz'in bir denemesi geliyor. Son satırdan sonra `return` yok."
+        },
+        {
+          "k": "deniz",
+          "m": "Kutuya ne düşecek? Belki hiçbir şey. Belki çöp.",
+          "d": "gergin"
+        },
+        {
+          "k": "saat",
+          "m": "Işık son satırı geçip kapanış süslü parantezine ulaşıyor. Bir an duruyor."
+        },
+        {
+          "k": "bayt",
+          "m": "Bekle. Bu `main`.",
+          "d": "dusunceli",
+          "bit": "00001111"
+        }
+      ],
+      "kod": "#include <stdio.h>\n\nint main(void)\n{\n    printf(\"return yazmadim.\\n\");\n}",
+      "secim": null,
+      "bulmaca": {
+        "tur": "cikti",
+        "kitapRef": "2.2",
+        "soru": "Bu program `gcc -std=c17 -Wall -Wextra` ile derlenip çalıştırılıyor, ardından `echo $?` yazılıyor. Terminalde ne görünür?",
+        "kod": "#include <stdio.h>\n\nint main(void)\n{\n    printf(\"return yazmadim.\\n\");\n}",
+        "secenekler": [
+          "`return yazmadim.` ve ardından tahmin edilemeyen bir sayı",
+          "`return yazmadim.` ve ardından `0`",
+          "Derlenmez; `return` eksik olduğu için hata verir",
+          "`return yazmadim.` ve ardından `1`"
+        ],
+        "dogru": 1,
+        "ipucu": "C99'dan beri yalnızca bir fonksiyona tanınan bir ayrıcalık var.",
+        "aciklama": "C99'dan beri yalnızca `main` için özel bir kural vardır: `return` yazılmazsa derleyici `return 0;` varsayar. Bu yüzden çıktı `return yazmadim.` ve `echo $?` için 0'dır. Bu kural başka `int` fonksiyonlar için geçerli değildir.",
+        "yanlisTepki": {
+          "0": [
+            {
+              "k": "bayt",
+              "m": "Başka bir fonksiyonda bu endişe yerinde olurdu. Ama `main` için C99 bir ayrıcalık tanıyor.",
+              "d": "dusunceli",
+              "bit": "00001111"
+            }
+          ],
+          "2": [
+            {
+              "k": "dilek",
+              "m": "`main`'de `return`'ün eksikliği hata değil. Kural bunu açıkça karşılıyor.",
+              "d": "notr"
+            }
+          ],
+          "3": [
+            {
+              "k": "kapi",
+              "m": "1 \"sorun oldu\" demek. Bu program bir sorun bildirmedi.",
+              "d": "notr"
+            }
+          ]
+        },
+        "basari": [
+          {
+            "k": "anlatici",
+            "m": "Jeton düşüyor. Tık. Üstünde 0."
+          },
+          {
+            "k": "kapi",
+            "m": "`return yazmadim.` Durum: 0.",
+            "d": "notr"
+          }
+        ]
+      },
+      "sonraki": "b3-12"
+    },
+    {
+      "id": "b3-12",
+      "yer": "islemci",
+      "baslik": "Perde 2 · Ayrıcalık kimin?",
+      "kitapRef": "2.2",
+      "satirlar": [
+        {
+          "k": "deniz",
+          "m": "Bu kural her fonksiyonda geçerli mi?",
+          "d": "dusunceli"
+        },
+        {
+          "k": "bayt",
+          "m": "Hayır, bu bir `main` ayrıcalığı. Başka bir `int` fonksiyonda `return`'ü unutursan hatalı sonuç alırsın.",
+          "d": "notr",
+          "bit": "00000001"
+        },
+        {
+          "k": "dilek",
+          "m": "\"control reaches end of non-void function\": `yedi` dönüşte bir sayı vaat etmiş, ama bir şey bırakmadan bitmiş.",
+          "d": "kizgin"
+        },
+        {
+          "k": "sis",
+          "m": "Salon kapısının altından ince bir Sis şeridi süzülüyor."
+        },
+        {
+          "k": "bayt",
+          "m": "O boş elden gelen değeri kullanmak Sis'e açılan bir kapı. Uyarı geldiyse ciddiye al.",
+          "d": "gergin",
+          "bit": "00011000"
+        },
+        {
+          "k": "deniz",
+          "m": "Yani: `return` yazılmazsa 0 varsayımı yalnız `main`'e özel. Başka fonksiyonlarda `return`'ü ben yazmalıyım.",
+          "d": "sevinc"
+        }
+      ],
+      "kod": "#include <stdio.h>\n\nint yedi(void)\n{\n    printf(\"Yedi hesaplandi.\\n\");\n}\n\nint main(void)\n{\n    printf(\"%d\\n\", yedi());\n    return 0;\n}\n\nunut.c: In function 'yedi':\nunut.c:6:1: warning: control reaches end of non-void function [-Wreturn-type]\n    6 | }\n      | ^",
+      "secim": null,
+      "bulmaca": null,
+      "sonraki": "b3-13"
+    },
+    {
+      "id": "b3-13",
+      "yer": "gumruk",
+      "baslik": "Perde 3 · Tanıtım kartları",
+      "kitapRef": "2.3",
+      "satirlar": [
+        {
+          "k": "anlatici",
+          "m": "Kâzım'ın gümrük kulübesi. Duvarlar çekmece dolu: `stdio.h`, `stdlib.h`, `math.h`..."
+        },
+        {
+          "k": "deniz",
+          "m": "`#include <stdio.h>` yazınca `printf`'in kendisini mi getirdin?",
+          "d": "dusunceli"
+        },
+        {
+          "k": "kazim",
+          "m": "Hayır. Getirdiğim bu: tanıtım kartı; üstünde adı, ne aldığı, ne döndürdüğü yazar.",
+          "d": "notr"
+        },
+        {
+          "k": "kazim",
+          "m": "Gövdesi yok. Gövde kütüphanede, Rıza'nın deposunda.",
+          "d": "notr"
+        },
+        {
+          "k": "bayt",
+          "m": "**Başlık dosyası** (header file, `.h`) bu kartların destesi: içinde fonksiyonların **bildirimleri** var.",
+          "d": "notr",
+          "bit": "00001111"
+        },
+        {
+          "k": "deniz",
+          "m": "Rıza sonunda bulup bağlıyorsa kart neden gerekli?",
+          "d": "dusunceli"
+        },
+        {
+          "k": "kazim",
+          "m": "Dilek'e sor. O metni yukarıdan aşağı okur. Bir adı kullanmadan önce kiminle konuştuğunu bilmek ister.",
+          "d": "notr"
+        }
+      ],
+      "kod": null,
+      "secim": null,
+      "bulmaca": null,
+      "sonraki": "b3-14"
+    },
+    {
+      "id": "b3-14",
+      "yer": "tercume",
+      "baslik": "Perde 3 · Kartsız bir yabancı",
+      "kitapRef": "2.3",
+      "satirlar": [
+        {
+          "k": "anlatici",
+          "m": "Tercüme odası. Dilek'in önünde `#include` satırı olmayan bir dosya."
+        },
+        {
+          "k": "dilek",
+          "m": "Kim bu `printf`? Kaç değer alır, ne döndürür, bilmiyorum. Kontrol edemem.",
+          "d": "kizgin"
+        },
+        {
+          "k": "dilek",
+          "m": "Notumda yazıyor bile: \"`<stdio.h>`'yi ekle.\" Kart elimde olsa doğru sayıda ve türde değer verip vermediğini kontrol ederdim.",
+          "d": "notr"
+        },
+        {
+          "k": "deniz",
+          "m": "Yani: derleyici bir fonksiyonu çağırmadan önce tanımalı. Başlık dosyası bu tanışmayı sağlıyor; gövde kütüphanede kalıyor.",
+          "d": "sevinc"
+        }
+      ],
+      "kod": "int main(void)\n{\n    printf(\"Merhaba\\n\");\n    return 0;\n}\n\nnoinc.c:3:5: warning: implicit declaration of function 'printf' [-Wimplicit-function-declaration]\nnoinc.c:1:1: note: include '<stdio.h>' or provide a declaration of 'printf'",
+      "secim": null,
+      "bulmaca": null,
+      "sonraki": "b3-15"
+    },
+    {
+      "id": "b3-15",
+      "yer": "gumruk",
+      "baslik": "Perde 3 · Köşeli mi, tırnaklı mı?",
+      "kitapRef": "2.3",
+      "satirlar": [
+        {
+          "k": "anlatici",
+          "m": "Kâzım'ın kulübesinde iki kapı: `< >` işaretlisi devlet arşivine, `\" \"` işaretlisi Deniz'in proje klasörüne açılıyor."
+        },
+        {
+          "k": "kazim",
+          "m": "`#include <dosya.h>` dersen sistemin standart klasörlerine giderim. Standart kütüphane oradadır.",
+          "d": "notr"
+        },
+        {
+          "k": "kazim",
+          "m": "`#include \"dosya.h\"` dersen önce senin klasörüne bakarım. Kendi yazdığın başlıklar içindir.",
+          "d": "notr"
+        },
+        {
+          "k": "deniz",
+          "m": "Ya dosya yoksa?",
+          "d": "dusunceli"
+        },
+        {
+          "k": "bayt",
+          "m": "\"No such file\": önişlemenin cümlesi. Hata mesajı hangi istasyondan geldiğini söyler.",
+          "d": "notr",
+          "bit": "00001111"
+        },
+        {
+          "k": "anlatici",
+          "m": "Duvardaki çekmeceler karışmış. Kartlar yanlış yerlerde."
+        }
+      ],
+      "kod": "nof.c:1:10: fatal error: harita.h: No such file or directory\n    1 | #include \"harita.h\"\n      |          ^~~~~~~~~~\ncompilation terminated.",
+      "secim": null,
+      "bulmaca": {
+        "tur": "eslestir",
+        "kitapRef": "2.3",
+        "soru": "Kâzım'ın çekmecelerini düzelt: her başlık dosyasını içindeki kartla eşleştir.",
+        "ciftler": [
+          [
+            "<stdio.h>",
+            "printf"
+          ],
+          [
+            "<stdlib.h>",
+            "EXIT_FAILURE"
+          ],
+          [
+            "<math.h>",
+            "sqrt"
+          ],
+          [
+            "<limits.h>",
+            "INT_MAX"
+          ],
+          [
+            "<stdbool.h>",
+            "bool"
+          ]
+        ],
+        "ipucu": "Başlığın adı ne iş yaptığını söyler: std-io giriş/çıkış, std-lib genel araçlar, limits sınırlar.",
+        "aciklama": "`<stdio.h>` giriş/çıkış (`printf`), `<stdlib.h>` genel araçlar ve programı sonlandırma (`EXIT_FAILURE`), `<math.h>` matematik (`sqrt`), `<limits.h>` türlerin sınırları (`INT_MAX`), `<stdbool.h>` `bool`, `true`, `false` içindir.",
+        "basari": [
+          {
+            "k": "kazim",
+            "m": "Çekmeceler yerinde. Çayın tazelendi.",
+            "d": "sevinc"
+          },
+          {
+            "k": "deniz",
+            "m": "Yani: `< >` sistem klasörleri için, `\" \"` önce benim klasörüm için.",
+            "d": "sevinc"
+          }
+        ]
+      },
+      "sonraki": "b3-16"
+    },
+    {
+      "id": "b3-16",
+      "yer": "gumruk",
+      "baslik": "Perde 3 · Noktalı virgül kimin işi?",
+      "kitapRef": "2.4",
+      "satirlar": [
+        {
+          "k": "anlatici",
+          "m": "Kâzım tezgâha bir paket koyuyor. Etikette: `#include <stdio.h>;`"
+        },
+        {
+          "k": "kazim",
+          "m": "Bu sondaki noktalı virgül ne?",
+          "d": "saskin"
+        },
+        {
+          "k": "deniz",
+          "m": "Her satır `;` ile biter diye öğrendim sanırım.",
+          "d": "dusunceli"
+        },
+        {
+          "k": "kazim",
+          "m": "Her **deyim** biter. `#` satırları **önişlemci yönergeleri** (preprocessor directives): C kodu değil, derlemeden önce bana verilen talimatlar.",
+          "d": "notr"
+        },
+        {
+          "k": "kazim",
+          "m": "Bu sefer uyarıp geçtim, ama benim satırlarımın sonuna `;` konmaz. En sık görecekleriniz `#include` ve `#define`.",
+          "d": "notr"
+        },
+        {
+          "k": "bayt",
+          "m": "**Deyim** (statement) tek bir talimattır ve cümlenin sonundaki nokta gibi `;` ile biter. Kâzım'ın satırları cümle değil, kargo talimatı.",
+          "d": "notr",
+          "bit": "00001111"
+        }
+      ],
+      "kod": "nv.c:1:19: warning: extra tokens at end of #include directive\n    1 | #include <stdio.h>;\n      |                   ^",
+      "secim": null,
+      "bulmaca": null,
+      "sonraki": "b3-17"
+    },
+    {
+      "id": "b3-17",
+      "yer": "tercume",
+      "baslik": "Perde 3 · Tek satırlık program",
+      "kitapRef": "2.5",
+      "satirlar": [
+        {
+          "k": "dilek",
+          "m": "Senin titizlikle girintilediğin programı tek satıra yazdım. Bunu da çevirdim, çalışıyor.",
+          "d": "notr"
+        },
+        {
+          "k": "deniz",
+          "m": "Girinti hiç yok. Python'da bu çökerdi.",
+          "d": "saskin"
+        },
+        {
+          "k": "dilek",
+          "m": "Ben boşluklara ve satır sonlarına bakmam. Bir **bloğun** (block) sınırını `{` ve `}` çizer. Kapanış `}`'den sonra genelde `;` gelmez.",
+          "d": "notr"
+        },
+        {
+          "k": "bayt",
+          "m": "Girinti (indentation) insanlar için. Dilek'e göre anlamı yok; ama yarın bu kodu sen okuyacaksın.",
+          "d": "notr",
+          "bit": "00001111"
+        },
+        {
+          "k": "deniz",
+          "m": "Yani: Python'da girinti bloğu belirliyor, C'de `{}` belirliyor. Girinti benim gözüm için.",
+          "d": "sevinc"
+        }
+      ],
+      "kod": "#include <stdio.h>\nint main(void){printf(\"Tek satir.\\n\");return 0;}\n\n$ ./tek\nTek satir.",
+      "secim": null,
+      "bulmaca": null,
+      "sonraki": "b3-18"
+    },
+    {
+      "id": "b3-18",
+      "yer": "gumruk",
+      "baslik": "Perde 3 · Çöp kutusu",
+      "kitapRef": "2.6",
+      "satirlar": [
+        {
+          "k": "anlatici",
+          "m": "Kâzım, Deniz'in programındaki notları tek tek koparıp çöp kutusuna atıyor."
+        },
+        {
+          "k": "deniz",
+          "m": "Notlarım! Onları ben yazdım.",
+          "d": "kizgin"
+        },
+        {
+          "k": "kazim",
+          "m": "Senin için yazdın. Dilek'in işine yaramaz. Ona giden paket bu: notsuz.",
+          "d": "notr"
+        },
+        {
+          "k": "bayt",
+          "m": "**Yorum** (comment), derleyicinin yok saydığı, insanlar için yazılmış not. `//` satır sonuna kadar sürer (C99), `/* ... */` birden çok satırı kapsar.",
+          "d": "notr",
+          "bit": "00001111"
+        },
+        {
+          "k": "kazim",
+          "m": "İyi not kodun **ne** yaptığını değil, **neden** öyle yapıldığını anlatır. `// 0 döndür` yazma; onu kod zaten söylüyor.",
+          "d": "notr"
+        },
+        {
+          "k": "anlatici",
+          "m": "Kâzım bir paket daha açıyor. Bu sefer yüzü değişiyor."
+        }
+      ],
+      "kod": "// Kapi Gorevlisi'ne not: her sey yolunda.\nint main(void)\n{\n    /* 0 donduruyoruz, cunku\n       0 = sorun yok demek. */\n    return 0; // basari\n}\n\n$ gcc -E -P yorum.c\nint main(void)\n{\n    return 0;\n}",
+      "secim": null,
+      "bulmaca": {
+        "tur": "hata",
+        "kitapRef": "2.6",
+        "soru": "Bu programda Dilek'in durduğu satır hangisi?",
+        "kod": "#include <stdio.h>\n\nint main(void)\n{\n    /* Dis not\n       /* ic not */\n       burasi artik yorum degil */\n    printf(\"Merhaba\\n\");\n    return 0;\n}",
+        "hataSatiri": 7,
+        "secenekler": [
+          "`/* */` iç içe konamaz: ilk `*/` yorumu 6. satırda bitirir; 7. satırdaki metin C kodu sanılır.",
+          "Yorumların içinde Türkçe kelime olamaz.",
+          "`/*` ile açılan yorum aynı satırda kapanmalıdır.",
+          "`printf`'ten önce yorum olduğu için `printf` görmezden gelinir."
+        ],
+        "dogru": 0,
+        "ipucu": "Kâzım yorumu kaçıncı `*/`'yi görünce bitirir?",
+        "aciklama": "`/* ... */` iç içe konamaz: ilk `*/` yorumu bitirir. Kâzım yorumu 6. satırın sonunda keser; \"burasi artik yorum degil */\" Dilek'e C kodu olarak gider ve `unknown type name 'burasi'` hatası çıkar. gcc ayrıca `\"/*\" within comment` diye uyarır.",
+        "yanlisTepki": {
+          "1": [
+            {
+              "k": "kazim",
+              "m": "Notun dili umurumda değil, hepsini atarım. Sorun nerede bittiği.",
+              "d": "notr"
+            }
+          ],
+          "2": [
+            {
+              "k": "bayt",
+              "m": "`/* */` birden çok satıra yayılabilir; ilk paketteki not da öyleydi.",
+              "d": "dusunceli",
+              "bit": "00001111"
+            }
+          ],
+          "3": [
+            {
+              "k": "dilek",
+              "m": "`printf` satırına hiç gelemedim; ondan önce takıldım.",
+              "d": "notr"
+            }
+          ]
+        },
+        "basari": [
+          {
+            "k": "kazim",
+            "m": "Notun içine not koyma. İlk kapanışı gördüğüm an makası atarım.",
+            "d": "notr"
+          },
+          {
+            "k": "deniz",
+            "m": "Yani: yorumları önişlemci siler, `/* */` iç içe olmaz, iyi yorum \"neden\"i anlatır.",
+            "d": "sevinc"
+          }
+        ]
+      },
+      "sonraki": "b3-19"
+    },
+    {
+      "id": "b3-19",
+      "yer": "main-kapisi",
+      "baslik": "Kapanış · Defterdeki satır",
+      "kitapRef": "2.2",
+      "satirlar": [
+        {
+          "k": "anlatici",
+          "m": "Gün doğuyor. Deniz Kapı Görevlisi'nin defterinin son sayfasında bir satırda duruyor: aynı program, her gece başka bir durum kodu."
+        },
+        {
+          "k": "deniz",
+          "m": "Aynı kod. Ama bıraktığı sayı her gece değişiyor: 0, 0, 112, 0, 64.",
+          "d": "gergin"
+        },
+        {
+          "k": "kapi",
+          "m": "Ben bırakılanı yazarım. Neden değiştiğini bilmem.",
+          "d": "notr"
+        },
+        {
+          "k": "bayt",
+          "m": "Bu programın adresi... Bellek Sokağı'nda.",
+          "d": "gergin",
+          "bit": "00000001"
+        },
+        {
+          "k": "deniz",
+          "m": "Senin sokağın.",
+          "d": "dusunceli"
+        },
+        {
+          "k": "bayt",
+          "m": "Benim sokağım.",
+          "d": "dusunceli",
+          "bit": "00011000"
+        },
+        {
+          "k": "sis",
+          "m": "Sokak lambalarının dizildiği uzun yokuşta, lambaların arasında ince, alçak bir Sis."
+        },
+        {
+          "k": "deniz",
+          "m": "O zaman oraya gidiyoruz.",
+          "d": "notr"
+        }
+      ],
+      "kod": "kiraci   durum: 0\nkiraci   durum: 0\nkiraci   durum: 112\nkiraci   durum: 0\nkiraci   durum: 64",
+      "secim": null,
+      "bulmaca": null,
+      "sonraki": null
+    }
+  ],
+  "akilda": [
+    "Program `main`'den başlar; bir programda tam olarak bir `main` olur. `int main(void)` en doğru biçimdir; C17'de `()` \"belirtilmemiş\" demektir.",
+    "`return 0;` başarı, 0'dan farklı değer (genelde 1) sorun demektir; `EXIT_SUCCESS`/`EXIT_FAILURE` okunaklı alternatiflerdir. `return` yazılmazsa 0 varsayımı yalnızca `main` içindir.",
+    "`#include` derleyiciye fonksiyonları tanıtır: başlık bildirimi taşır, gövde kütüphanededir. `< >` sistem, `\" \"` kendi dosyaların için.",
+    "`#` satırlarının sonuna `;` konmaz; deyimlerin sonuna konur.",
+    "Blokları girinti değil `{}` belirler.",
+    "Yorumları önişlemci siler ve `/* */` iç içe olmaz. C büyük-küçük harfe duyarlıdır: `Main`, `main` değildir."
+  ],
+  "fragman": "Bellek Sokağı: her ev tek bayt. Bayt yıllar sonra evinin önünde. Ve boş sanılan bir evde, önceki kiracının eşyaları duruyor."
+}

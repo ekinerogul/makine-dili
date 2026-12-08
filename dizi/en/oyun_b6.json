@@ -1,0 +1,1031 @@
+{
+  "no": 6,
+  "ad": "The Floating Point",
+  "kitap": [
+    "4.5",
+    "4.6",
+    "4.7",
+    "4.8",
+    "4.9"
+  ],
+  "ozet": "Season finale. Cents are vanishing from the jeweler's scale, and at the ID office every letter carries a number. At the Shore Lighthouse, Deniz looks for the answer to the season's biggest question.",
+  "baslangic": "b6-01",
+  "sahneler": [
+    {
+      "id": "b6-01",
+      "yer": "carsi",
+      "baslik": "Cold open · The floating-point jeweler",
+      "kitapRef": "4.5",
+      "satirlar": [
+        {
+          "k": "anlatici",
+          "m": "A warmly lit shop in the far corner of the bazaar. The sign reads: FLOATING POINT · WE WEIGH THE VERY LARGE AND THE VERY SMALL."
+        },
+        {
+          "k": "anlatici",
+          "m": "0.1 grams of gold dust on the left pan, 0.2 grams next to it. A 0.3-gram ingot on the right pan. The scale doesn't balance; the needle drifts, barely visibly."
+        },
+        {
+          "k": "deniz",
+          "m": "0.1 plus 0.2. I learned this in primary school. Why isn't it balanced?",
+          "d": "saskin"
+        },
+        {
+          "k": "bayt",
+          "m": "The jeweler tries the same thing every morning, with the same result every morning. That's how the cents go missing.",
+          "d": "gergin",
+          "bit": "00100100"
+        },
+        {
+          "k": "anlatici",
+          "m": "In the ledger, in red ink: `0.1 + 0.2 = 0.30000000000000004`."
+        },
+        {
+          "k": "deniz",
+          "m": "Where did the 4 at the end come from?",
+          "d": "dusunceli"
+        },
+        {
+          "k": "bayt",
+          "m": "This shop's secret. And the season's last case.",
+          "d": "notr",
+          "bit": "01000000"
+        }
+      ],
+      "kod": null,
+      "secim": null,
+      "bulmaca": null,
+      "sonraki": "b6-02"
+    },
+    {
+      "id": "b6-02",
+      "yer": "arsiv",
+      "baslik": "Archive · The search for a common language",
+      "kitapRef": "4.6",
+      "satirlar": [
+        {
+          "k": "arsivci",
+          "m": "Before the 1960s, every computer maker encoded letters with its own numbers. One machine's \"A\" was another machine's meaningless symbol."
+        },
+        {
+          "k": "arsivci",
+          "m": "In 1963, the American standards body published ASCII. With the 1967 revision, the table took its present form, and lowercase letters found their place. Capital A is 65, lowercase a 97, the digit zero 48."
+        },
+        {
+          "k": "arsivci",
+          "m": "For decimal numbers, too, every maker used its own format. In 1985 the IEEE 754 standard was published; today almost every processor uses the IEEE 754 formats, 4 bytes for `float` and 8 for `double`."
+        },
+        {
+          "k": "arsivci",
+          "m": "UTF-8, designed in 1992, encodes all the world's writing while keeping ASCII characters at a single byte; letters such as ç, ş and ğ get more than one byte."
+        },
+        {
+          "k": "deniz",
+          "m": "Every letter in my name is in ASCII. But ş doesn't fit in a single box.",
+          "d": "dusunceli"
+        }
+      ],
+      "kod": null,
+      "secim": null,
+      "bulmaca": null,
+      "sonraki": "b6-03"
+    },
+    {
+      "id": "b6-03",
+      "yer": "carsi",
+      "baslik": "Act 1 · Why can't 0.1 be written exactly?",
+      "kitapRef": "4.5",
+      "satirlar": [
+        {
+          "k": "bayt",
+          "m": "A question: divide 1 by 3 and write it in decimal.",
+          "d": "notr",
+          "bit": "00000011"
+        },
+        {
+          "k": "deniz",
+          "m": "0.3333... It never ends. I'd have to cut it off somewhere.",
+          "d": "dusunceli"
+        },
+        {
+          "k": "bayt",
+          "m": "The computer keeps numbers in binary. In the same way that you can't write 1/3 exactly, it can't write 0.1 exactly in binary. Where it cuts, a tiny crumb is left over.",
+          "d": "notr",
+          "bit": "00000011"
+        },
+        {
+          "k": "anlatici",
+          "m": "Byte opens the panel behind the scale's display; inside, the 64 lamps where `0.1` is actually stored blink on and off. The values were verified with python in the IEEE 754 `double` format."
+        },
+        {
+          "k": "deniz",
+          "m": "The sum is a little above, and 0.3 itself is a little below. They don't land in the same box.",
+          "d": "saskin"
+        },
+        {
+          "k": "bayt",
+          "m": "In memory the sum is `3FD3333333333334`, and 0.3 is `3FD3333333333333`. Of the 64 bits, only the very end differs.",
+          "d": "dusunceli",
+          "bit": "00110100"
+        }
+      ],
+      "kod": "0.1  stored as:      0.1000000000000000055511151231257827...\n0.2  stored as:      0.2000000000000000111022302462515654...\n0.1 + 0.2 result:    0.3000000000000000444089209850062616...\n0.3  stored as:      0.2999999999999999888977697537484345...",
+      "secim": null,
+      "bulmaca": null,
+      "sonraki": "b6-04"
+    },
+    {
+      "id": "b6-04",
+      "yer": "carsi",
+      "baslik": "Act 1 · The scale's answer",
+      "kitapRef": "4.5",
+      "satirlar": [
+        {
+          "k": "bayt",
+          "m": "Let's ask a C program. `==` gives `1` if two values are equal, `0` if not.",
+          "d": "notr",
+          "bit": "00000001"
+        },
+        {
+          "k": "deniz",
+          "m": "Then the rule is: don't compare two decimal numbers with `==`.",
+          "d": "dusunceli"
+        },
+        {
+          "k": "bayt",
+          "m": "Instead, you check whether the difference between them is smaller than a very small number. That measurement needs conditions; a job for Season 2.",
+          "d": "notr",
+          "bit": "00000001"
+        },
+        {
+          "k": "deniz",
+          "m": "So: 0.1 can't be written exactly in binary, so `0.1 + 0.2` doesn't come to exactly `0.3`. Don't compare decimal numbers with `==`.",
+          "d": "dusunceli"
+        }
+      ],
+      "kod": "#include <stdio.h>\n\nint main(void)\n{\n    double a = 0.1;\n    double b = 0.2;\n    double sum = a + b;\n    printf(\"%d\\n\", sum == 0.3);\n    return 0;\n}\n\n$ ./jeweler\n0",
+      "secim": null,
+      "bulmaca": {
+        "tur": "cikti",
+        "soru": "What do these lines print?",
+        "kod": "double sum = 0.1 + 0.2;\nprintf(\"%d\\n\", sum == 0.3);",
+        "secenekler": [
+          "1",
+          "0",
+          "0.3",
+          "It doesn't compile"
+        ],
+        "dogru": 1,
+        "yanlisTepki": {
+          "0": [
+            {
+              "k": "bayt",
+              "m": "In math they're equal. But in memory they're two different patterns: ...34 and ...33.",
+              "d": "notr",
+              "bit": "00000001"
+            }
+          ],
+          "2": [
+            {
+              "k": "bayt",
+              "m": "`==` is a comparison; its result is an integer, 1 or 0. `%d` prints it.",
+              "d": "notr",
+              "bit": "00000001"
+            }
+          ],
+          "3": [
+            {
+              "k": "bayt",
+              "m": "It compiles. The problem isn't the compiler; it's how 0.1 is written in binary.",
+              "d": "notr",
+              "bit": "00000001"
+            }
+          ]
+        },
+        "ipucu": "Remember the scale's needle.",
+        "aciklama": "0.1 and 0.2 can't be written exactly in binary; their sum isn't bit-for-bit the same as the value stored for `0.3`. That's why `==` gives 0. This is not undefined behavior; it prints 0 every time. Decimal numbers aren't compared with `==`.",
+        "basari": [
+          {
+            "k": "deniz",
+            "m": "Zero. The scale wasn't lying; it was speaking binary.",
+            "d": "sevinc"
+          },
+          {
+            "k": "bayt",
+            "m": "The case's first clue.",
+            "d": "sevinc",
+            "bit": "11110000"
+          }
+        ],
+        "kitapRef": "4.5"
+      },
+      "sonraki": "b6-05"
+    },
+    {
+      "id": "b6-05",
+      "yer": "carsi",
+      "baslik": "Act 1 · Two scales",
+      "kitapRef": "4.5",
+      "satirlar": [
+        {
+          "k": "anlatici",
+          "m": "Two scales in the back room: a 4-byte FLOAT and an 8-byte DOUBLE."
+        },
+        {
+          "k": "bayt",
+          "m": "These are called floating-point numbers: the position of the point floats depending on how big the number is. With the same bytes you can weigh a galaxy or a speck of dust, but the number of digits is limited.",
+          "d": "notr",
+          "bit": "00001000"
+        },
+        {
+          "k": "bayt",
+          "m": "`float`: 4 bytes, about 6–7 reliable digits. `double`: 8 bytes, about 15–16 digits.",
+          "d": "notr",
+          "bit": "00000100"
+        },
+        {
+          "k": "deniz",
+          "m": "`float` can't tell 16777217 from 16777216. `double` can.",
+          "d": "saskin"
+        },
+        {
+          "k": "bayt",
+          "m": "Look at the constants too: `98.6` is a `double` constant; if you want a `float`, you write `98.6f`. `98.6f` sits in memory as 98.59999847…; that's why the two don't come out equal.",
+          "d": "dusunceli",
+          "bit": "00000100"
+        },
+        {
+          "k": "deniz",
+          "m": "Decimal constants are `double` by default. Then it's `double` unless there's a reason not to.",
+          "d": "dusunceli"
+        }
+      ],
+      "kod": "#include <stdio.h>\n\nint main(void)\n{\n    float f = 16777217.0f;\n    double d = 16777217.0;\n    printf(\"%d\\n\", f == 16777216.0f);\n    printf(\"%d\\n\", d == 16777216.0);\n    printf(\"%d\\n\", 98.6f == 98.6);\n    return 0;\n}\n\n$ ./two_scales\n1\n0\n0",
+      "secim": {
+        "soru": "What does Deniz ask?",
+        "secenekler": [
+          {
+            "m": "Why \"floating\" point?",
+            "tepki": [
+              {
+                "k": "bayt",
+                "m": "Because the point doesn't stay in a fixed place. As the number grows it moves right, as it shrinks it moves left; the number of digits stays the same.",
+                "d": "notr",
+                "bit": "00001000"
+              }
+            ]
+          },
+          {
+            "m": "What if `float` is the more precise one?",
+            "tepki": [
+              {
+                "k": "bayt",
+                "m": "The other way around: `float` is 4 bytes, 6–7 digits. `double` is 8 bytes, 15–16 digits. `double` is the precise one.",
+                "d": "notr",
+                "bit": "00000100"
+              }
+            ]
+          }
+        ]
+      },
+      "bulmaca": null,
+      "sonraki": "b6-06"
+    },
+    {
+      "id": "b6-06",
+      "yer": "carsi",
+      "baslik": "Act 1 · The missing cents",
+      "kitapRef": "4.5",
+      "satirlar": [
+        {
+          "k": "anlatici",
+          "m": "The jeweler's ledger: a ring for 10.50 lira, a 1.75 lira discount. The accounts kept in decimals have drifted, cent by cent, by the end of the month."
+        },
+        {
+          "k": "deniz",
+          "m": "Money shouldn't be kept in decimals, should it?",
+          "d": "dusunceli"
+        },
+        {
+          "k": "bayt",
+          "m": "Keep the amount as an integer number of cents (kuruş, a hundredth of a lira). Integers don't leave crumbs.",
+          "d": "sevinc",
+          "bit": "00000001"
+        },
+        {
+          "k": "deniz",
+          "m": "875 cents: 8 lira 75 kuruş, exactly. Nobody stole anything; the scale was speaking binary.",
+          "d": "sevinc"
+        }
+      ],
+      "kod": "#include <stdio.h>\n\nint main(void)\n{\n    int price_cents = 1050;\n    int discount_cents = 175;\n    int remaining_cents = price_cents - discount_cents;\n    printf(\"%d\\n\", remaining_cents);\n    return 0;\n}\n\n$ ./till\n875",
+      "secim": null,
+      "bulmaca": {
+        "tur": "coktan",
+        "soru": "The jeweler is having a new cash-register program written. How should the price of an item costing 12.99 lira be stored?",
+        "secenekler": [
+          "`float price = 12.99f;`",
+          "`double price = 12.99;`",
+          "`int price_cents = 1299;`",
+          "`char price = 12.99;`"
+        ],
+        "dogru": 2,
+        "yanlisTepki": {
+          "0": [
+            {
+              "k": "bayt",
+              "m": "`float` carries 6–7 digits and can't write 12.99 exactly in binary. The crumbs add up.",
+              "d": "notr",
+              "bit": "00000001"
+            }
+          ],
+          "1": [
+            {
+              "k": "bayt",
+              "m": "`double` is more precise, but still not exact. The cents slowly drift.",
+              "d": "notr",
+              "bit": "00000001"
+            }
+          ],
+          "3": [
+            {
+              "k": "bayt",
+              "m": "A `char` is a 1-byte integer; it can't hold decimals, and it isn't enough for 12.99 lira either.",
+              "d": "notr",
+              "bit": "00000001"
+            }
+          ]
+        },
+        "ipucu": "Which type leaves no crumbs?",
+        "aciklama": "Floating-point types can't write values like 12.99 exactly in binary; as the crumbs add up, the cents drift. In money calculations the amount is kept as an integer number of cents: 1299 cents is exact and precise.",
+        "basari": [
+          {
+            "k": "bayt",
+            "m": "The cents have been found. The first case is closed.",
+            "d": "sevinc",
+            "bit": "11111111"
+          }
+        ],
+        "kitapRef": "4.5"
+      },
+      "sonraki": "b6-07"
+    },
+    {
+      "id": "b6-07",
+      "yer": "carsi",
+      "baslik": "Act 2 · The ID office",
+      "kitapRef": "4.6",
+      "satirlar": [
+        {
+          "k": "anlatici",
+          "m": "A long, official hall. Every letter has an ID card: the letter on the front, a number on the back. A giant ASCII table on the wall."
+        },
+        {
+          "k": "deniz",
+          "m": "A on the front of the card, 65 on the back.",
+          "d": "saskin"
+        },
+        {
+          "k": "bayt",
+          "m": "In memory, the front of the card is never stored, only the back. A `char` is 1 byte, and it's really an integer. It shows up on the screen as a letter because that number is looked up in the ASCII table.",
+          "d": "notr",
+          "bit": "00000001"
+        },
+        {
+          "k": "deniz",
+          "m": "So the letter is that number's pair of glasses.",
+          "d": "dusunceli"
+        },
+        {
+          "k": "bayt",
+          "m": "Your glasses curiosity, left over from last episode. Go on, make me an A.",
+          "d": "sevinc",
+          "bit": "00000000"
+        }
+      ],
+      "kod": null,
+      "secim": null,
+      "bulmaca": {
+        "tur": "bit",
+        "soru": "Bring Byte's lamps to the value of the character `'A'` in memory (ASCII).",
+        "baslangic": "00000000",
+        "hedef": "01000001",
+        "ipucu": "The back of the ID card said 65.",
+        "aciklama": "`'A'` is 65 in ASCII; 65 = 64 + 1, which is 01000001 in binary. What's stored in memory isn't the character itself but the number that represents it.",
+        "basari": [
+          {
+            "k": "anlatici",
+            "m": "Byte's lamps become `01000001`. In the mirror, for a moment, he looks like he's turned into a letter."
+          },
+          {
+            "k": "bayt",
+            "m": "Now add one to me.",
+            "d": "sevinc",
+            "bit": "01000001"
+          },
+          {
+            "k": "deniz",
+            "m": "66. Let me check the table... B.",
+            "d": "sevinc"
+          }
+        ],
+        "kitapRef": "4.6"
+      },
+      "sonraki": "b6-08"
+    },
+    {
+      "id": "b6-08",
+      "yer": "carsi",
+      "baslik": "Act 2 · '7' and 7",
+      "kitapRef": "4.6",
+      "satirlar": [
+        {
+          "k": "deniz",
+          "m": "`%c` prints the number through the letter glasses, `%d` through the number glasses. Same box, two pairs of glasses.",
+          "d": "dusunceli"
+        },
+        {
+          "k": "anlatici",
+          "m": "At the counter, `7` steps forward. On the back of its ID card: 55."
+        },
+        {
+          "k": "deniz",
+          "m": "Wait. The card for the digit 7 says 55.",
+          "d": "saskin"
+        },
+        {
+          "k": "bayt",
+          "m": "Because `'7'` is a character and `7` is a number. The `'7'` in single quotes is the character that corresponds to 55.",
+          "d": "notr",
+          "bit": "00110111"
+        },
+        {
+          "k": "bayt",
+          "m": "The digits are in order in ASCII: `'0'` is 48 ... `'7'` is 55. Subtract `'0'` and the digit itself is left: `'7' - '0'` = 7.",
+          "d": "sevinc",
+          "bit": "00000111"
+        },
+        {
+          "k": "deniz",
+          "m": "And if I write `\"42\"` in double quotes, that's not a number either; it's text.",
+          "d": "dusunceli"
+        },
+        {
+          "k": "deniz",
+          "m": "So: a `char` is an integer. `'A'` is 65, `'a'` 97, `'0'` 48. `'A' + 1` = `'B'`; `'7' - '0'` = 7; `'7'` and `7` are different.",
+          "d": "dusunceli"
+        }
+      ],
+      "kod": "#include <stdio.h>\n\nint main(void)\n{\n    char letter = 'A';\n    printf(\"%c\\n\", letter + 1);\n    printf(\"%d\\n\", letter);\n    printf(\"%d\\n\", 'a');\n    printf(\"%d\\n\", '0');\n    printf(\"%d\\n\", '7' - '0');\n    printf(\"%d\\n\", '7');\n    return 0;\n}\n\n$ ./id_card\nB\n65\n97\n48\n7\n55",
+      "secim": null,
+      "bulmaca": {
+        "tur": "eslestir",
+        "soru": "Match the ID cards with their backs.",
+        "ciftler": [
+          [
+            "`'a'`",
+            "97"
+          ],
+          [
+            "`'0'`",
+            "48"
+          ],
+          [
+            "`'7' - '0'`",
+            "7"
+          ],
+          [
+            "`'A' + 1`",
+            "66, that is, `'B'`"
+          ]
+        ],
+        "ipucu": "Digits start at 48, capital letters at 65, lowercase letters at 97.",
+        "aciklama": "Because a `char` is an integer, you can do arithmetic with it. `'A' + 1` is 66, that is, `'B'`. Because the digit characters are lined up in order, `'7' - '0'` = 55 − 48 = 7.",
+        "basari": [
+          {
+            "k": "bayt",
+            "m": "You have all the ID office's cards now.",
+            "d": "sevinc",
+            "bit": "11111111"
+          }
+        ],
+        "kitapRef": "4.6"
+      },
+      "sonraki": "b6-09"
+    },
+    {
+      "id": "b6-09",
+      "yer": "carsi",
+      "baslik": "Act 2 · Single quotes, double quotes, ş",
+      "kitapRef": "4.6",
+      "satirlar": [
+        {
+          "k": "anlatici",
+          "m": "Two drawers in the back room: SINGLE QUOTES and DOUBLE QUOTES. `'A'` sits in one box; `\"A\"` takes up two boxes: `41` and `00`."
+        },
+        {
+          "k": "deniz",
+          "m": "The same A, two boxes. Who's the zero in the second box?",
+          "d": "saskin"
+        },
+        {
+          "k": "bayt",
+          "m": "The terminator: `'\\0'`, the character whose value is 0. Double quotes make a string, and at the end of every string stands a silent guard. `\"A\"` is two bytes.",
+          "d": "notr",
+          "bit": "00000000"
+        },
+        {
+          "k": "deniz",
+          "m": "\"ş\" is three bytes?",
+          "d": "saskin"
+        },
+        {
+          "k": "bayt",
+          "m": "Two of them are the ş itself: `C5 9F` in UTF-8. The third is the terminator again. Non-ASCII letters like ş aren't in ASCII; they don't fit in a single `char`.",
+          "d": "dusunceli",
+          "bit": "11000101"
+        },
+        {
+          "k": "deniz",
+          "m": "My own name, D, e, n, i, z: every letter a single box. Bodrum too.",
+          "d": "sevinc"
+        },
+        {
+          "k": "deniz",
+          "m": "So: single quotes are a character, double quotes are a string. `\"A\"` is two bytes. Non-ASCII letters such as ş are 2 bytes in UTF-8.",
+          "d": "dusunceli"
+        }
+      ],
+      "kod": "#include <stdio.h>\n\nint main(void)\n{\n    printf(\"%zu\\n\", sizeof(\"A\"));\n    printf(\"%zu\\n\", sizeof(\"ş\"));\n    return 0;\n}\n\n$ ./drawer      (source file in UTF-8)\n2\n3",
+      "secim": null,
+      "bulmaca": null,
+      "sonraki": "b6-10"
+    },
+    {
+      "id": "b6-10",
+      "yer": "carsi",
+      "baslik": "Act 2 · The escape door",
+      "kitapRef": "4.7",
+      "satirlar": [
+        {
+          "k": "anlatici",
+          "m": "A single symbol above the office's side door: `\\`. A `\\n` comes out; it looks like two characters, but its ID card has a single number: 10."
+        },
+        {
+          "k": "bayt",
+          "m": "Escape sequences. Characters that can't be printed, or that have a special meaning, are written with `\\`. Each one is **a single** character.",
+          "d": "notr",
+          "bit": "00001010"
+        },
+        {
+          "k": "bayt",
+          "m": "`\\n` is newline, `\\t` tab, `\\\\` the backslash itself, `\\'` a single quote, `\\\"` a double quote inside a string, `\\0` the character whose value is 0, marking the end of strings. Also `\\r`, carriage return, and `\\a`, the alert sound.",
+          "d": "notr",
+          "bit": "00001001"
+        },
+        {
+          "k": "deniz",
+          "m": "`sizeof(\"\\n\")` is 2: one `\\n`, one terminator. So `\\n` really is a single character.",
+          "d": "sevinc"
+        },
+        {
+          "k": "bayt",
+          "m": "And why is `\\\\` needed?",
+          "d": "dusunceli",
+          "bit": "01011100"
+        },
+        {
+          "k": "deniz",
+          "m": "If I write a single `\\`, the compiler thinks \"an escape is starting.\" If I want the backslash itself, I escape it too.",
+          "d": "dusunceli"
+        }
+      ],
+      "kod": "#include <stdio.h>\n\nint main(void)\n{\n    printf(\"%d\\n\", '\\n');\n    printf(\"%d\\n\", '\\t');\n    printf(\"%d\\n\", '\\\\');\n    printf(\"%d\\n\", '\\0');\n    printf(\"%zu\\n\", sizeof(\"\\n\"));\n    return 0;\n}\n\n$ ./escape\n10\n9\n92\n0\n2",
+      "secim": null,
+      "bulmaca": null,
+      "sonraki": "b6-11"
+    },
+    {
+      "id": "b6-11",
+      "yer": "tercume",
+      "baslik": "Act 2 · The stuck letter",
+      "kitapRef": "4.7",
+      "satirlar": [
+        {
+          "k": "anlatici",
+          "m": "A letter tries to get through the escape door and gets stuck. A red note arrives from Dilek's translation room."
+        },
+        {
+          "k": "dilek",
+          "m": "On this line a string ends too early. I don't recognize the word that comes after it."
+        },
+        {
+          "k": "deniz",
+          "m": "Which line, and why?",
+          "d": "dusunceli"
+        },
+        {
+          "k": "bayt",
+          "m": "An error message tells you which station it came from. This note is from the translation room: the compilation stage.",
+          "d": "notr",
+          "bit": "00100010"
+        }
+      ],
+      "kod": null,
+      "secim": null,
+      "bulmaca": {
+        "tur": "hata",
+        "soru": "Byte wanted to print a quotation. Dilek's note: `h.c:5:25: error: expected ')' before 'Hello'`. Which line is wrong, and why?",
+        "kod": "#include <stdio.h>\n\nint main(void)\n{\n    printf(\"Byte said: \"Hello\"\\n\");\n    return 0;\n}",
+        "hataSatiri": 5,
+        "secenekler": [
+          "The `\"` inside the string ends the string too early; it should be written `\\\"`.",
+          "`\\n` is two characters, so it doesn't fit in the string.",
+          "`printf` should be written in capitals.",
+          "The `;` at the end of the line is missing."
+        ],
+        "dogru": 0,
+        "ipucu": "The compiler sees `Hello` outside the string.",
+        "aciklama": "The second `\"` ends the string; the compiler sees `Hello` outside the string, as a meaningless name, and stops at the compilation stage. A double quote inside a string is written with the `\\\"` escape sequence: `printf(\"Byte said: \\\"Hello\\\"\\n\");`",
+        "basari": [
+          {
+            "k": "dilek",
+            "m": "Now I can read it. The letter may pass."
+          },
+          {
+            "k": "bayt",
+            "m": "The escape door is open.",
+            "d": "sevinc",
+            "bit": "00100010"
+          }
+        ],
+        "kitapRef": "4.7"
+      },
+      "sonraki": "b6-12"
+    },
+    {
+      "id": "b6-12",
+      "yer": "carsi",
+      "baslik": "Act 3 · The bazaar scale",
+      "kitapRef": "4.8",
+      "satirlar": [
+        {
+          "k": "anlatici",
+          "m": "A huge weighbridge in the middle of the square: SIZEOF. Numbers appear on its display without anything stepping onto it."
+        },
+        {
+          "k": "deniz",
+          "m": "It knows the weight before the load even arrives.",
+          "d": "saskin"
+        },
+        {
+          "k": "bayt",
+          "m": "Because `sizeof` is not a function; it's an **operator**. Its result is calculated before the program runs, during compilation.",
+          "d": "notr",
+          "bit": "00000100"
+        },
+        {
+          "k": "deniz",
+          "m": "`x` is still 5. The assignment never happened.",
+          "d": "saskin"
+        },
+        {
+          "k": "bayt",
+          "m": "The weighbridge only looked at the type: `int`, 4 bytes. It didn't run the instruction inside. This is a demonstration; in real code, don't put an assignment inside `sizeof`.",
+          "d": "dusunceli",
+          "bit": "00000100"
+        },
+        {
+          "k": "bayt",
+          "m": "Its result is of type `size_t`, printed with `printf` using `%zu`. `sizeof(char)` is always 1; the others depend on the system.",
+          "d": "notr",
+          "bit": "00000001"
+        },
+        {
+          "k": "deniz",
+          "m": "If I use `sizeof` instead of memorizing sizes, my code weighs correctly on every machine.",
+          "d": "sevinc"
+        }
+      ],
+      "kod": "#include <stdio.h>\n\nint main(void)\n{\n    int x = 5;\n    size_t size = sizeof(x = x + 100);\n    printf(\"%zu\\n\", size);\n    printf(\"%d\\n\", x);\n    return 0;\n}\n\n$ ./weigh\n4\n5",
+      "secim": null,
+      "bulmaca": {
+        "tur": "bosluk",
+        "soru": "What goes in the blank to print the result of `sizeof`?",
+        "kod": "#include <stdio.h>\n\nint main(void)\n{\n    printf(\"___\\n\", sizeof(double));\n    return 0;\n}",
+        "kabul": [
+          [
+            "%zu"
+          ]
+        ],
+        "ipucu": "The result is of type `size_t`.",
+        "aciklama": "`sizeof` gives the number of bytes in a type or a variable, and its result is of type `size_t`. A `size_t` is printed with `printf` using `%zu`.",
+        "basari": [
+          {
+            "k": "bayt",
+            "m": "The scale is yours. On this machine it will print 8 for `double`.",
+            "d": "sevinc",
+            "bit": "00001000"
+          }
+        ],
+        "kitapRef": "4.8"
+      },
+      "sonraki": "b6-13"
+    },
+    {
+      "id": "b6-13",
+      "yer": "carsi",
+      "baslik": "Act 3 · The empty shop",
+      "kitapRef": "4.9",
+      "satirlar": [
+        {
+          "k": "anlatici",
+          "m": "The last shop in the bazaar. One word on the sign: VOID. Inside, completely empty."
+        },
+        {
+          "k": "bayt",
+          "m": "`void` means \"no type, empty.\" You'll run into it in three places.",
+          "d": "notr",
+          "bit": "00000000"
+        },
+        {
+          "k": "bayt",
+          "m": "First: the return type of functions that don't return a value. They do their work and give nothing back.",
+          "d": "notr",
+          "bit": "00000000"
+        },
+        {
+          "k": "bayt",
+          "m": "Second: functions that take no parameters. When you write `int main(void)`, the `void` in the parentheses says \"I take nothing from outside.\"",
+          "d": "notr",
+          "bit": "00000000"
+        },
+        {
+          "k": "bayt",
+          "m": "The third is a locked door: `void *`, a pointer of unspecified type. That door opens in a later topic.",
+          "d": "dusunceli",
+          "bit": "00000000"
+        },
+        {
+          "k": "deniz",
+          "m": "And `main` returns an `int`, because it leaves a status code with the Gatekeeper.",
+          "d": "dusunceli"
+        },
+        {
+          "k": "anlatici",
+          "m": "They leave the shop. For the first time, the light of the Shore Lighthouse falls right on top of the bazaar."
+        }
+      ],
+      "kod": null,
+      "secim": null,
+      "bulmaca": null,
+      "sonraki": "b6-14"
+    },
+    {
+      "id": "b6-14",
+      "yer": "kiyi-feneri",
+      "baslik": "Finale · The Shore Lighthouse",
+      "kitapRef": "3.3",
+      "satirlar": [
+        {
+          "k": "anlatici",
+          "m": "Where the season began. Written on the wall: THE STANDARD ENDS HERE. Beyond it, the Fog; tonight it's closer than ever."
+        },
+        {
+          "k": "deniz",
+          "m": "For six episodes, every case led here. Who is the Fog, Byte? Is it the one kidnapping the programs?",
+          "d": "gergin"
+        },
+        {
+          "k": "bayt",
+          "m": "The Fog isn't anyone. The Fog is a place: the place where C's rules say nothing at all.",
+          "d": "dusunceli",
+          "bit": "00011000"
+        },
+        {
+          "k": "bayt",
+          "m": "The standard is like a map; the Fog is where the map is left blank. Something that goes in there sometimes comes out intact, and sometimes doesn't. Sometimes intact today, and not tomorrow.",
+          "d": "dusunceli",
+          "bit": "00011000"
+        },
+        {
+          "k": "sis",
+          "m": "The Fog leaves a crumpled sheet of paper on top of the wall. Deniz opens it: her own handwriting, the first program she wrote in the pilot."
+        },
+        {
+          "k": "deniz",
+          "m": "This is mine. I ran it twice, and got two different numbers.",
+          "d": "saskin"
+        }
+      ],
+      "kod": null,
+      "secim": {
+        "soru": "What does Deniz say?",
+        "secenekler": [
+          {
+            "m": "Is the Fog evil?",
+            "tepki": [
+              {
+                "k": "bayt",
+                "m": "It's not evil, and it's not good. Where there's no rule, there's no good or evil either; there's only unpredictability.",
+                "d": "dusunceli",
+                "bit": "00011000"
+              }
+            ]
+          },
+          {
+            "m": "What's underneath this sheet?",
+            "tepki": [
+              {
+                "k": "bayt",
+                "m": "Remember Memory Street. The things in the house everyone thought was empty.",
+                "d": "dusunceli",
+                "bit": "00011000"
+              }
+            ]
+          }
+        ]
+      },
+      "bulmaca": null,
+      "sonraki": "b6-15"
+    },
+    {
+      "id": "b6-15",
+      "yer": "kiyi-feneri",
+      "baslik": "Finale · The secret of the Fog",
+      "kitapRef": "3.3",
+      "satirlar": [
+        {
+          "k": "deniz",
+          "m": "`int score;` I declared it but didn't initialize it, and inside a function, too. The previous tenant's things were left in the box: a garbage value. And I read it.",
+          "d": "dusunceli"
+        },
+        {
+          "k": "anlatici",
+          "m": "Dilek's note reappears in the lighthouse beam: the note that never showed up on the night of the pilot, because warnings were off, and that Deniz only saw later in the harbor watchman's ledger."
+        },
+        {
+          "k": "deniz",
+          "m": "If `-Wall -Wextra` had been on, Dilek would have told me on day one.",
+          "d": "dusunceli"
+        },
+        {
+          "k": "bayt",
+          "m": "On this bazaar's machine, that program once printed `32766`; on your machine, something else, and the next day something else again. No rule says which number will come out. That is the Fog.",
+          "d": "notr",
+          "bit": "00011000"
+        },
+        {
+          "k": "deniz",
+          "m": "An uninitialized variable in the pilot, a garbage value on Memory Street, signed overflow in the bazaar. None of them was a thief; every one was a step into the place where the rules go silent.",
+          "d": "dusunceli"
+        },
+        {
+          "k": "bayt",
+          "m": "C doesn't protect you. It trusts you and does what you say. Whoever knows the rules doesn't go in there.",
+          "d": "notr",
+          "bit": "00111100"
+        },
+        {
+          "k": "deniz",
+          "m": "Then I don't need to be afraid of the Fog. I need to know the map.",
+          "d": "sevinc"
+        },
+        {
+          "k": "sis",
+          "m": "The Fog, as if it heard, pulls back a step. The lighthouse turns one full circle."
+        }
+      ],
+      "kod": "#include <stdio.h>\n\nint main(void)\n{\n    int score;\n    printf(\"%d\\n\", score);\n    return 0;\n}\n\n$ gcc -std=c17 -Wall -Wextra score.c -o score\nscore.c: In function 'main':\nscore.c:6:5: warning: 'score' is used uninitialized [-Wuninitialized]\n    6 |     printf(\"%d\\n\", score);\n      |     ^~~~~~~~~~~~~~~~~~~~~\nscore.c:5:9: note: 'score' was declared here\n    5 |     int score;\n      |         ^~~~~",
+      "secim": null,
+      "bulmaca": null,
+      "sonraki": "b6-16"
+    },
+    {
+      "id": "b6-16",
+      "yer": "main-kapisi",
+      "baslik": "Finale · Going home",
+      "kitapRef": "2.2",
+      "satirlar": [
+        {
+          "k": "anlatici",
+          "m": "The Main Gate. An empty line in the Gatekeeper's ledger: STATUS CODE: ___."
+        },
+        {
+          "k": "anlatici",
+          "m": "Deniz fixes the program and writes it again. Kazim opens the package, Dilek leaves no note this time, Riza fetches `printf` from the library and links it in. The Clock lights all its lights and runs the program in a single breath."
+        },
+        {
+          "k": "kapi",
+          "m": "`main` has finished. Status code: zero. Success."
+        },
+        {
+          "k": "deniz",
+          "m": "When I first came to this gate, I asked why zero means success. It still feels a little strange.",
+          "d": "dusunceli"
+        },
+        {
+          "k": "kapi",
+          "m": "There is only one way to succeed, and many ways to fail. Zero says \"no problem\"; the other numbers are set aside to explain what the problem was."
+        },
+        {
+          "k": "anlatici",
+          "m": "The gate opens a crack. Behind it, Deniz's room, seen from the other side of the screen."
+        }
+      ],
+      "kod": "#include <stdio.h>\n\nint main(void)\n{\n    int score = 0;\n    printf(\"%d\\n\", score);\n    printf(\"Going home.\\n\");\n    return 0;\n}\n\n$ gcc -std=c17 -Wall -Wextra going_home.c -o going_home\n$ ./going_home\n0\nGoing home.\n$ echo $?\n0",
+      "secim": null,
+      "bulmaca": null,
+      "sonraki": "b6-17"
+    },
+    {
+      "id": "b6-17",
+      "yer": "main-kapisi",
+      "baslik": "Finale · Farewell",
+      "kitapRef": "3.1",
+      "satirlar": [
+        {
+          "k": "anlatici",
+          "m": "Byte climbs down from Deniz's shoulder and stays on the Memory Street side of the threshold."
+        },
+        {
+          "k": "deniz",
+          "m": "Aren't you coming?",
+          "d": "gergin"
+        },
+        {
+          "k": "bayt",
+          "m": "I'm a byte, Deniz. This is my home.",
+          "d": "dusunceli",
+          "bit": "00000001"
+        },
+        {
+          "k": "bayt",
+          "m": "But in every program you write, in every variable, I'm in there somewhere. When you write `int`, I'm there with my three siblings.",
+          "d": "sevinc",
+          "bit": "11111111"
+        },
+        {
+          "k": "deniz",
+          "m": "In my next program, I'll initialize you. Promise.",
+          "d": "sevinc"
+        },
+        {
+          "k": "bayt",
+          "m": "I know. That's why I'm not afraid of the Fog anymore.",
+          "d": "sevinc",
+          "bit": "01000010"
+        },
+        {
+          "k": "deniz",
+          "m": "01000010, that is, 66: B. Byte.",
+          "d": "sevinc"
+        },
+        {
+          "k": "anlatici",
+          "m": "Deniz steps through the gate. Light."
+        }
+      ],
+      "kod": null,
+      "secim": null,
+      "bulmaca": null,
+      "sonraki": "b6-18"
+    },
+    {
+      "id": "b6-18",
+      "yer": "deniz-oda",
+      "baslik": "Final shot · Night, 03:13",
+      "kitapRef": "4",
+      "satirlar": [
+        {
+          "k": "anlatici",
+          "m": "The first shot of the pilot: the same room, the same desk. 03:13, one minute after the pilot's last shot. On the terminal's last line, `0`."
+        },
+        {
+          "k": "anlatici",
+          "m": "On the notebook's last page, in Deniz's handwriting: \"A `char` is an integer. The Fog is a place. Byte = B.\""
+        },
+        {
+          "k": "anlatici",
+          "m": "The small status light in the corner of the keyboard blinks once. Deniz smiles."
+        },
+        {
+          "k": "anlatici",
+          "m": "A new window opens on the screen by itself: `season2.c`. The cursor blinks and waits."
+        }
+      ],
+      "kod": "// Season 2: operators, conditions, loops",
+      "secim": null,
+      "bulmaca": null,
+      "sonraki": null
+    }
+  ],
+  "akilda": [
+    "`int` for integers and `double` for decimal numbers are the default choices; `float` carries 6–7 digits, `double` 15–16.",
+    "Signed overflow is UB; unsigned overflow wraps around.",
+    "Don't compare decimal numbers with `==`: `0.1 + 0.2` doesn't come to exactly `0.3`. Keep money as an integer number of cents.",
+    "A `char` is an integer (`'A'` = 65, `'0'` = 48); `'A'` is a character, `\"A\"` is a two-byte string. Each escape sequence is a single character.",
+    "Don't memorize sizes, use `sizeof`: it's calculated during compilation, its result is a `size_t`, printed with `%zu`. `void` means \"empty\" and shows up in three places."
+  ],
+  "fragman": "Season 2: beyond the Type Bazaar, the Operators' Workshop opens; someone asks why 7 divided by 2 gives 3 and not 3.5. Conditions wait at the forks in the road, and loops on a Ferris wheel chasing its own tail. And in the corner of the map, eight lamps blink: 01000010."
+}
