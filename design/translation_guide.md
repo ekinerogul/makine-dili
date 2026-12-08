@@ -1,6 +1,6 @@
-# Çeviri rehberi — Turkish → English (all translators follow this)
+# Translation guide — Turkish ↔ English
 
-Turkish source data lives in `dizi/tr/`. English output goes to `dizi/en/` with **exactly the same file names, JSON structure, keys, ids, ordering, enum values and field names**. Translate only human-readable text values. Never translate: JSON keys, `id`, `kitap`, `kitapRef`, `tur`, `yer`, `k` (speaker key), `d` (emotion), `bit`, `onKosul`, `dogru`/`hataSatiri` indices, `kabul` answers that are C code, `baslangic`/`sonraki`/`git` references.
+The game ships in two languages: `game/content/en/` and `game/content/tr/`. Both folders use **exactly the same file names, JSON structure, keys, ids, ordering, enum values and field names**. When translating an episode in either direction, translate only the text the player reads. Never translate: JSON keys, `id`, `kitap`, `kitapRef`, `tur`, `yer`, `k` (speaker key), `d` (emotion), `bit`, `onKosul`, `dogru`/`hataSatiri` indices, `kabul` answers that are C code, `baslangic`/`sonraki`/`git` references.
 
 ## Voice
 Warm, curious, patient, second person ("you"). Plain, clear English for a self-taught adult learner. Keep the same level of detail; do not shorten explanations or drop steps. Keep the "why" focus. Avoid: "easy", "simple", "just", "obviously", "everyone knows", "Wrong!", "Unfortunately", exclamation-mark storms. Keep `**bold**` and `` `code` `` markup exactly where it makes sense.

@@ -1,94 +1,93 @@
-**Türkçe** · [English](README.en.md)
+# C: The Machine's Language — Season 1
 
-# C: Makinenin Dili — Sezon 1
+A visual novel + puzzle game that teaches C programming as a six-episode series set inside the computer. It runs on phones, iPad and desktop browsers. The game can also be played in Turkish (switch with the **TR** button on the season screen).
 
-C programlamayı bilgisayarın içinde geçen altı bölümlük bir dizi olarak anlatan görsel roman + bulmaca oyunu. Telefonda, iPad'de ve masaüstü tarayıcıda çalışır; Türkçe ve İngilizce oynanabilir.
-
-Deniz, gece üçte iki kez çalıştırdığı programın iki farklı sayı söylemesine şaşırır ve ekranın içine çekilir. Sekiz lambalı bir varlık olan Bayt'la birlikte Makine Diyarı'nda dolaşır: yazdığı kodun nereye gittiğini, neye dönüştüğünü ve neden öyle davrandığını görür. Her bölümde bir vaka çözülür; her çözüm Sis'i, yani C'nin kurallarının hiçbir şey söylemediği yeri işaret eder.
+At three in the morning, Deniz runs the same program twice and gets two different numbers — and is pulled into the screen. Together with Byte, a being made of eight lamps, she travels through Machine Land and sees where her code goes, what it turns into, and why it behaves the way it does. Each episode solves one case, and every solution points at the Fog: the place where C's rules say nothing at all.
 
 <p>
-<img src="ekran-goruntuleri/sezon-tr.png" width="240" alt="Sezon ekranı (Türkçe)">
-<img src="ekran-goruntuleri/dizi-sahne.png" width="240" alt="Bir sahne: Bayt ve kod paneli">
+<img src="screenshots/season-en.png" width="240" alt="Season screen (English)">
+<img src="screenshots/scene-en.png" width="240" alt="A scene: Byte and the code panel">
 </p>
 
-## Bölümler
+## Episodes
 
-| No | Ad | Konular |
+| No | Title | Topics |
 |---|---|---|
-| 1 | Sis Kıyısı | Tanımsız davranış (UB), C standardının sürümleri (C99, C11, C17, C23), sözdizimi kalıpları, C'nin neden özel olduğu |
-| 2 | Dört İstasyon | Derlenen ve yorumlanan diller; önişleme → derleme → birleştirme → bağlama; hata ve uyarı mesajları, `-Wall -Wextra` |
-| 3 | Kapıdaki Yabancı | `main`, `return 0` ve durum kodu; başlık dosyaları ve `#include`; önişlemci yönergeleri; deyimler, bloklar, yorumlar; büyük-küçük harf |
-| 4 | Numaralı Sokak | Bellek, bayt ve adres; bildirim, atama, ilklendirme; çöp değer; adlandırma kuralları |
-| 5 | Aynı Bitler, Farklı Gözler | Tam sayı türleri, `signed`/`unsigned`, taşma ve sarılma, `<limits.h>`, `<stdint.h>`, `size_t` |
-| 6 | Kayan Virgül | `float`/`double`, `char` ve ASCII, kaçış dizileri, `sizeof`, `void` |
+| 1 | The Fog Shore | Undefined behavior (UB), versions of the C standard (C99, C11, C17, C23), syntax patterns, what makes C special |
+| 2 | Four Stations | Compiled vs. interpreted languages; preprocessing → compilation → assembly → linking; error and warning messages, `-Wall -Wextra` |
+| 3 | The Stranger at the Gate | `main`, `return 0` and the status code; header files and `#include`; preprocessor directives; statements, blocks, comments; case sensitivity |
+| 4 | The Numbered Street | Memory, bytes and addresses; declaration, assignment, initialization; garbage values; naming rules |
+| 5 | Same Bits, Different Eyes | Integer types, `signed`/`unsigned`, overflow and wrap-around, `<limits.h>`, `<stdint.h>`, `size_t` |
+| 6 | The Floating Point | `float`/`double`, `char` and ASCII, escape sequences, `sizeof`, `void` |
 
-Bulmaca türleri: bit lambaları, çoktan seçmeli, sıralama, boşluk doldurma, hatayı bulma, eşleştirme ve çıktı tahmini. Çözülen her bulmacanın "Neden?" açıklaması oyun içi not defterinde birikir.
+Puzzle types: bit lamps, multiple choice, put in order, fill in the blanks, find the bug, match, and predict the output. The "Why?" explanation of every solved puzzle is collected in the in-game notebook.
 
-## Oynamak
+## Playing
 
-Derlenmiş oyun `docs/` klasöründedir ve GitHub Pages ile doğrudan yayınlanabilir:
+Play online: **https://ekinerogul.github.io/makine-dili/** (Turkish: `/tr/`)
 
-- Türkçe: `docs/index.html` → `https://<kullanıcı-adın>.github.io/<depo-adı>/`
-- İngilizce: `docs/en/index.html` → `https://<kullanıcı-adın>.github.io/<depo-adı>/en/`
+The built game lives in `docs/` and is published with GitHub Pages (**Settings → Pages → Deploy from a branch**, branch `main`, folder `/docs`):
 
-Sezon ekranındaki **TR | EN** anahtarı iki dil arasında geçer. İki dilin ilerlemesi ayrı tutulur (tarayıcıda localStorage); Ayarlar'dan yedek indirip geri yükleyebilirsin.
+- English: `docs/index.html`
+- Turkish: `docs/tr/index.html`
 
-GitHub Pages için: **Settings → Pages → Build and deployment → Deploy from a branch**, dal `main`, klasör `/docs`.
+The **TR / EN** switch on the season screen moves between the two languages. Progress is kept on the device, separately for each language (in the browser's localStorage); you can download a backup and load it again from Settings.
 
-## Derleme
+## Building
 
-Gereken tek şey Python 3 (ek paket yok).
+All you need is Python 3 (no extra packages).
 
 ```sh
-python3 derle.py          # docs/index.html ve docs/en/index.html üretir
-python3 derle.py --gcc    # oyundaki C kodlarını ayrıca gcc ile de derler
+python3 build.py          # writes docs/index.html and docs/tr/index.html
+python3 build.py --gcc    # also compiles the game's C code with gcc
 python3 -m http.server -d docs 8000
-# tarayıcıda: http://localhost:8000  (İngilizce: http://localhost:8000/en/)
+# in the browser: http://localhost:8000  (Turkish: http://localhost:8000/tr/)
 ```
 
-Tek bir dili derlemek ya da yalnız doğrulamak için:
+To build or only validate a single language:
 
 ```sh
-python3 dizi/motor/derle.py --dil tr --yalniz-dogrula
-python3 dizi/motor/derle.py --dil en -o /tmp/oyun-en.html
+python3 game/engine/build.py --lang en --validate-only
+python3 game/engine/build.py --lang tr -o /tmp/game-tr.html
 ```
 
-Betik şemayı denetler (alanlar, sahne bağlantıları, bulmaca yapısı, ton) ve hataları listeler.
+The script checks the schema (fields, scene links, puzzle structure, tone) and lists any problems.
 
-## Klasörler
+## Project structure
 
 ```
-dizi/
-  tr/                   Türkçe veri
-    dizi_incili.md      karakterler, dünya, yazım kuralları
-    senaryo_b1–b6.md    bölüm senaryoları (tam metin)
-    oyun_b1–b6.json     oyun verisi (şema: belgeler/oyun_semasi.md)
-  en/                   İngilizce veri (aynı dosya adları ve yapı)
-  motor/
-    sablon.html         görsel roman motoru, Türkçe arayüz
-    sablon.en.html      aynı motor, İngilizce arayüz
-    derle.py            doğrulama + derleme (--dil tr|en)
-    ornek_bolum.json    motor denemesi için küçük örnek bölüm
-belgeler/
-  oyun_semasi.md        oyun verisi şeması
-  ceviri_rehberi.md     Türkçe → İngilizce çeviri rehberi ve sözlük
-ekran-goruntuleri/      README görselleri
-docs/                   derlenmiş oyun (index.html, en/index.html)
-derle.py                iki dili birden derler
+game/
+  content/
+    en/
+      series_bible.md     characters, world, writing rules
+      script_ep1–6.md     episode scripts (full text)
+      episode1–6.json     game data (schema: design/game_schema.md)
+    tr/
+      episode1–6.json     Turkish game data (same structure)
+  engine/
+    template.en.html      visual novel engine, English UI
+    template.tr.html      the same engine, Turkish UI
+    build.py              validation + build (--lang en|tr)
+design/
+  game_schema.md          game data schema
+  translation_guide.md    translation rules and glossary
+screenshots/              README images
+docs/                     built game (index.html, tr/index.html)
+build.py                  builds both languages
 ```
 
-## Bölüm eklemek ya da çevirmek
+## Adding an episode
 
-1. `belgeler/oyun_semasi.md` şemasına göre `dizi/tr/oyun_b<N>.json` dosyasını yaz (sahneler, konuşan karakterler, bulmacalar).
-2. Çeviri için aynı dosyayı `dizi/en/` altına aynı adla, aynı anahtarlar ve id'lerle koy; yalnız okunan metinleri çevir (`belgeler/ceviri_rehberi.md`).
-3. `python3 dizi/motor/derle.py --dil <tr|en> --yalniz-dogrula --gcc` ile denetle, sonra `python3 derle.py` ile `docs/`'u yeniden üret.
+1. Write `game/content/en/episode<N>.json` following `design/game_schema.md` (scenes, speaking characters, puzzles).
+2. Put the Turkish version under `game/content/tr/` with the same name, keys and ids; translate only the text the player reads (see `design/translation_guide.md`).
+3. Check it with `python3 game/engine/build.py --lang <en|tr> --validate-only --gcc`, then rebuild `docs/` with `python3 build.py`.
 
-Arayüz metinleri `dizi/motor/sablon.html` (Türkçe) ve `dizi/motor/sablon.en.html` (İngilizce) içindedir; motorda yapılan bir değişiklik iki şablona da uygulanmalıdır.
+UI text lives in `game/engine/template.en.html` and `game/engine/template.tr.html`; a change to the engine has to be made in both templates.
 
-## Notlar
+## Notes
 
-- Gösterilen derleyici çıktıları x86-64 Linux üzerinde gcc 13 ile gerçekten üretildi. Apple Silicon Mac'te clang farklı sözcüklerle mesaj verir ve assembly ARM64 komutlarıyla görünür; aşamalar aynıdır.
+- The compiler output shown in the game was really produced with gcc 13 on x86-64 Linux. On an Apple Silicon Mac, clang words its messages differently and the assembly shows ARM64 instructions; the stages are the same.
 
-## Lisans
+## License
 
-Tüm hakları saklıdır. Ayrıntılar için [LICENSE](LICENSE) dosyasına bakın.
+All rights reserved. See [LICENSE](LICENSE).

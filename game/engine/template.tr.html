@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="tr">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
@@ -7,9 +7,9 @@
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
-<meta name="apple-mobile-web-app-title" content="C Series">
-<title>C: The Machine's Language — Season 1</title>
-<meta name="description" content="A visual novel and puzzle game that teaches C programming as a six-episode series set inside the computer. Talking with the characters, the player discovers the compilation stages, memory, bits and data types, and solves bit-lamp, ordering, find-the-bug and predict-the-output puzzles to move on. Dark, cinematic look with an episode selection screen.">
+<meta name="apple-mobile-web-app-title" content="C Dizisi">
+<title>C: Makinenin Dili — Sezon 1</title>
+<meta name="description" content="C programlamayı bilgisayarın içinde geçen altı bölümlük bir dizi olarak anlatan görsel roman ve bulmaca oyunu. Oyuncu karakterlerle konuşarak derleme aşamalarını, belleği, bitleri ve veri türlerini keşfeder; ilerlemek için bit lambası, sıralama, hata bulma ve çıktı tahmini bulmacaları çözer. Koyu, sinematik bir görünümü ve bölüm seçme ekranı vardır.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
@@ -42,7 +42,7 @@ strong{color:#F5E3C3;font-weight:650}
 #app{position:fixed;inset:0;overflow:hidden}
 .ekran{position:absolute;inset:0}
 
-/* ---------- düğmeler ---------- */
+/* ---------- buttons ---------- */
 .btn{min-height:48px;padding:10px 18px;border-radius:14px;background:var(--surface-2);border:1px solid var(--border);font-weight:600;display:inline-flex;align-items:center;justify-content:center;gap:8px;transition:background var(--t),border-color var(--t),transform 120ms}
 .btn:active{transform:scale(.98)}
 .btn.ana{background:var(--accent);color:var(--accent-ink);border-color:transparent;min-height:52px}
@@ -51,7 +51,7 @@ strong{color:#F5E3C3;font-weight:650}
 .ikon-btn{min-width:44px;min-height:44px;border-radius:12px;display:inline-flex;align-items:center;justify-content:center;gap:6px;padding:0 10px;color:var(--text)}
 .ikon-btn svg{width:22px;height:22px}
 
-/* ---------- SEZON EKRANI ---------- */
+/* ---------- SEASON SCREEN ---------- */
 #ekranSezon{overflow-y:auto;-webkit-overflow-scrolling:touch;padding-bottom:calc(24px + var(--sab))}
 .afis{position:relative;height:min(78vh,640px);min-height:470px;overflow:hidden}
 .afis svg.afis-art{position:absolute;inset:0;width:100%;height:100%}
@@ -93,7 +93,7 @@ strong{color:#F5E3C3;font-weight:650}
 .dil a:hover{color:var(--text)}
 .dip{max-width:760px;margin:26px auto 0;padding:0 22px;color:#7d7468;font-size:13px}
 
-/* ---------- OYUN EKRANI ---------- */
+/* ---------- GAME SCREEN ---------- */
 #ekranOyun{display:grid;grid-template-columns:minmax(0,1fr);grid-template-rows:auto minmax(0,1fr) auto auto;background:#060608}
 #arka{position:absolute;inset:0;z-index:0;overflow:hidden}
 #arka .katman-arka{position:absolute;inset:0;opacity:0;transition:opacity 420ms ease-out}
@@ -149,7 +149,7 @@ strong{color:#F5E3C3;font-weight:650}
 .kontrol .yan span{display:none}
 @media (min-width:600px){.kontrol .yan span{display:inline}}
 
-/* arka plan animasyonları */
+/* background animations */
 .a-blink{animation:blink 1.1s steps(1) infinite}@keyframes blink{50%{opacity:0}}
 .a-sweep{transform-box:view-box;animation:sweep 7s ease-in-out infinite alternate}@keyframes sweep{from{transform:rotate(-9deg)}to{transform:rotate(7deg)}}
 .a-drift{animation:drift 14s ease-in-out infinite alternate}.a-drift2{animation:drift 21s ease-in-out infinite alternate-reverse}@keyframes drift{from{transform:translateX(-24px)}to{transform:translateX(24px)}}
@@ -163,7 +163,7 @@ strong{color:#F5E3C3;font-weight:650}
 .a-bob{animation:bob 3.4s ease-in-out infinite}@keyframes bob{50%{transform:translateY(-6px)}}
 .a-steam{animation:steam 4s ease-in-out infinite}@keyframes steam{0%{opacity:0;transform:translateY(6px)}40%{opacity:.5}100%{opacity:0;transform:translateY(-16px)}}
 
-/* ---------- KATMANLAR (bulmaca, geçmiş, defter) ---------- */
+/* ---------- OVERLAYS (puzzle, history, notebook) ---------- */
 .katman{position:absolute;inset:0;z-index:20;display:flex;align-items:flex-end;justify-content:center;background:rgba(5,4,4,.55);opacity:0;transition:opacity var(--t) ease-out}
 .katman.on{opacity:1}
 .sayfa{position:relative;width:100%;max-width:760px;max-height:calc(100% - 28px - var(--sat));display:flex;flex-direction:column;background:linear-gradient(180deg,#1d1a17,#161412);border:1px solid #3d362e;border-bottom:0;border-radius:22px 22px 0 0;box-shadow:0 -20px 60px rgba(0,0,0,.6);transform:translateY(24px);transition:transform 260ms ease-out}
@@ -188,7 +188,7 @@ strong{color:#F5E3C3;font-weight:650}
 .dogru .isaret{color:var(--correct)}.yanlis .isaret{color:var(--wrong)}
 .kod-kutu{max-width:100%;border-radius:12px;background:var(--code-bg);border:1px solid #2f2a24;margin:0 0 14px;overflow:auto}
 .kod-kutu .kod-ic{padding:10px 0}
-/* bit */
+/* bit lamps */
 .bit-sahne{display:flex;flex-direction:column;align-items:center;gap:6px}
 .bit-mini{width:120px;height:144px}
 .lambalar{display:grid;grid-template-columns:repeat(8,minmax(0,1fr));gap:3px;width:100%;max-width:520px}
@@ -205,7 +205,7 @@ strong{color:#F5E3C3;font-weight:650}
 .okuma b{font-family:var(--mono);font-size:24px;font-weight:600}
 .okuma .hedef b{color:var(--accent)}
 .okuma .ikilik{font-family:var(--mono);font-size:15px;color:#cfc6b8;letter-spacing:.08em}
-/* sirala */
+/* put in order (sirala) */
 .havuz,.dizi{display:grid;gap:8px}
 .alt-baslik{font-size:13px;letter-spacing:.14em;color:var(--text-muted);text-transform:uppercase;margin:14px 0 8px}
 .alt-baslik:first-child{margin-top:0}
@@ -216,19 +216,19 @@ strong{color:#F5E3C3;font-weight:650}
 .yuva.dogru{border-color:var(--correct);border-style:solid}
 .yuva.yanlis{border-color:var(--wrong);border-style:solid}
 .yuva .bos{color:#6f665a;font-size:15px}
-/* bosluk */
+/* fill in the blanks (bosluk) */
 .kod-kutu input{font:600 16px var(--mono);color:#FFE2A8;background:#2a2219;border:1.5px solid var(--accent);border-radius:7px;padding:4px 6px;min-height:36px;margin:2px 1px;text-align:center;vertical-align:baseline}
 .kod-kutu input.yanlis{border-color:var(--wrong);background:#2b1d17}
 .kod-kutu input.dogru{border-color:var(--correct);background:#1c261b}
 .kod-kutu input:disabled{opacity:1;color:#E6F0DF}
 .bosluk-isaret{font-weight:700;margin-right:2px}
-/* hata */
+/* find the bug (hata) */
 .hata-kod .ks{min-height:44px;align-items:center;width:100%;text-align:left;border-left:3px solid transparent}
 .hata-kod button.ks{display:flex}
 .hata-kod .ks[aria-checked="true"]{background:#3a2c18;border-left-color:var(--accent)}
 .hata-kod .ks.dogru{background:#1f2a1f;border-left-color:var(--correct)}
 .hata-kod .ks.yanlis{background:#2b1f1a;border-left-color:var(--wrong)}
-/* eslestir */
+/* match (eslestir) */
 .esles{display:grid;grid-template-columns:1fr 1fr;gap:8px 10px}
 .esles .kol{display:grid;gap:8px;align-content:start}
 .eo{min-height:52px;width:100%;text-align:left;padding:10px 10px 10px 12px;border-radius:12px;background:var(--surface-2);border:1.5px solid var(--border);font-size:15px;line-height:1.35;word-break:break-word;position:relative;display:flex;gap:8px;align-items:flex-start}
@@ -239,7 +239,7 @@ strong{color:#F5E3C3;font-weight:650}
 .eo.eslesti .rozet{background:var(--accent);color:var(--accent-ink)}
 .eo.kilit{border-color:var(--correct);background:#1f2a1f}
 .eo.kilit .rozet{background:var(--correct);color:#10170f}
-/* geri bildirim */
+/* feedback */
 .geri{margin-top:16px;display:grid;gap:10px}
 .sonuc{display:flex;align-items:center;gap:8px;font-weight:700;font-size:17px}
 .sonuc.dogru{color:var(--correct)}.sonuc.yanlis{color:var(--wrong)}.sonuc.goster{color:var(--blind)}
@@ -257,7 +257,7 @@ strong{color:#F5E3C3;font-weight:650}
 .kitap-ref{color:var(--info);font-size:14px;font-weight:600}
 .not-eklendi{font-size:14px;color:var(--text-muted)}
 
-/* ---------- BAŞLIK KARTI ---------- */
+/* ---------- TITLE CARD ---------- */
 #baslikKarti{position:absolute;inset:0;z-index:30;background:#050505;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:24px;opacity:0;transition:opacity 380ms ease-out;cursor:pointer}
 #baslikKarti.on{opacity:1}
 #baslikKarti .bk-no{font-size:14px;letter-spacing:.5em;color:var(--accent);margin:0 0 14px;font-weight:700}
@@ -266,7 +266,7 @@ strong{color:#F5E3C3;font-weight:650}
 #baslikKarti.on .bk-cizgi{width:120px}
 #baslikKarti .bk-alt{font-size:14px;color:var(--text-muted);letter-spacing:.14em;margin:0}
 
-/* ---------- BÖLÜM SONU ---------- */
+/* ---------- EPISODE END ---------- */
 #ekranSon{overflow-y:auto;-webkit-overflow-scrolling:touch;background:radial-gradient(120% 60% at 50% 0,#2a2014 0,var(--bg) 60%)}
 .son-ic{max-width:720px;margin:0 auto;padding:calc(26px + var(--sat)) calc(20px + var(--sar)) calc(30px + var(--sab)) calc(20px + var(--sal))}
 .son-ust{font-size:13px;letter-spacing:.3em;color:var(--accent);font-weight:700;margin:0}
@@ -283,7 +283,7 @@ strong{color:#F5E3C3;font-weight:650}
 .karne-satir .simge{flex:none;width:30px;height:30px;border-radius:50%;display:inline-flex;align-items:center;justify-content:center;border:2px solid currentColor;font-weight:700}
 .k-ilk{color:var(--correct)}.k-sonra{color:var(--accent)}.k-goster{color:var(--blind)}
 .fragman{position:relative;border-radius:16px;overflow:hidden;border:1px solid #3c3428;background:linear-gradient(135deg,#1b1712,#0f0d0b);padding:18px 18px 18px}
-.fragman::before{content:"NEXT EPISODE";display:block;font-size:12px;letter-spacing:.3em;color:var(--accent);font-weight:700;margin-bottom:8px}
+.fragman::before{content:"GELECEK BÖLÜMDE";display:block;font-size:12px;letter-spacing:.3em;color:var(--accent);font-weight:700;margin-bottom:8px}
 .fragman p{margin:0;font-size:18px;font-style:italic;color:#E6DCCB}
 .son-dugmeler{display:grid;gap:10px;margin-top:26px}
 
@@ -299,7 +299,7 @@ strong{color:#F5E3C3;font-weight:650}
 .ayar-satir{display:flex;gap:6px;margin:6px 0 14px}
 .ayar-satir .btn{flex:1;min-height:44px;font-size:15px;padding:6px}
 .ayar-satir .btn[aria-pressed="true"]{background:var(--accent);color:var(--accent-ink)}
-/* geçmiş & defter */
+/* history & notebook */
 .gecmis-sahne{font-size:13px;letter-spacing:.12em;color:var(--accent);text-transform:uppercase;margin:16px 0 6px}
 .gecmis-sahne:first-child{margin-top:0}
 .gs{margin:0 0 8px;font-size:16px}
@@ -319,7 +319,7 @@ strong{color:#F5E3C3;font-weight:650}
 .not .kopya{position:absolute;right:6px;top:4px;min-height:44px;min-width:44px;color:#6b5434}
 .bos-not{color:var(--text-muted)}
 
-/* galeri (test) */
+/* gallery (test) */
 .galeri{overflow:auto;padding:12px;display:grid;grid-template-columns:repeat(auto-fill,minmax(170px,1fr));gap:10px}
 .galeri figure{margin:0;background:#111;border:1px solid #333;border-radius:10px;overflow:hidden}
 .galeri figure div{aspect-ratio:2/3}
@@ -346,73 +346,73 @@ strong{color:#F5E3C3;font-weight:650}
 <body>
 <div id="app">
 
-<!-- SEZON -->
-<section id="ekranSezon" class="ekran" aria-label="Season screen">
+<!-- SEASON -->
+<section id="ekranSezon" class="ekran" aria-label="Sezon ekranı">
   <div class="afis">
     <div id="afisArt" aria-hidden="true"></div>
     <div class="afis-yazi">
-      <p class="ust-etiket">A Machine Land series</p>
-      <h1><span class="c">C:</span> The Machine's Language</h1>
-      <div class="sezon-cizgi"><span>SEASON 1</span><i></i></div>
-      <p class="slogan">At three in the morning, a program gives two different numbers. The answer is somewhere inside the computer.</p>
+      <p class="ust-etiket">Bir Makine Diyarı dizisi</p>
+      <h1><span class="c">C:</span> Makinenin Dili</h1>
+      <div class="sezon-cizgi"><span>SEZON 1</span><i></i></div>
+      <p class="slogan">Gece üçte bir program iki farklı sayı söyler. Cevap, bilgisayarın içinde bir yerde.</p>
     </div>
   </div>
   <div class="arac">
-    <button class="btn" id="btnDefterSezon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M5 4h11a3 3 0 0 1 3 3v13H8a3 3 0 0 1-3-3z"/><path d="M5 17a3 3 0 0 1 3-3h11"/></svg>Notebook</button>
-    <button class="btn" id="btnAyar"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><circle cx="12" cy="12" r="3"/><path d="M12 2v3M12 19v3M2 12h3M19 12h3M4.9 4.9l2.1 2.1M17 17l2.1 2.1M4.9 19.1 7 17M17 7l2.1-2.1"/></svg>Settings</button>
-    <nav class="dil" aria-label="Language / Dil"><a href="../" hreflang="tr" lang="tr" aria-label="Türkçe sürüm">TR</a><span aria-current="page" lang="en">EN</span></nav>
+    <button class="btn" id="btnDefterSezon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M5 4h11a3 3 0 0 1 3 3v13H8a3 3 0 0 1-3-3z"/><path d="M5 17a3 3 0 0 1 3-3h11"/></svg>Not defteri</button>
+    <button class="btn" id="btnAyar"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><circle cx="12" cy="12" r="3"/><path d="M12 2v3M12 19v3M2 12h3M19 12h3M4.9 4.9l2.1 2.1M17 17l2.1 2.1M4.9 19.1 7 17M17 7l2.1-2.1"/></svg>Ayarlar</button>
+    <nav class="dil" aria-label="Dil / Language"><span aria-current="page" lang="tr">TR</span><a href="../" hreflang="en" lang="en" aria-label="English version">EN</a></nav>
   </div>
-  <p class="bolum-baslik">Episodes</p>
+  <p class="bolum-baslik">Bölümler</p>
   <ol class="bolumler" id="bolumListe"></ol>
-  <p class="dip">Your progress is saved on this device, in this browser. You can make a backup in Settings and move it to another device.</p>
+  <p class="dip">İlerlemen bu cihazda, bu tarayıcıda kayıtlı. Ayarlar'dan yedek alıp başka bir cihaza taşıyabilirsin.</p>
 </section>
 
-<!-- OYUN -->
-<section id="ekranOyun" class="ekran" hidden aria-label="Episode">
+<!-- GAME -->
+<section id="ekranOyun" class="ekran" hidden aria-label="Bölüm">
   <div id="arka" aria-hidden="true"></div>
   <div class="vinyet"></div>
   <header class="ust">
-    <button class="ikon-btn" id="btnSezon" aria-label="Back to the season screen"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg></button>
+    <button class="ikon-btn" id="btnSezon" aria-label="Sezon ekranına dön"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg></button>
     <div class="ust-orta">
       <div class="ust-baslik" id="ustBaslik"></div>
       <div class="ust-alt"><span id="ustKitap"></span><span id="ustSayac" style="color:var(--text-muted)"></span></div>
     </div>
-    <button class="ikon-btn" id="btnDefter" aria-label="Notebook"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M5 4h11a3 3 0 0 1 3 3v13H8a3 3 0 0 1-3-3z"/><path d="M5 17a3 3 0 0 1 3-3h11"/></svg></button>
+    <button class="ikon-btn" id="btnDefter" aria-label="Not defteri"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M5 4h11a3 3 0 0 1 3 3v13H8a3 3 0 0 1-3-3z"/><path d="M5 17a3 3 0 0 1 3-3h11"/></svg></button>
     <div class="cubuk"><i id="cubuk"></i></div>
   </header>
   <div class="sahne">
     <div class="kod-panel" id="kodPanel" hidden>
-      <div class="kod-bas"><b aria-hidden="true"><i></i><i></i><i></i></b><span id="kodBaslik">Code</span></div>
-      <div class="kod" id="kodGovde" tabindex="0" role="region" aria-label="Code in this scene"></div>
+      <div class="kod-bas"><b aria-hidden="true"><i></i><i></i><i></i></b><span id="kodBaslik">Kod</span></div>
+      <div class="kod" id="kodGovde" tabindex="0" role="region" aria-label="Sahnedeki kod"></div>
     </div>
     <div class="portre-alan"><div id="portre" class="gizli" aria-hidden="true"></div></div>
   </div>
   <div class="diyalog-sar">
-    <div class="diyalog" id="diyalog" tabindex="0" role="button" aria-label="Finish the text or go to the next line">
+    <div class="diyalog" id="diyalog" tabindex="0" role="button" aria-label="Metni tamamla ya da sonraki satıra geç">
       <span class="isim" id="isim" hidden></span>
       <div class="diyalog-ic" id="diyIc"><p class="metin" id="metin"></p>
-      <div class="secimler" id="secimler" role="group" aria-label="Choices" hidden></div></div>
+      <div class="secimler" id="secimler" role="group" aria-label="Seçenekler" hidden></div></div>
       <span class="devam-ok" aria-hidden="true">▾</span>
     </div>
   </div>
   <div class="kontrol">
-    <button class="btn hayalet yan" id="btnGeri" aria-label="Undo: previous line"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M9 14 4 9l5-5"/><path d="M4 9h10a6 6 0 0 1 0 12h-3"/></svg><span>Undo</span></button>
-    <button class="btn hayalet yan" id="btnGecmis" aria-label="History: lines you have read"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h10"/></svg><span>History</span></button>
-    <button class="btn ana ileri" id="btnIleri">Next <span aria-hidden="true">▸</span></button>
+    <button class="btn hayalet yan" id="btnGeri" aria-label="Geri al: önceki satır"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M9 14 4 9l5-5"/><path d="M4 9h10a6 6 0 0 1 0 12h-3"/></svg><span>Geri al</span></button>
+    <button class="btn hayalet yan" id="btnGecmis" aria-label="Geçmiş: okunan satırlar"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h10"/></svg><span>Geçmiş</span></button>
+    <button class="btn ana ileri" id="btnIleri">İleri <span aria-hidden="true">▸</span></button>
   </div>
   <div id="canli" class="sr" aria-live="polite"></div>
 </section>
 
-<!-- BÖLÜM SONU -->
-<section id="ekranSon" class="ekran" hidden aria-label="End of episode">
+<!-- EPISODE END -->
+<section id="ekranSon" class="ekran" hidden aria-label="Bölüm sonu">
   <div class="son-ic" id="sonIc"></div>
 </section>
 
-<!-- BULMACA -->
+<!-- PUZZLE -->
 <div class="katman" id="bulmacaKatman" hidden role="dialog" aria-modal="true" aria-labelledby="bzSoru">
   <div class="sayfa">
-    <div class="sayfa-ust"><span class="etiket" id="bzEtiket">Puzzle</span>
-      <button class="ikon-btn" id="bzKapat" aria-label="Back to the scene (read the lines again)"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button></div>
+    <div class="sayfa-ust"><span class="etiket" id="bzEtiket">Bulmaca</span>
+      <button class="ikon-btn" id="bzKapat" aria-label="Sahneye dön (satırları tekrar oku)"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button></div>
     <div class="sayfa-govde" id="bzGovde">
       <p class="soru" id="bzSoru"></p>
       <div id="bzIcerik"></div>
@@ -422,18 +422,18 @@ strong{color:#F5E3C3;font-weight:650}
   </div>
 </div>
 
-<!-- GEÇMİŞ -->
-<div class="katman" id="gecmisKatman" hidden role="dialog" aria-modal="true" aria-label="History">
+<!-- HISTORY -->
+<div class="katman" id="gecmisKatman" hidden role="dialog" aria-modal="true" aria-label="Geçmiş">
   <div class="sayfa">
-    <div class="sayfa-ust"><span class="etiket">History</span><button class="ikon-btn" data-kapat aria-label="Close"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg></button></div>
+    <div class="sayfa-ust"><span class="etiket">Geçmiş</span><button class="ikon-btn" data-kapat aria-label="Kapat"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg></button></div>
     <div class="sayfa-govde" id="gecmisGovde"></div>
   </div>
 </div>
 
-<!-- DEFTER -->
-<div class="katman" id="defterKatman" hidden role="dialog" aria-modal="true" aria-label="Notebook">
+<!-- NOTEBOOK -->
+<div class="katman" id="defterKatman" hidden role="dialog" aria-modal="true" aria-label="Not defteri">
   <div class="sayfa">
-    <div class="sayfa-ust"><span class="etiket">Notebook</span><button class="ikon-btn" data-kapat aria-label="Close"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg></button></div>
+    <div class="sayfa-ust"><span class="etiket">Not defteri</span><button class="ikon-btn" data-kapat aria-label="Kapat"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg></button></div>
     <div class="sayfa-govde" id="defterGovde"></div>
   </div>
 </div>
@@ -443,7 +443,7 @@ strong{color:#F5E3C3;font-weight:650}
   <div class="kutu"><h3 id="modalBaslik"></h3><div id="modalMetin"></div><div class="dugmeler" id="modalDugmeler"></div></div>
 </div>
 
-<div id="baslikKarti" hidden role="dialog" aria-label="Episode title"><p class="bk-no" id="bkNo"></p><h2 id="bkAd"></h2><div class="bk-cizgi"></div><p class="bk-alt">C: THE MACHINE'S LANGUAGE · SEASON 1</p></div>
+<div id="baslikKarti" hidden role="dialog" aria-label="Bölüm başlığı"><p class="bk-no" id="bkNo"></p><h2 id="bkAd"></h2><div class="bk-cizgi"></div><p class="bk-alt">C: MAKİNENİN DİLİ · SEZON 1</p></div>
 <div id="toast" role="status"></div>
 <input type="file" id="dosyaSec" accept="application/json,.json" hidden>
 </div>
@@ -452,15 +452,15 @@ strong{color:#F5E3C3;font-weight:650}
 "use strict";
 const BOLUMLER = /*__BOLUMLER__*/[];
 const META = [
-  {no:1, ad:"The Fog Shore", kitap:["0","1.1"]},
-  {no:2, ad:"Four Stations", kitap:["1.2","1.3","1.4"]},
-  {no:3, ad:"The Stranger at the Gate", kitap:["2.1–2.7"]},
-  {no:4, ad:"The Numbered Street", kitap:["3.1–3.4"]},
-  {no:5, ad:"Same Bits, Different Eyes", kitap:["4.1–4.4"]},
-  {no:6, ad:"The Floating Point", kitap:["4.5–4.9"]}
+  {no:1, ad:"Sis Kıyısı", kitap:["0","1.1"]},
+  {no:2, ad:"Dört İstasyon", kitap:["1.2","1.3","1.4"]},
+  {no:3, ad:"Kapıdaki Yabancı", kitap:["2.1–2.7"]},
+  {no:4, ad:"Numaralı Sokak", kitap:["3.1–3.4"]},
+  {no:5, ad:"Aynı Bitler, Farklı Gözler", kitap:["4.1–4.4"]},
+  {no:6, ad:"Kayan Virgül", kitap:["4.5–4.9"]}
 ];
-const konuAd = k => k === "0" ? "Intro" : k;
-const ANAHTAR = "cDizi.en.v1";
+const konuAd = k => k === "0" ? "Giriş" : k;
+const ANAHTAR = "cDizi.v1";
 const $ = (s, r = document) => r.querySelector(s);
 const $$ = (s, r = document) => Array.from(r.querySelectorAll(s));
 const azHareket = () => window.matchMedia && matchMedia("(prefers-reduced-motion: reduce)").matches;
@@ -471,19 +471,19 @@ function md(s){
     : esc(p).replace(/\*\*(.+?)\*\*/g, "<strong>$1</strong>")).join("");
 }
 const duz = s => String(s).replace(/\*\*(.+?)\*\*/g, "$1").replace(/`([^`]+)`/g, "$1");
-const trUst = s => String(s).toLocaleUpperCase("en-US");
+const trUst = s => String(s).toLocaleUpperCase("tr-TR");
 function hashStr(s){ let h = 2166136261; for (const c of String(s)) { h ^= c.codePointAt(0); h = Math.imul(h, 16777619); } return h >>> 0; }
 function rnd(seed){ let a = seed >>> 0; return () => { a = (a + 0x6D2B79F5) >>> 0; let t = a; t = Math.imul(t ^ (t >>> 15), t | 1); t ^= t + Math.imul(t ^ (t >>> 7), t | 61); return ((t ^ (t >>> 14)) >>> 0) / 4294967296; }; }
 let UID = 0;
 const KISI = {
-  deniz:{ad:"Deniz", renk:"#EDBE84"}, bayt:{ad:"Byte", renk:"#F2BC69"}, kazim:{ad:"Kazim", renk:"#D2BE92"},
-  dilek:{ad:"Dilek", renk:"#AFC6E8"}, riza:{ad:"Riza", renk:"#E0A584"}, saat:{ad:"Clock", renk:"#E8D293", betim:true},
-  kapi:{ad:"The Gatekeeper", renk:"#BACAB1"}, sis:{ad:"The Fog", renk:"#CDB0D3", betim:true},
-  arsivci:{ad:"ARCHIVE"}, anlatici:{ad:""}
+  deniz:{ad:"Deniz", renk:"#EDBE84"}, bayt:{ad:"Bayt", renk:"#F2BC69"}, kazim:{ad:"Kâzım", renk:"#D2BE92"},
+  dilek:{ad:"Dilek", renk:"#AFC6E8"}, riza:{ad:"Rıza", renk:"#E0A584"}, saat:{ad:"Saat", renk:"#E8D293", betim:true},
+  kapi:{ad:"Kapı Görevlisi", renk:"#BACAB1"}, sis:{ad:"Sis", renk:"#CDB0D3", betim:true},
+  arsivci:{ad:"ARŞİV"}, anlatici:{ad:""}
 };
-const TUR_AD = {coktan:"Multiple choice", bit:"Bit lamps", sirala:"Put in order", bosluk:"Fill in the blanks", hata:"Find the bug", eslestir:"Match", cikti:"Predict the output"};
+const TUR_AD = {coktan:"Çoktan seçmeli", bit:"Bit lambaları", sirala:"Sırala", bosluk:"Boşluk doldur", hata:"Hatayı bul", eslestir:"Eşleştir", cikti:"Çıktı tahmini"};
 
-/* =================== DURUM & KALICILIK =================== */
+/* =================== STATE & PERSISTENCE =================== */
 function bosDurum(){ return {v:1, ts:0, ayar:{hiz:"normal"}, b:{}, defter:{}}; }
 function durumYukle(){
   try { const j = localStorage.getItem(ANAHTAR); if (j) { const d = JSON.parse(j); if (d && d.v === 1) return Object.assign(bosDurum(), d); } } catch (e) {}
@@ -500,7 +500,7 @@ function kaydet(){
   durum.ts = Date.now();
   try { localStorage.setItem(ANAHTAR, JSON.stringify(durum)); } catch (e) {}
 }
-/* =================== SVG: ORTAK =================== */
+/* =================== SVG: SHARED =================== */
 function yildizlar(seed, n, x0, y0, w, h, renk = "#fff"){
   const r = rnd(seed); let s = "";
   for (let i = 0; i < n; i++) s += `<circle cx="${(x0 + r() * w).toFixed(1)}" cy="${(y0 + r() * h).toFixed(1)}" r="${(r() * 1.3 + .3).toFixed(2)}" fill="${renk}" opacity="${(r() * .6 + .2).toFixed(2)}"/>`;
@@ -518,7 +518,7 @@ function disli(cx, cy, r, dis, derin = 10){
 const svgAc = (vb, ek = "") => `<svg xmlns="http://www.w3.org/2000/svg" viewBox="${vb}" preserveAspectRatio="xMidYMid slice" ${ek}>`;
 const MONO = `font-family="JetBrains Mono, ui-monospace, Menlo, monospace"`;
 
-/* =================== ARKA PLANLAR (600x900) =================== */
+/* =================== BACKGROUNDS (600x900) =================== */
 const ARKA = {
 "deniz-oda"(u){
   const r = rnd(7); let sehir = "", isik = "";
@@ -618,8 +618,8 @@ const ARKA = {
   ${dolap}
   <rect x="90" y="520" width="180" height="40" fill="#3b2e20"/><rect x="110" y="560" width="10" height="70" fill="#3b2e20"/><rect x="240" y="560" width="10" height="70" fill="#3b2e20"/>
   <rect x="300" y="470" width="100" height="70" fill="#2f2419"/><rect x="290" y="540" width="140" height="20" fill="#3b2e20"/>
-  <text x="300" y="168" text-anchor="middle" font-size="18" fill="#2a2016" letter-spacing="4" ${MONO}>BELL LABS · ARCHIVE</text>
-  <text x="300" y="654" text-anchor="middle" font-size="15" fill="#2a2016" opacity=".8" letter-spacing="3" ${MONO}>REEL 1 · UNIX</text>
+  <text x="300" y="168" text-anchor="middle" font-size="18" fill="#2a2016" letter-spacing="4" ${MONO}>BELL LABS · ARŞİV</text>
+  <text x="300" y="654" text-anchor="middle" font-size="15" fill="#2a2016" opacity=".8" letter-spacing="3" ${MONO}>MAKARA 1 · UNIX</text>
   <rect class="a-grain" x="-20" y="-20" width="640" height="940" filter="url(#${u}g)" opacity=".55"/>
   <g class="a-flick" stroke="#f6e7c6" stroke-width="1.2"><line x1="190" y1="120" x2="186" y2="680"/><line x1="452" y1="120" x2="455" y2="680" opacity=".6"/></g>
   <rect x="0" y="0" width="42" height="900" fill="#120d08"/><rect x="558" y="0" width="42" height="900" fill="#120d08"/>${delik}
@@ -627,7 +627,7 @@ const ARKA = {
   <rect width="600" height="900" fill="url(#${u}v)"/></svg>`;
 },
 "liman"(u){
-  const ist = ["PREPROCESS", "COMPILE", "ASSEMBLE", "LINK"]; let bina = "";
+  const ist = ["ÖNİŞLEME", "DERLEME", "BİRLEŞTİRME", "BAĞLAMA"]; let bina = "";
   ist.forEach((ad, i) => { const x = 30 + i * 142, h = 120 + (i % 2) * 30; bina += `<rect x="${x}" y="${560 - h}" width="124" height="${h}" fill="#141b2b"/><path d="M${x - 4} ${560 - h} L${x + 62} ${530 - h} L${x + 128} ${560 - h}Z" fill="#101624"/>`;
     for (let k = 0; k < 6; k++) bina += `<rect x="${x + 12 + (k % 3) * 36}" y="${580 - h + Math.floor(k / 3) * 30}" width="22" height="14" fill="#f2bc69" opacity="${.45 + ((k + i) % 3) * .2}"/>`;
     bina += `<circle cx="${x + 62}" cy="${540 - h + 34}" r="15" fill="#d9a55b"/><text x="${x + 62}" y="${540 - h + 40}" text-anchor="middle" font-size="16" font-weight="700" fill="#1a1410" ${MONO}>${i + 1}</text><text x="${x + 62}" y="548" text-anchor="middle" font-size="11" fill="#cfc6b8" letter-spacing="1" ${MONO}>${ad}</text>`; });
@@ -640,7 +640,7 @@ const ARKA = {
   ${bina}
   <rect y="560" width="600" height="18" fill="#2b2620"/>
   <rect y="578" width="600" height="322" fill="url(#${u}d)"/>${yans}
-  <g transform="translate(262 640) rotate(-4)"><rect width="84" height="56" rx="3" fill="#efe6d3"/><path d="M0 0 L42 30 L84 0" fill="none" stroke="#b8ab92" stroke-width="2"/><text x="42" y="48" text-anchor="middle" font-size="11" fill="#5a4320" ${MONO}>hello.c</text></g>
+  <g transform="translate(262 640) rotate(-4)"><rect width="84" height="56" rx="3" fill="#efe6d3"/><path d="M0 0 L42 30 L84 0" fill="none" stroke="#b8ab92" stroke-width="2"/><text x="42" y="48" text-anchor="middle" font-size="11" fill="#5a4320" ${MONO}>merhaba.c</text></g>
   <rect x="230" y="690" width="150" height="16" fill="#3a2d20"/><rect x="250" y="706" width="14" height="140" fill="#2a2018"/><rect x="346" y="706" width="14" height="140" fill="#2a2018"/>
   </svg>`;
 },
@@ -652,7 +652,7 @@ const ARKA = {
   <linearGradient id="${u}c" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffcf80" stop-opacity=".42"/><stop offset="1" stop-color="#ffcf80" stop-opacity="0"/></linearGradient></defs>
   <rect width="600" height="900" fill="url(#${u}w)"/>
   ${Array.from({length:12}, (_, i) => `<line x1="${i * 52}" y1="0" x2="${i * 52}" y2="640" stroke="#0e0b08" stroke-width="2" opacity=".6"/>`).join("")}
-  <rect x="200" y="210" width="200" height="70" rx="6" fill="#20324a" stroke="#c9b48a" stroke-width="2"/><text x="300" y="242" text-anchor="middle" font-size="22" font-weight="700" fill="#e8dcc0" letter-spacing="3">CUSTOMS</text><text x="300" y="266" text-anchor="middle" font-size="13" fill="#d9a55b" ${MONO}># PREPROCESSING</text>
+  <rect x="200" y="210" width="200" height="70" rx="6" fill="#20324a" stroke="#c9b48a" stroke-width="2"/><text x="300" y="242" text-anchor="middle" font-size="22" font-weight="700" fill="#e8dcc0" letter-spacing="3">GÜMRÜK</text><text x="300" y="266" text-anchor="middle" font-size="13" fill="#d9a55b" ${MONO}># ÖNİŞLEME</text>
   ${dosya}
   <path d="M190 0 L190 110" stroke="#111" stroke-width="2"/><path d="M160 110 L220 110 L236 140 L144 140Z" fill="#3b4a3a"/>
   <path d="M144 140 L236 140 L360 640 L20 640Z" fill="url(#${u}c)"/>
@@ -661,7 +661,7 @@ const ARKA = {
   <rect x="40" y="610" width="520" height="200" fill="#33241a"/>${[0,1,2,3].map(i => `<rect x="${60 + i * 128}" y="630" width="108" height="160" fill="none" stroke="#24190f" stroke-width="3"/>`).join("")}
   <g transform="translate(150 506) rotate(-3)"><rect width="140" height="54" fill="#efe6d3"/><text x="10" y="22" font-size="13" fill="#5a3c10" ${MONO}>#include</text><text x="10" y="42" font-size="11" fill="#7a6a50" ${MONO}>&lt;stdio.h&gt;</text></g>
   <g transform="translate(370 500)"><rect x="18" y="0" width="16" height="34" rx="6" fill="#6b3b2a"/><rect x="0" y="34" width="52" height="20" rx="3" fill="#2a2018"/><rect x="66" y="40" width="46" height="16" rx="3" fill="#7a2f2a"/></g>
-  <g transform="translate(500 470)"><path d="M0 0 L60 0 L54 90 L6 90Z" fill="#2a2a2a"/><circle cx="18" cy="-4" r="10" fill="#ddd0b2"/><circle cx="38" cy="-8" r="9" fill="#c9b48a"/><text x="4" y="30" font-size="11" fill="#8a8173" ${MONO}>// note</text></g>
+  <g transform="translate(500 470)"><path d="M0 0 L60 0 L54 90 L6 90Z" fill="#2a2a2a"/><circle cx="18" cy="-4" r="10" fill="#ddd0b2"/><circle cx="38" cy="-8" r="9" fill="#c9b48a"/><text x="4" y="30" font-size="11" fill="#8a8173" ${MONO}>// not</text></g>
   </svg>`;
 },
 "tercume"(u){
@@ -691,7 +691,7 @@ const ARKA = {
   <rect width="600" height="900" fill="url(#${u}o)"/>
   ${[90, 200, 330].map(x => `<line x1="${x}" y1="0" x2="${x}" y2="300" stroke="#2b1f18" stroke-width="5" stroke-dasharray="10 5"/>`).join("")}
   <rect x="380" y="260" width="220" height="400" fill="#1e1410"/><path d="M420 420 Q490 340 560 420 L560 600 L420 600Z" fill="#ff7a1a" class="a-glow"/><path d="M430 440 Q490 380 550 440 L550 600 L430 600Z" fill="#ffc45a" opacity=".7"/>
-  <rect x="160" y="70" width="280" height="56" rx="6" fill="#1a110c" stroke="#7a4a2a" stroke-width="2"/><text x="300" y="98" text-anchor="middle" font-size="20" font-weight="700" fill="#f0c890" letter-spacing="3">FOUNDRY</text><text x="300" y="117" text-anchor="middle" font-size="13" fill="#d9a55b" ${MONO}>.s  →  .o</text>
+  <rect x="160" y="70" width="280" height="56" rx="6" fill="#1a110c" stroke="#7a4a2a" stroke-width="2"/><text x="300" y="98" text-anchor="middle" font-size="20" font-weight="700" fill="#f0c890" letter-spacing="3">DÖKÜMHANE</text><text x="300" y="117" text-anchor="middle" font-size="13" fill="#d9a55b" ${MONO}>.s  →  .o</text>
   <g transform="rotate(-28 300 400)"><path d="M230 360 L370 360 L350 450 L250 450Z" fill="#3a2a22" stroke="#6b4a36" stroke-width="3"/><ellipse cx="300" cy="362" rx="70" ry="12" fill="#ff9a3a"/></g>
   <path d="M232 430 Q214 520 220 640" stroke="url(#${u}m)" stroke-width="16" fill="none" stroke-linecap="round" class="a-glow"/>
   <rect x="0" y="640" width="600" height="260" fill="#120a07"/>
@@ -732,7 +732,7 @@ const ARKA = {
 "bellek-sokagi"(u){
   const vx = 300, vy = 400; let ev = "";
   for (let i = 0; i < 7; i++) {
-    const t = 1 - i * .13, s = t * t; // perspektif
+    const t = 1 - i * .13, s = t * t; // perspective
     const xL = vx - 300 * s - 40 * s, w = 120 * s, top = vy - 300 * s, bot = vy + 260 * s;
     const yan = (x, adr, sag) => { const dx = sag ? x : x; return `<rect x="${dx}" y="${top}" width="${w}" height="${bot - top}" fill="${i % 2 ? "#1e1a24" : "#231e2a"}" stroke="#0c0a10" stroke-width="${2 * s}"/>`
       + `<rect x="${dx + w * .3}" y="${bot - 150 * s}" width="${w * .4}" height="${150 * s}" fill="#3a2b1e" stroke="#6b5234" stroke-width="${2 * s}"/>`
@@ -747,7 +747,7 @@ const ARKA = {
   <path d="M0 900 L300 400 L600 900Z" fill="#1a1720"/>${tas}
   ${ev}
   ${lamba(70, 380, 1)}${lamba(530, 380, 1)}${lamba(210, 360, .45)}${lamba(390, 360, .45)}
-  <text x="300" y="360" text-anchor="middle" font-size="14" fill="#cfc6b8" opacity=".6" letter-spacing="3" ${MONO}>MEMORY STREET</text>
+  <text x="300" y="360" text-anchor="middle" font-size="14" fill="#cfc6b8" opacity=".6" letter-spacing="3" ${MONO}>BELLEK SOKAĞI</text>
   </svg>`;
 },
 "carsi"(u){
@@ -763,7 +763,7 @@ const ARKA = {
   return svgAc("0 0 600 900") + `<defs><linearGradient id="${u}k" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1a0f1e"/><stop offset=".4" stop-color="#3a1f22"/><stop offset="1" stop-color="#120c0a"/></linearGradient></defs>
   <rect width="600" height="900" fill="url(#${u}k)"/>${ip}${d}
   <rect y="760" width="600" height="140" fill="#140e0b"/>
-  <text x="300" y="830" text-anchor="middle" font-size="14" fill="#cfc6b8" opacity=".55" letter-spacing="4" ${MONO}>THE TYPE BAZAAR</text>
+  <text x="300" y="830" text-anchor="middle" font-size="14" fill="#cfc6b8" opacity=".55" letter-spacing="4" ${MONO}>TÜRLER ÇARŞISI</text>
   </svg>`;
 },
 "islemci"(u){
@@ -788,7 +788,7 @@ const ARKA = {
 };
 function arkaSvg(yer){ const f = ARKA[yer] || ARKA["ekran-ici"]; return f("a" + (++UID) + "-"); }
 
-/* =================== PORTRELER (200x240) =================== */
+/* =================== PORTRAITS (200x240) =================== */
 function yuz(d, x, y, o = {}){
   const goz = o.goz || "#1d1510", kas = o.kas || "#2a1a14", ag = o.agiz || "#5a2a22", a = o.aralik || 15, kal = o.kalin || 2.6;
   const e1 = x - a, e2 = x + a; let g = "", k = "", m = "";
@@ -950,7 +950,7 @@ const PORTRE = {
 };
 function portreSvg(k, d, bit){ const f = PORTRE[k]; return f ? f(d || "notr", bit, "p" + (++UID) + "-") : ""; }
 
-/* =================== AFİŞ =================== */
+/* =================== POSTER =================== */
 function afisSvg(){
   const u = "af-";
   let izgara = ""; for (let i = 0; i < 14; i++) izgara += `<line x1="${i * 50}" y1="0" x2="${300 + (i * 50 - 300) * .2}" y2="300" stroke="#45d4ff" stroke-opacity=".12"/>`;
@@ -971,7 +971,7 @@ function afisSvg(){
   </svg>`;
 }
 
-/* =================== KOD RENKLENDİRME =================== */
+/* =================== CODE HIGHLIGHTING =================== */
 const KW = new Set("auto break case char const continue default do double else enum extern float for goto if inline int long register restrict return short signed sizeof static struct switch typedef union unsigned void volatile while _Bool bool true false NULL size_t int8_t int16_t int32_t int64_t uint8_t uint16_t uint32_t uint64_t".split(" "));
 function renkleSatir(s, durumYorum){
   let out = "", i = 0;
@@ -993,7 +993,7 @@ function renkleSatir(s, durumYorum){
 }
 function terminalSatir(s){
   if (/^\$ /.test(s)) return `<span class="t-prompt">$</span> ` + esc(s.slice(2));
-  return esc(s).replace(/\b(error)(:)/g, '<span class="t-err">$1</span>$2').replace(/\b(warning)(:)/g, '<span class="t-warn">$1</span>$2').replace(/\b(note)(:)/g, '<span class="t-note">$1</span>$2');
+  return esc(s).replace(/\b(error|hata)(:)/g, '<span class="t-err">$1</span>$2').replace(/\b(warning|uyarı)(:)/g, '<span class="t-warn">$1</span>$2').replace(/\b(note)(:)/g, '<span class="t-note">$1</span>$2');
 }
 const TERM_RE = /^(\$ |\/usr\/bin\/ld|collect2|[\w.\/-]+\.(c|o|h|s):|In file included|[\w.\/-]+: In function)/;
 const terminalMi = kod => TERM_RE.test(String(kod).trimStart());
@@ -1006,7 +1006,7 @@ function kodHtml(kod){
   return `<div class="kod-ic">` + kodSatirlari(kod).map((h, i) => `<div class="ks"><span class="kn">${i + 1}</span><span class="km">${h || " "}</span></div>`).join("") + `</div>`;
 }
 
-/* =================== EKRAN YÖNETİMİ =================== */
+/* =================== SCREEN MANAGEMENT =================== */
 function ekranGoster(ad){
   for (const id of ["ekranSezon", "ekranOyun", "ekranSon"]) $("#" + id).hidden = id !== "ekran" + ad;
 }
@@ -1034,7 +1034,7 @@ function modalAc({baslik, metin, dugmeler}){
 $$("[data-kapat]").forEach(b => b.onclick = () => katmanKapat(b.closest(".katman")));
 $$(".katman").forEach(k => k.addEventListener("click", e => { if (e.target === k) { if (k.id === "bulmacaKatman") bzKapat(); else katmanKapat(k); } }));
 
-/* =================== SEZON EKRANI =================== */
+/* =================== SEASON SCREEN =================== */
 const bolumVeri = no => BOLUMLER.find(b => b.no === no);
 const tumuAcik = /[?&]tumu=1/.test(location.search);
 function acikMi(no){
@@ -1048,7 +1048,7 @@ function acikMi(no){
 function konumMetni(b, st){
   const k = st.konum; if (!k || k.faz === "son") return null;
   const i = b.sahneler.findIndex(s => s.id === k.sahne); if (i < 0) return null;
-  return `Where you left off: Scene ${i + 1}/${b.sahneler.length} · ${b.sahneler[i].baslik}`;
+  return `Kaldığın yer: Sahne ${i + 1}/${b.sahneler.length} · ${b.sahneler[i].baslik}`;
 }
 function sezonCiz(){
   const ul = $("#bolumListe"); ul.innerHTML = "";
@@ -1059,30 +1059,30 @@ function sezonCiz(){
     li.className = "kart " + (!b ? "kilitli" : acik ? "acik" : "kilitli") + (tamam ? " tamam" : "");
     const ad = b ? b.ad : meta.ad, kitap = (b ? b.kitap : meta.kitap).map(konuAd).join(" · ");
     let durumH;
-    if (!b) durumH = `<p class="durum"><span aria-hidden="true">◌</span> Coming soon</p>`;
-    else if (!acik) durumH = `<p class="durum"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="5" y="11" width="14" height="10" rx="2"/><path d="M8 11V8a4 4 0 0 1 8 0v3"/></svg> Opens when you finish the previous episode</p>`;
+    if (!b) durumH = `<p class="durum"><span aria-hidden="true">◌</span> Yakında</p>`;
+    else if (!acik) durumH = `<p class="durum"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="5" y="11" width="14" height="10" rx="2"/><path d="M8 11V8a4 4 0 0 1 8 0v3"/></svg> Önceki bölümü bitirince açılır</p>`;
     else if (km) durumH = `<p class="durum devam"><span aria-hidden="true">▸</span> ${esc(km)}</p>`;
-    else if (tamam) durumH = `<p class="durum bitti"><span aria-hidden="true">✓</span> Completed${st.kez > 1 ? ` · ${st.kez} times` : ""}</p>`;
-    else durumH = `<p class="durum devam"><span aria-hidden="true">▸</span> Start</p>`;
-    const btnEtiket = !b ? `${ad}, coming soon` : !acik ? `${ad}, locked` : km ? `${ad}, continue where you left off` : tamam ? `${ad}, play again` : `${ad}, start`;
-    li.innerHTML = `<button class="kart-btn" ${!b || !acik ? "disabled" : ""} aria-label="Episode ${meta.no}: ${esc(btnEtiket)}">
+    else if (tamam) durumH = `<p class="durum bitti"><span aria-hidden="true">✓</span> Tamamlandı${st.kez > 1 ? ` · ${st.kez} kez` : ""}</p>`;
+    else durumH = `<p class="durum devam"><span aria-hidden="true">▸</span> Başla</p>`;
+    const btnEtiket = !b ? `${ad}, yakında` : !acik ? `${ad}, kilitli` : km ? `${ad}, kaldığın yerden devam et` : tamam ? `${ad}, tekrar oyna` : `${ad}, başla`;
+    li.innerHTML = `<button class="kart-btn" ${!b || !acik ? "disabled" : ""} aria-label="Bölüm ${meta.no}: ${esc(btnEtiket)}">
       <span class="kart-no" aria-hidden="true">${String(meta.no).padStart(2, "0")}</span>
-      <span class="kart-govde"><h3>${esc(ad)}</h3><p class="kitap">Topic: ${esc(kitap)}</p>${b ? `<p class="ozet">${esc(b.ozet)}</p>` : ""}${durumH}</span></button>`;
+      <span class="kart-govde"><h3>${esc(ad)}</h3><p class="kitap">Konu: ${esc(kitap)}</p>${b ? `<p class="ozet">${esc(b.ozet)}</p>` : ""}${durumH}</span></button>`;
     const btn = li.querySelector(".kart-btn");
     btn.style.opacity = 1;
     if (b && acik) btn.onclick = () => km ? bolumAc(meta.no) : bolumAc(meta.no, {bastan:true});
     if (b && acik && (km || tamam)) {
       const ek = document.createElement("div"); ek.className = "kart-ek";
-      if (km) { const x = document.createElement("button"); x.className = "btn"; x.textContent = "Play from the start"; x.onclick = () => modalAc({baslik:"Play the episode from the start?", metin:"<p>Your place in this episode and your puzzle results are reset. The notes in your notebook stay.</p>", dugmeler:[{m:"Play from the start", ana:true, fn:() => bolumAc(meta.no, {bastan:true})}, {m:"Cancel"}]}); ek.appendChild(x); }
-      if (tamam && st.sonKarne) { const x = document.createElement("button"); x.className = "btn"; x.textContent = "Episode summary"; x.onclick = () => sonGoster(meta.no, true); ek.appendChild(x); }
+      if (km) { const x = document.createElement("button"); x.className = "btn"; x.textContent = "Baştan oyna"; x.onclick = () => modalAc({baslik:"Bölümü baştan oyna?", metin:"<p>Bu bölümdeki konumun ve bulmaca sonuçların sıfırlanır. Not defterindeki notların kalır.</p>", dugmeler:[{m:"Baştan oyna", ana:true, fn:() => bolumAc(meta.no, {bastan:true})}, {m:"Vazgeç"}]}); ek.appendChild(x); }
+      if (tamam && st.sonKarne) { const x = document.createElement("button"); x.className = "btn"; x.textContent = "Bölüm özeti"; x.onclick = () => sonGoster(meta.no, true); ek.appendChild(x); }
       li.appendChild(ek);
     }
     ul.appendChild(li);
   });
 }
 
-/* =================== OYNATICI =================== */
-let A = null; // aktif bölüm {no, b, harita}
+/* =================== PLAYER =================== */
+let A = null; // active episode {no, b, map}
 const st = () => bd(A.no);
 const sahne = id => A.harita[id];
 const hizMs = () => ({yavas:38, normal:22, aninda:0}[durum.ayar.hiz] ?? 22);
@@ -1100,7 +1100,7 @@ function bolumAc(no, {bastan = false} = {}){
   baslikKarti(b, () => { const yeni = st().yeni; if (yeni) { delete st().yeni; gecmiseYaz(); kaydet(); } goster(true); });
 }
 function baslikKarti(b, sonra){
-  const k = $("#baslikKarti"); $("#bkNo").textContent = "EPISODE " + b.no; $("#bkAd").textContent = trUst(b.ad);
+  const k = $("#baslikKarti"); $("#bkNo").textContent = "BÖLÜM " + b.no; $("#bkAd").textContent = trUst(b.ad);
   k.hidden = false; let bitti = false;
   const kapat = () => { if (bitti) return; bitti = true; k.classList.remove("on"); setTimeout(() => { k.hidden = true; }, azHareket() ? 0 : 380); sonra(); };
   requestAnimationFrame(() => k.classList.add("on"));
@@ -1218,44 +1218,44 @@ function satirCiz(l, animli, ozel = {}){
 function kodPanel(kod){
   const p = $("#kodPanel");
   if (!kod) { p.hidden = true; return; }
-  p.hidden = false; $("#kodBaslik").textContent = terminalMi(kod) ? "Terminal" : terminalVar(kod) ? "Code · Terminal" : "Code";
+  p.hidden = false; $("#kodBaslik").textContent = terminalMi(kod) ? "Terminal" : terminalVar(kod) ? "Kod · Terminal" : "Kod";
   const g = $("#kodGovde"); if (g.dataset.kod !== kod) { g.innerHTML = kodHtml(kod); g.dataset.kod = kod; g.scrollLeft = 0; g.scrollTop = 0; }
 }
 function goster(animli){
   const k = st().konum, s = sahne(k.sahne);
   arkaAyarla(s.yer, animli);
   $("#ustBaslik").textContent = s.baslik;
-  $("#ustKitap").textContent = s.kitapRef ? "Topic: " + konuAd(s.kitapRef) : "";
+  $("#ustKitap").textContent = s.kitapRef ? "Konu: " + konuAd(s.kitapRef) : "";
   const idx = A.b.sahneler.findIndex(x => x.id === s.id);
   $("#ustSayac").textContent = `${idx + 1}/${A.b.sahneler.length}`;
   $("#cubuk").style.width = ((idx + (k.faz === "satir" ? k.i / Math.max(1, s.satirlar.length) : 1)) / A.b.sahneler.length * 100).toFixed(1) + "%";
   kodPanel(s.kod);
   const secimler = $("#secimler"); secimler.hidden = true; secimler.innerHTML = "";
-  const ileri = $("#btnIleri"); ileri.hidden = false; ileri.innerHTML = 'Next <span aria-hidden="true">▸</span>';
+  const ileri = $("#btnIleri"); ileri.hidden = false; ileri.innerHTML = 'İleri <span aria-hidden="true">▸</span>';
   $("#btnGeri").disabled = !st().yigin.length;
   const l = aktifSatir(k);
   if (l) satirCiz(l, animli);
   else if (k.faz === "secim") {
-    satirCiz({k:"anlatici", m:s.secim.soru || "What should Deniz ask?"}, false, {isim:"Deniz's question", renk:KISI.deniz.renk, portre:{k:"deniz", d:"dusunceli"}, sinif:"secim-modu"});
+    satirCiz({k:"anlatici", m:s.secim.soru || "Deniz ne sorsun?"}, false, {isim:"Deniz'in sorusu", renk:KISI.deniz.renk, portre:{k:"deniz", d:"dusunceli"}, sinif:"secim-modu"});
     $("#diyalog").classList.remove("anlatici");
     s.secim.secenekler.forEach((se, i) => { const b = document.createElement("button"); b.className = "secim-btn"; b.innerHTML = `<span>${md(se.m)}</span>`; b.onclick = e => { e.stopPropagation(); secimYap(i); }; secimler.appendChild(b); });
     secimler.hidden = false; ileri.hidden = true;
     setTimeout(() => { const f = secimler.querySelector("button"); f && f.focus({preventScroll:true}); }, 50);
   } else if (k.faz === "bulmaca") {
     const r = st().bulmaca[s.id];
-    satirCiz({k:"anlatici", m:s.bulmaca.soru}, false, {isim:"Puzzle · " + TUR_AD[s.bulmaca.tur], renk:"var(--accent)", portre:null, sinif:"bulmaca-bekle"});
+    satirCiz({k:"anlatici", m:s.bulmaca.soru}, false, {isim:"Bulmaca · " + TUR_AD[s.bulmaca.tur], renk:"var(--accent)", portre:null, sinif:"bulmaca-bekle"});
     $("#diyalog").classList.remove("anlatici");
-    ileri.innerHTML = r && r.cozuldu ? 'Continue <span aria-hidden="true">▸</span>' : 'Open the puzzle <span aria-hidden="true">▴</span>';
+    ileri.innerHTML = r && r.cozuldu ? 'Devam <span aria-hidden="true">▸</span>' : 'Bulmacayı aç <span aria-hidden="true">▴</span>';
     if (animli) setTimeout(bulmacaAc, azHareket() ? 0 : 350);
   }
 }
 
-/* =================== BULMACA =================== */
+/* =================== PUZZLE =================== */
 let BZ = null;
 const GENEL_YANLIS = [
-  {m:"That's a reasonable thought, but it doesn't quite fit. Let's look again.", d:"dusunceli", bit:"00100100"},
-  {m:"My lamps can't decide. Read the question once more; a detail may be hiding in it.", d:"saskin", bit:"01011010"},
-  {m:"This try taught us something too: now we know which one it isn't. One more?", d:"notr", bit:"00011000"}
+  {m:"Mantıklı bir düşünce, ama tam oturmadı. Bir daha bakalım.", d:"dusunceli", bit:"00100100"},
+  {m:"Lambalarım kararsız. Soruyu bir kez daha oku; bir ayrıntı saklanıyor olabilir.", d:"saskin", bit:"01011010"},
+  {m:"Bu deneme de bir şey öğretti: hangisinin olmadığını artık biliyoruz. Bir tane daha?", d:"notr", bit:"00011000"}
 ];
 function kayit(sid){ const b = st().bulmaca; return b[sid] || (b[sid] = {yanlis:0, cozuldu:false, ilk:false, gosterildi:false}); }
 function karistir(n, tohum){
@@ -1267,25 +1267,25 @@ const normal = s => String(s).normalize("NFC").replace(/[\u2018\u2019\u201A\u201
 
 const TUR = {
   coktan(b, el, bz){ return secenekTuru(b, el, bz, false); },
-  cikti(b, el, bz){ el.insertAdjacentHTML("beforeend", `<div class="kod-kutu" tabindex="0" role="region" aria-label="Code">${kodHtml(b.kod)}</div>`); return secenekTuru(b, el, bz, true); },
+  cikti(b, el, bz){ el.insertAdjacentHTML("beforeend", `<div class="kod-kutu" tabindex="0" role="region" aria-label="Kod">${kodHtml(b.kod)}</div>`); return secenekTuru(b, el, bz, true); },
   bit(b, el, bz){
     const bits = (bz.durum.bits ||= b.baslangic.split(""));
     const hedef = parseInt(b.hedef, 2);
     el.innerHTML = `<div class="bit-sahne"><div class="bit-mini" id="bitBayt" aria-hidden="true"></div>
-      <div class="lambalar" role="group" aria-label="Byte's 8 lamps, left to right from 128 down to 1"></div>
+      <div class="lambalar" role="group" aria-label="Bayt'ın 8 lambası, soldan sağa 128'den 1'e"></div>
       <div class="degerler" aria-hidden="true">${[128,64,32,16,8,4,2,1].map(v => `<span>${v}</span>`).join("")}</div>
-      <div class="okuma"><div><small>Now</small><b id="bitSimdi">0</b><span class="ikilik" id="bitIkilik"></span></div><div class="hedef"><small>Target</small><b>${hedef}</b></div></div></div>`;
+      <div class="okuma"><div><small>Şu an</small><b id="bitSimdi">0</b><span class="ikilik" id="bitIkilik"></span></div><div class="hedef"><small>Hedef</small><b>${hedef}</b></div></div></div>`;
     const grp = el.querySelector(".lambalar");
     const ciz = () => {
       grp.innerHTML = "";
-      bits.forEach((c, i) => { const v = 2 ** (7 - i), btn = document.createElement("button"); btn.className = "lamba"; btn.setAttribute("aria-pressed", c === "1"); btn.setAttribute("aria-label", `Lamp worth ${v}, ${c === "1" ? "on" : "off"}`); btn.innerHTML = `<span class="ampul"></span><span class="bd">${c}</span>`; btn.disabled = bz.kilit; btn.onclick = () => { bits[i] = bits[i] === "1" ? "0" : "1"; ciz(); bz.hazir(); const y = grp.children[i]; y && y.focus({preventScroll:true}); }; grp.appendChild(btn); });
+      bits.forEach((c, i) => { const v = 2 ** (7 - i), btn = document.createElement("button"); btn.className = "lamba"; btn.setAttribute("aria-pressed", c === "1"); btn.setAttribute("aria-label", `${v} değerli lamba, ${c === "1" ? "yanık" : "sönük"}`); btn.innerHTML = `<span class="ampul"></span><span class="bd">${c}</span>`; btn.disabled = bz.kilit; btn.onclick = () => { bits[i] = bits[i] === "1" ? "0" : "1"; ciz(); bz.hazir(); const y = grp.children[i]; y && y.focus({preventScroll:true}); }; grp.appendChild(btn); });
       const n = parseInt(bits.join(""), 2); $("#bitSimdi").textContent = n; $("#bitIkilik").textContent = " " + bits.join("");
       $("#bitBayt").innerHTML = portreSvg("bayt", n === hedef ? "sevinc" : "notr", bits.join(""));
     };
     ciz();
     return {
       hazirMi:() => true,
-      kontrol:() => { const n = parseInt(bits.join(""), 2); return {dogru: bits.join("") === b.hedef, detay: `Right now ${n} is lit; the target is ${hedef}. Difference ${Math.abs(hedef - n)}: ${n < hedef ? "you need a little more light" : "there is a little too much light"}.`}; },
+      kontrol:() => { const n = parseInt(bits.join(""), 2); return {dogru: bits.join("") === b.hedef, detay: `Şu an ${n} yanıyor; hedef ${hedef}. Fark ${Math.abs(hedef - n)}: ${n < hedef ? "biraz daha ışık lazım" : "biraz fazla ışık var"}.`}; },
       goster:() => { b.hedef.split("").forEach((c, i) => bits[i] = c); ciz(); },
       kilitle:() => ciz()
     };
@@ -1293,28 +1293,28 @@ const TUR = {
   sirala(b, el, bz){
     const n = b.ogeler.length, sira = karistir(n, b.soru + n);
     const dizi = (bz.durum.dizi ||= []);
-    el.innerHTML = `<p class="alt-baslik" id="siraHavuzE">To place</p><div class="havuz" role="group" aria-labelledby="siraHavuzE"></div><p class="alt-baslik" id="siraDiziE">Your order</p><div class="dizi" role="list" aria-labelledby="siraDiziE"></div>`;
+    el.innerHTML = `<p class="alt-baslik" id="siraHavuzE">Seçilecekler</p><div class="havuz" role="group" aria-labelledby="siraHavuzE"></div><p class="alt-baslik" id="siraDiziE">Senin sıran</p><div class="dizi" role="list" aria-labelledby="siraDiziE"></div>`;
     const havuz = el.querySelector(".havuz"), dz = el.querySelector(".dizi");
     let isaret = null;
     const ciz = () => {
       havuz.innerHTML = ""; dz.innerHTML = "";
-      sira.filter(i => !dizi.includes(i)).forEach(i => { const x = document.createElement("button"); x.className = "oge"; x.textContent = duz(b.ogeler[i]); x.disabled = bz.kilit; x.setAttribute("aria-label", duz(b.ogeler[i]) + `, add as number ${dizi.length + 1}`); x.onclick = () => { dizi.push(i); isaret = null; ciz(); bz.hazir(); const f = havuz.querySelector("button") || dz.querySelector("button"); f && f.focus({preventScroll:true}); }; havuz.appendChild(x); });
-      if (!havuz.children.length) havuz.innerHTML = `<p class="bos-not" style="margin:0">Everything is placed. To change one, tap it below.</p>`;
+      sira.filter(i => !dizi.includes(i)).forEach(i => { const x = document.createElement("button"); x.className = "oge"; x.textContent = duz(b.ogeler[i]); x.disabled = bz.kilit; x.setAttribute("aria-label", duz(b.ogeler[i]) + `, sıraya ${dizi.length + 1}. olarak ekle`); x.onclick = () => { dizi.push(i); isaret = null; ciz(); bz.hazir(); const f = havuz.querySelector("button") || dz.querySelector("button"); f && f.focus({preventScroll:true}); }; havuz.appendChild(x); });
+      if (!havuz.children.length) havuz.innerHTML = `<p class="bos-not" style="margin:0">Hepsi yerleşti. Değiştirmek için alttakine dokun.</p>`;
       for (let p = 0; p < n; p++) {
         const y = document.createElement("div"); y.className = "yuva"; y.setAttribute("role", "listitem");
         if (isaret) y.classList.add(isaret[p] ? "dogru" : "yanlis");
         const i = dizi[p];
         y.innerHTML = `<span class="sira-no">${p + 1}</span>`;
-        if (i == null) y.insertAdjacentHTML("beforeend", `<span class="bos">empty</span>`);
-        else { const x = document.createElement("button"); x.className = "oge"; x.innerHTML = esc(duz(b.ogeler[i])) + (isaret ? ` <span class="isaret" aria-label="${isaret[p] ? "in place" : "not in place"}">${isaret[p] ? "✓" : "○"}</span>` : ""); x.disabled = bz.kilit; x.setAttribute("aria-label", `Position ${p + 1}: ${duz(b.ogeler[i])}. Tap to take it back`); x.onclick = () => { dizi.splice(p, 1); isaret = null; ciz(); bz.hazir(); }; y.appendChild(x); }
+        if (i == null) y.insertAdjacentHTML("beforeend", `<span class="bos">boş</span>`);
+        else { const x = document.createElement("button"); x.className = "oge"; x.innerHTML = esc(duz(b.ogeler[i])) + (isaret ? ` <span class="isaret" aria-label="${isaret[p] ? "yerinde" : "yerinde değil"}">${isaret[p] ? "✓" : "○"}</span>` : ""); x.disabled = bz.kilit; x.setAttribute("aria-label", `${p + 1}. sıra: ${duz(b.ogeler[i])}. Geri almak için dokun`); x.onclick = () => { dizi.splice(p, 1); isaret = null; ciz(); bz.hazir(); }; y.appendChild(x); }
         dz.appendChild(y);
       }
     };
     ciz();
-    bz.ekDugme = {m:"Undo the last placement", fn:() => { dizi.pop(); isaret = null; ciz(); bz.hazir(); }, aktif:() => dizi.length > 0};
+    bz.ekDugme = {m:"Son yerleştirmeyi geri al", fn:() => { dizi.pop(); isaret = null; ciz(); bz.hazir(); }, aktif:() => dizi.length > 0};
     return {
       hazirMi:() => dizi.length === n,
-      kontrol:() => { const ok = dizi.filter((v, i) => v === i).length; isaret = dizi.map((v, i) => v === i); ciz(); return {dogru: ok === n, detay: `${ok} of ${n} ${n === 1 ? "item is" : "items are"} in place. Tap the ones that aren't and place them again.`}; },
+      kontrol:() => { const ok = dizi.filter((v, i) => v === i).length; isaret = dizi.map((v, i) => v === i); ciz(); return {dogru: ok === n, detay: `${n} aşamadan ${ok} tanesi yerinde. Yerinde olmayanlara dokunup yeniden yerleştirebilirsin.`}; },
       goster:() => { dizi.length = 0; for (let i = 0; i < n; i++) dizi.push(i); isaret = dizi.map(() => true); ciz(); },
       kilitle:() => { isaret = dizi.map((v, i) => v === i); ciz(); }
     };
@@ -1332,7 +1332,7 @@ const TUR = {
       m.querySelectorAll(".bslot").forEach(slot => {
           const idx = bi++, uz = Math.max(3, ...b.kabul[idx].map(x => x.length)) + 1;
           const inp = document.createElement("input");
-          Object.entries({type:"text", autocapitalize:"off", autocorrect:"off", spellcheck:"false", autocomplete:"off", inputmode:"text", enterkeyhint:"done", "aria-label":`Blank ${idx + 1}`}).forEach(([k, v]) => inp.setAttribute(k, v));
+          Object.entries({type:"text", autocapitalize:"off", autocorrect:"off", spellcheck:"false", autocomplete:"off", inputmode:"text", enterkeyhint:"done", "aria-label":`Boşluk ${idx + 1}`}).forEach(([k, v]) => inp.setAttribute(k, v));
           inp.style.width = (uz + 1.4) + "ch"; inp.value = degerler[idx]; inp.dataset.i = idx;
           inp.oninput = () => { const v = inp.value.replace(/[\u2018\u2019\u201A\u201B]/g, "'").replace(/[\u201C\u201D\u201E\u201F]/g, '"'); if (v !== inp.value) inp.value = v; degerler[idx] = inp.value; inp.classList.remove("yanlis"); inp.removeAttribute("aria-invalid"); bz.hazir(); };
           inp.onkeydown = e => { if (e.key === "Enter") { e.preventDefault(); const sonraki = girdiler[idx + 1]; if (sonraki) sonraki.focus(); else bz.anaTikla(); } };
@@ -1344,22 +1344,22 @@ const TUR = {
     const kontrolEt = () => girdiler.map((g, i) => b.kabul[i].includes(normal(g.value)));
     return {
       hazirMi:() => girdiler.every(g => normal(g.value).length > 0),
-      kontrol:() => { const s = kontrolEt(); s.forEach((ok, i) => { girdiler[i].classList.toggle("yanlis", !ok); girdiler[i].classList.toggle("dogru", ok); if (!ok) girdiler[i].setAttribute("aria-invalid", "true"); }); const n = s.filter(Boolean).length; return {dogru: n === s.length, detay: `${n} of ${s.length} ${s.length === 1 ? "blank is" : "blanks are"} right${n < s.length ? "; take another look at the ones with an orange border" : ""}. Upper and lower case matter, just as they do in C.`}; },
+      kontrol:() => { const s = kontrolEt(); s.forEach((ok, i) => { girdiler[i].classList.toggle("yanlis", !ok); girdiler[i].classList.toggle("dogru", ok); if (!ok) girdiler[i].setAttribute("aria-invalid", "true"); }); const n = s.filter(Boolean).length; return {dogru: n === s.length, detay: `${s.length} boşluktan ${n} tanesi tamam${n < s.length ? "; turuncu çerçeveli olanlara bir daha bak" : ""}. Büyük-küçük harf önemli, tıpkı C'de olduğu gibi.`}; },
       goster:() => girdiler.forEach((g, i) => { g.value = b.kabul[i][0]; degerler[i] = g.value; g.classList.remove("yanlis"); g.classList.add("dogru"); }),
       kilitle:() => girdiler.forEach(g => { g.disabled = true; g.classList.add("dogru"); g.classList.remove("yanlis"); })
     };
   },
   hata(b, el, bz){
     const d = bz.durum; d.satir ??= null; d.neden ??= null;
-    el.innerHTML = `<p class="alt-baslik">1 · Tap the line</p><div class="kod-kutu hata-kod" role="radiogroup" aria-label="Code lines"><div class="kod-ic"></div></div><p class="alt-baslik">2 · Choose the reason</p><div class="secenek-liste" role="radiogroup" aria-label="Reason"></div>`;
+    el.innerHTML = `<p class="alt-baslik">1 · Satıra dokun</p><div class="kod-kutu hata-kod" role="radiogroup" aria-label="Kod satırları"><div class="kod-ic"></div></div><p class="alt-baslik">2 · Nedeni seç</p><div class="secenek-liste" role="radiogroup" aria-label="Neden"></div>`;
     const ic = el.querySelector(".kod-ic"), liste = el.querySelector(".secenek-liste");
     const satirlar = kodSatirlari(b.kod);
     let isaret = {};
     const ciz = () => {
       ic.innerHTML = "";
-      satirlar.forEach((h, i) => { const no = i + 1, x = document.createElement("button"); x.className = "ks" + (isaret.satir === no ? " " + isaret.sinif : ""); x.setAttribute("role", "radio"); x.setAttribute("aria-checked", d.satir === no); x.setAttribute("aria-label", `Line ${no}: ${b.kod.split("\n")[i] || "empty"}`); x.disabled = bz.kilit; x.innerHTML = `<span class="kn">${no}</span><span class="km">${h || " "}</span>`; x.onclick = () => { d.satir = no; isaret = {}; ciz(); bz.hazir(); ic.children[i].focus({preventScroll:true}); }; ic.appendChild(x); });
+      satirlar.forEach((h, i) => { const no = i + 1, x = document.createElement("button"); x.className = "ks" + (isaret.satir === no ? " " + isaret.sinif : ""); x.setAttribute("role", "radio"); x.setAttribute("aria-checked", d.satir === no); x.setAttribute("aria-label", `Satır ${no}: ${b.kod.split("\n")[i] || "boş"}`); x.disabled = bz.kilit; x.innerHTML = `<span class="kn">${no}</span><span class="km">${h || " "}</span>`; x.onclick = () => { d.satir = no; isaret = {}; ciz(); bz.hazir(); ic.children[i].focus({preventScroll:true}); }; ic.appendChild(x); });
       liste.innerHTML = "";
-      b.secenekler.forEach((m, i) => { const x = document.createElement("button"); const cls = isaret.neden === i ? " " + isaret.nsinif : ""; x.className = "secenek" + cls; x.setAttribute("role", "radio"); x.setAttribute("aria-checked", d.neden === i); x.disabled = bz.kilit; x.innerHTML = `<span class="harf" aria-hidden="true">${"ABCDEF"[i]}</span><span>${md(m)}</span>` + (cls ? `<span class="isaret" aria-label="${isaret.nsinif === "dogru" ? "correct" : "not correct"}">${isaret.nsinif === "dogru" ? "✓" : "○"}</span>` : ""); x.onclick = () => { d.neden = i; isaret = {}; ciz(); bz.hazir(); liste.children[i].focus({preventScroll:true}); }; liste.appendChild(x); });
+      b.secenekler.forEach((m, i) => { const x = document.createElement("button"); const cls = isaret.neden === i ? " " + isaret.nsinif : ""; x.className = "secenek" + cls; x.setAttribute("role", "radio"); x.setAttribute("aria-checked", d.neden === i); x.disabled = bz.kilit; x.innerHTML = `<span class="harf" aria-hidden="true">${"ABCDEF"[i]}</span><span>${md(m)}</span>` + (cls ? `<span class="isaret" aria-label="${isaret.nsinif === "dogru" ? "doğru" : "doğru değil"}">${isaret.nsinif === "dogru" ? "✓" : "○"}</span>` : ""); x.onclick = () => { d.neden = i; isaret = {}; ciz(); bz.hazir(); liste.children[i].focus({preventScroll:true}); }; liste.appendChild(x); });
     };
     ciz();
     return {
@@ -1367,7 +1367,7 @@ const TUR = {
       kontrol:() => {
         const sOk = d.satir === b.hataSatiri, nOk = d.neden === b.dogru;
         isaret = {satir:d.satir, sinif:sOk ? "dogru" : "yanlis", neden:d.neden, nsinif:nOk && sOk ? "dogru" : "yanlis"}; ciz();
-        return {dogru: sOk && nOk, detay: sOk ? "Right line; let's think about the reason once more." : "Nothing on this line seems to stop the compiler. Look at the ends of the lines.", tepkiAnahtar: sOk ? d.neden : null};
+        return {dogru: sOk && nOk, detay: sOk ? "Satır doğru; nedeni bir daha düşünelim." : "Bu satırda derleyiciyi durduracak bir şey görünmüyor. Satırların sonlarına bak.", tepkiAnahtar: sOk ? d.neden : null};
       },
       goster:() => { d.satir = b.hataSatiri; d.neden = b.dogru; isaret = {satir:d.satir, sinif:"dogru", neden:d.neden, nsinif:"dogru"}; ciz(); },
       kilitle:() => { isaret = {satir:d.satir, sinif:"dogru", neden:d.neden, nsinif:"dogru"}; ciz(); }
@@ -1376,22 +1376,22 @@ const TUR = {
   eslestir(b, el, bz){
     const n = b.ciftler.length, sag = karistir(n, b.soru + "e");
     const d = bz.durum; d.es ||= {}; d.kilit ||= {}; d.sec ??= null;
-    el.innerHTML = `<div class="esles"><div class="kol" role="group" aria-label="Left items"></div><div class="kol" role="group" aria-label="Right items"></div></div>`;
+    el.innerHTML = `<div class="esles"><div class="kol" role="group" aria-label="Sol öğeler"></div><div class="kol" role="group" aria-label="Sağ öğeler"></div></div>`;
     const [solK, sagK] = el.querySelectorAll(".kol");
     const ciz = () => {
       solK.innerHTML = ""; sagK.innerHTML = "";
       const sagaGore = {}; Object.entries(d.es).forEach(([l, r]) => sagaGore[r] = +l);
       b.ciftler.forEach((c, i) => { const x = document.createElement("button"); const es = d.es[i] != null; x.className = "eo sol" + (es ? " eslesti" : "") + (d.kilit[i] ? " kilit" : ""); x.setAttribute("aria-pressed", d.sec === i); x.disabled = bz.kilit || !!d.kilit[i];
-        x.innerHTML = `<span class="rozet" aria-hidden="true">${es ? (d.kilit[i] ? "✓" : i + 1) : "·"}</span><span>${md(c[0])}</span>`; x.setAttribute("aria-label", `${duz(c[0])}${es ? ", matched with: " + duz(b.ciftler[d.es[i]][1]) : ""}${d.kilit[i] ? ", correct" : ""}`);
+        x.innerHTML = `<span class="rozet" aria-hidden="true">${es ? (d.kilit[i] ? "✓" : i + 1) : "·"}</span><span>${md(c[0])}</span>`; x.setAttribute("aria-label", `${duz(c[0])}${es ? ", eşleşti: " + duz(b.ciftler[d.es[i]][1]) : ""}${d.kilit[i] ? ", doğru" : ""}`);
         x.onclick = () => { if (es && d.sec !== i) { delete d.es[i]; d.sec = i; } else d.sec = d.sec === i ? null : i; ciz(); bz.hazir(); solK.children[i].focus({preventScroll:true}); }; solK.appendChild(x); });
       sag.forEach((ri, pos) => { const l = sagaGore[ri], x = document.createElement("button"); x.className = "eo" + (l != null ? " eslesti" : "") + (l != null && d.kilit[l] ? " kilit" : ""); x.disabled = bz.kilit || (l != null && !!d.kilit[l]);
-        x.innerHTML = `<span class="rozet" aria-hidden="true">${l != null ? (d.kilit[l] ? "✓" : l + 1) : "·"}</span><span>${md(b.ciftler[ri][1])}</span>`; x.setAttribute("aria-label", `${duz(b.ciftler[ri][1])}${l != null ? ", matched" : ""}`);
+        x.innerHTML = `<span class="rozet" aria-hidden="true">${l != null ? (d.kilit[l] ? "✓" : l + 1) : "·"}</span><span>${md(b.ciftler[ri][1])}</span>`; x.setAttribute("aria-label", `${duz(b.ciftler[ri][1])}${l != null ? ", eşleşti" : ""}`);
         x.onclick = () => { if (d.sec != null) { if (l != null) delete d.es[l]; d.es[d.sec] = ri; d.sec = null; } else if (l != null) delete d.es[l]; ciz(); bz.hazir(); sagK.children[pos].focus({preventScroll:true}); }; sagK.appendChild(x); });
     };
     ciz();
     return {
       hazirMi:() => Object.keys(d.es).length === n,
-      kontrol:() => { let ok = 0; for (let i = 0; i < n; i++) { if (d.es[i] === i) { ok++; d.kilit[i] = true; } else delete d.es[i]; } ciz(); return {dogru: ok === n, detay: `${ok} of ${n} ${n === 1 ? "match is" : "matches are"} right; I locked the right ones in place (✓). Match the rest again.`}; },
+      kontrol:() => { let ok = 0; for (let i = 0; i < n; i++) { if (d.es[i] === i) { ok++; d.kilit[i] = true; } else delete d.es[i]; } ciz(); return {dogru: ok === n, detay: `${n} eşleşmeden ${ok} tanesi doğru; doğru olanları sabitledim (✓). Kalanları yeniden eşleştir.`}; },
       goster:() => { for (let i = 0; i < n; i++) { d.es[i] = i; d.kilit[i] = true; } ciz(); },
       kilitle:() => ciz()
     };
@@ -1399,11 +1399,11 @@ const TUR = {
 };
 function secenekTuru(b, el, bz, kodlu){
   const d = bz.durum; d.sec ??= null; let isaret = {};
-  const liste = document.createElement("div"); liste.className = "secenek-liste"; liste.setAttribute("role", "radiogroup"); liste.setAttribute("aria-label", "Options"); el.appendChild(liste);
+  const liste = document.createElement("div"); liste.className = "secenek-liste"; liste.setAttribute("role", "radiogroup"); liste.setAttribute("aria-label", "Seçenekler"); el.appendChild(liste);
   const ciz = () => {
     liste.innerHTML = "";
     b.secenekler.forEach((m, i) => { const x = document.createElement("button"); const cls = isaret[i] || ""; x.className = "secenek " + cls; x.setAttribute("role", "radio"); x.setAttribute("aria-checked", d.sec === i); x.disabled = bz.kilit;
-      x.innerHTML = `<span class="harf" aria-hidden="true">${"ABCDEF"[i]}</span>` + (kodlu ? `<pre>${esc(m)}</pre>` : `<span>${md(m)}</span>`) + (cls ? `<span class="isaret" aria-label="${cls === "dogru" ? "correct" : "not correct"}">${cls === "dogru" ? "✓" : "○"}</span>` : "");
+      x.innerHTML = `<span class="harf" aria-hidden="true">${"ABCDEF"[i]}</span>` + (kodlu ? `<pre>${esc(m)}</pre>` : `<span>${md(m)}</span>`) + (cls ? `<span class="isaret" aria-label="${cls === "dogru" ? "doğru" : "doğru değil"}">${cls === "dogru" ? "✓" : "○"}</span>` : "");
       x.onclick = () => { d.sec = i; isaret = {}; ciz(); bz.hazir(); liste.children[i].focus({preventScroll:true}); }; liste.appendChild(x); });
   };
   ciz();
@@ -1422,7 +1422,7 @@ function bulmacaAc(){
   const k = st().konum, s = sahne(k.sahne), b = s.bulmaca; if (!b) return;
   const r = kayit(s.id);
   BZ = {s, b, r, kilit: r.cozuldu, durum:{}, ekDugme:null, geri:"", ipucuAcik: r.yanlis >= 2 && r.ipucuGoruldu};
-  $("#bzEtiket").textContent = "Puzzle · " + TUR_AD[b.tur];
+  $("#bzEtiket").textContent = "Bulmaca · " + TUR_AD[b.tur];
   $("#bzSoru").innerHTML = md(b.soru);
   const ic = $("#bzIcerik"); ic.innerHTML = "";
   BZ.hazir = () => bzAltCiz();
@@ -1439,15 +1439,15 @@ function bulmacaAc(){
 function bzAltCiz(){
   const alt = $("#bzAlt"); alt.innerHTML = "";
   const ekle = (m, fn, ana, dis) => { const b = document.createElement("button"); b.className = "btn" + (ana ? " ana" : ""); b.innerHTML = m; b.onclick = fn; if (dis) b.disabled = true; alt.appendChild(b); return b; };
-  if (BZ.r.cozuldu) { ekle('Continue <span aria-hidden="true">▸</span>', bzDevam, true); return; }
+  if (BZ.r.cozuldu) { ekle('Devam <span aria-hidden="true">▸</span>', bzDevam, true); return; }
   if (BZ.ekDugme) ekle(BZ.ekDugme.m, BZ.ekDugme.fn, false, !BZ.ekDugme.aktif());
-  if (BZ.r.yanlis >= 2 && !BZ.ipucuAcik) ekle('<span aria-hidden="true">✦</span> Hint', () => { BZ.ipucuAcik = true; BZ.r.ipucuGoruldu = true; kaydet(); bzGeriCiz(); bzAltCiz(); });
-  if (BZ.r.yanlis >= 3) ekle("Show the answer and continue", bzGoster);
-  ekle("Check", bzKontrol, true, !BZ.tur.hazirMi());
+  if (BZ.r.yanlis >= 2 && !BZ.ipucuAcik) ekle('<span aria-hidden="true">✦</span> İpucu', () => { BZ.ipucuAcik = true; BZ.r.ipucuGoruldu = true; kaydet(); bzGeriCiz(); bzAltCiz(); });
+  if (BZ.r.yanlis >= 3) ekle("Cevabı göster ve devam et", bzGoster);
+  ekle("Kontrol et", bzKontrol, true, !BZ.tur.hazirMi());
 }
 function bzGeriCiz(){
   let h = BZ.geri;
-  if (BZ.ipucuAcik && !BZ.r.cozuldu) h += `<div class="ipucu-kutu"><b>Hint</b>${md(BZ.b.ipucu)}</div>`;
+  if (BZ.ipucuAcik && !BZ.r.cozuldu) h += `<div class="ipucu-kutu"><b>İpucu</b>${md(BZ.b.ipucu)}</div>`;
   $("#bzGeri").innerHTML = h;
 }
 function bzKontrol(){
@@ -1462,7 +1462,7 @@ function bzKontrol(){
     let tepki = null;
     if (sonuc.tepkiAnahtar != null && BZ.b.yanlisTepki && BZ.b.yanlisTepki[String(sonuc.tepkiAnahtar)]) tepki = BZ.b.yanlisTepki[String(sonuc.tepkiAnahtar)];
     if (!tepki) { const g = GENEL_YANLIS[(BZ.r.yanlis - 1) % GENEL_YANLIS.length]; tepki = [{k:"bayt", ...g}]; }
-    BZ.geri = `<div class="sonuc yanlis"><span class="simge" aria-hidden="true">○</span>Not this time</div>` + (sonuc.detay ? `<p class="detay">${esc(sonuc.detay)}</p>` : "") + tepki.map(balonHtml).join("");
+    BZ.geri = `<div class="sonuc yanlis"><span class="simge" aria-hidden="true">○</span>Bu sefer değil</div>` + (sonuc.detay ? `<p class="detay">${esc(sonuc.detay)}</p>` : "") + tepki.map(balonHtml).join("");
     bzGeriCiz(); bzAltCiz();
     setTimeout(() => { const g = $("#bzGeri"); g.scrollIntoView({block:"nearest", behavior: azHareket() ? "auto" : "smooth"}); }, 30);
   }
@@ -1475,9 +1475,9 @@ function bzGoster(){
 function bzSonucCiz(tip){
   const b = BZ.b;
   const bas = tip === "dogru"
-    ? `<div class="sonuc dogru"><span class="simge" aria-hidden="true">✓</span>Correct${BZ.r.ilk ? " · on the first try" : ""}</div>`
-    : `<div class="sonuc goster"><span class="simge" aria-hidden="true">◇</span>Answer shown. Reading the why is the real part.</div>`;
-  BZ.geri = bas + `<div class="neden"><h4>Why?</h4><p>${md(b.aciklama)}</p><span class="kitap-ref">Topic: ${esc(konuAd(b.kitapRef || ""))}</span></div><p class="not-eklendi"><span aria-hidden="true">✎</span> Added to your notebook.</p>`;
+    ? `<div class="sonuc dogru"><span class="simge" aria-hidden="true">✓</span>Doğru${BZ.r.ilk ? " · ilk denemede" : ""}</div>`
+    : `<div class="sonuc goster"><span class="simge" aria-hidden="true">◇</span>Cevap gösterildi. Nedenini okumak asıl kısım.</div>`;
+  BZ.geri = bas + `<div class="neden"><h4>Neden?</h4><p>${md(b.aciklama)}</p><span class="kitap-ref">Konu: ${esc(konuAd(b.kitapRef || ""))}</span></div><p class="not-eklendi"><span aria-hidden="true">✎</span> Not defterine eklendi.</p>`;
   bzGeriCiz();
   setTimeout(() => { const n = $("#bzGeri .neden"); n && n.scrollIntoView({block:"nearest", behavior: azHareket() ? "auto" : "smooth"}); }, 30);
 }
@@ -1496,7 +1496,7 @@ function defterEkle(){
   durum.defter[no][s.id] = {baslik:s.baslik, soru:b.soru, aciklama:b.aciklama, kitapRef:b.kitapRef || "", sira:A.b.sahneler.findIndex(x => x.id === s.id), ts:Date.now()};
 }
 
-/* =================== BÖLÜM SONU =================== */
+/* =================== EPISODE END =================== */
 function bolumBitir(){
   const s = st();
   const karne = A.b.sahneler.filter(x => x.bulmaca).map(x => { const r = s.bulmaca[x.id] || {}; return {id:x.id, baslik:x.baslik, tur:x.bulmaca.tur, ilk:!!r.ilk, yanlis:r.yanlis || 0, gosterildi:!!r.gosterildi}; });
@@ -1508,15 +1508,15 @@ function sonGoster(no, ozetten){
   const b = bolumVeri(no), s = bd(no), karne = s.sonKarne || [];
   const ilk = karne.filter(x => x.ilk).length;
   const sonraki = bolumVeri(no + 1);
-  const satir = x => { const [cls, simge, m] = x.gosterildi ? ["k-goster", "◇", "Answer shown; worth another look"] : x.ilk ? ["k-ilk", "✓", "On the first try"] : ["k-sonra", "◐", `On try ${x.yanlis + 1}`]; return `<div class="karne-satir"><span class="simge ${cls}" aria-hidden="true">${simge}</span><span class="ks-ad">${esc(x.baslik)}<small>${TUR_AD[x.tur]} · ${m}</small></span></div>`; };
-  $("#sonIc").innerHTML = `<p class="son-ust">EPISODE ${no} · END</p><h2>${esc(b.ad)}</h2>
-    <h3>Remember this</h3><ol class="akilda">${b.akilda.map(a => `<li>${md(a)}</li>`).join("")}</ol>
-    <h3>Puzzle report</h3><p class="karne-ozet">You solved <strong>${ilk}</strong> of <strong>${karne.length}</strong> ${karne.length === 1 ? "puzzle" : "puzzles"} on the first try.${karne.length - ilk > 0 ? " On the others you stayed and found the reason; that counts too." : ""}</p><div class="karne">${karne.map(satir).join("")}</div>
-    <h3>Teaser</h3><div class="fragman"><p>${md(b.fragman)}</p></div>
+  const satir = x => { const [cls, simge, m] = x.gosterildi ? ["k-goster", "◇", "Cevap gösterildi; tekrar bakmaya değer"] : x.ilk ? ["k-ilk", "✓", "İlk denemede"] : ["k-sonra", "◐", `${x.yanlis + 1}. denemede`]; return `<div class="karne-satir"><span class="simge ${cls}" aria-hidden="true">${simge}</span><span class="ks-ad">${esc(x.baslik)}<small>${TUR_AD[x.tur]} · ${m}</small></span></div>`; };
+  $("#sonIc").innerHTML = `<p class="son-ust">BÖLÜM ${no} · SON</p><h2>${esc(b.ad)}</h2>
+    <h3>Akılda tut</h3><ol class="akilda">${b.akilda.map(a => `<li>${md(a)}</li>`).join("")}</ol>
+    <h3>Bulmaca karnesi</h3><p class="karne-ozet"><strong>${karne.length}</strong> bulmacanın <strong>${ilk}</strong> tanesini ilk denemede çözdün.${karne.length - ilk > 0 ? " Diğerlerinde kalıp nedenini buldun; o da sayılır." : ""}</p><div class="karne">${karne.map(satir).join("")}</div>
+    <h3>Fragman</h3><div class="fragman"><p>${md(b.fragman)}</p></div>
     <div class="son-dugmeler">
-      ${sonraki ? `<button class="btn ana" id="sonSonraki">Next episode: ${esc(sonraki.ad)} <span aria-hidden="true">▸</span></button>` : `<button class="btn ana" id="sonSezon2">Back to the season</button>`}
-      <button class="btn" id="sonDefter">Open the notebook</button>
-      ${sonraki ? `<button class="btn" id="sonSezon">Back to the season</button>` : ""}
+      ${sonraki ? `<button class="btn ana" id="sonSonraki">Sonraki bölüm: ${esc(sonraki.ad)} <span aria-hidden="true">▸</span></button>` : `<button class="btn ana" id="sonSezon2">Sezona dön</button>`}
+      <button class="btn" id="sonDefter">Not defterini aç</button>
+      ${sonraki ? `<button class="btn" id="sonSezon">Sezona dön</button>` : ""}
     </div>`;
   ekranGoster("Son"); $("#ekranSon").scrollTop = 0;
   const sezon = () => { A = null; sezonCiz(); ekranGoster("Sezon"); };
@@ -1527,71 +1527,71 @@ function sonGoster(no, ozetten){
   const f = $("#sonIc .btn.ana"); f && f.focus({preventScroll:true});
 }
 
-/* =================== GEÇMİŞ & DEFTER =================== */
+/* =================== HISTORY & NOTEBOOK =================== */
 function gecmisAc(){
   const g = st().gecmis, el = $("#gecmisGovde"); let h = "", son = null;
   g.forEach(x => {
     const s = sahne(x.s); if (x.s !== son) { h += `<p class="gecmis-sahne">${esc(s ? s.baslik : x.s)}</p>`; son = x.s; }
     const kisi = KISI[x.k] || {};
     if (x.k === "anlatici") h += `<p class="gs anl">${md(x.m)}</p>`;
-    else if (x.k === "arsivci") h += `<p class="gs arsiv"><b>ARCHIVE</b>${md(x.m)}</p>`;
-    else h += `<p class="gs"><b style="color:${kisi.renk}">${esc(kisi.ad)}${x.secim ? " (choice)" : ""}</b>${md(x.m)}</p>`;
+    else if (x.k === "arsivci") h += `<p class="gs arsiv"><b>ARŞİV</b>${md(x.m)}</p>`;
+    else h += `<p class="gs"><b style="color:${kisi.renk}">${esc(kisi.ad)}${x.secim ? " (seçim)" : ""}</b>${md(x.m)}</p>`;
   });
-  el.innerHTML = h || `<p class="bos-not">No lines read yet.</p>`;
+  el.innerHTML = h || `<p class="bos-not">Henüz okunan satır yok.</p>`;
   katmanAc($("#gecmisKatman"));
   requestAnimationFrame(() => el.scrollTop = el.scrollHeight);
 }
 function defterMetni(no){
   const b = bolumVeri(+no), notlar = Object.values(durum.defter[no] || {}).sort((a, c) => a.sira - c.sira);
-  return `Episode ${no} · ${b ? b.ad : ""}\n\n` + notlar.map(n => `• ${n.baslik}\n  ${duz(n.soru)}\n  ${duz(n.aciklama)}\n  (Topic: ${konuAd(n.kitapRef)})`).join("\n\n");
+  return `Bölüm ${no} · ${b ? b.ad : ""}\n\n` + notlar.map(n => `• ${n.baslik}\n  ${duz(n.soru)}\n  ${duz(n.aciklama)}\n  (Konu: ${konuAd(n.kitapRef)})`).join("\n\n");
 }
 async function kopyala(metin){
-  try { await navigator.clipboard.writeText(metin); toast("Copied"); return; } catch (e) {}
+  try { await navigator.clipboard.writeText(metin); toast("Kopyalandı"); return; } catch (e) {}
   const t = document.createElement("textarea"); t.value = metin; t.setAttribute("readonly", ""); t.style.cssText = "position:fixed;top:0;left:0;opacity:0;font-size:16px"; document.body.appendChild(t); t.select(); t.setSelectionRange(0, metin.length);
   let ok = false; try { ok = document.execCommand("copy"); } catch (e) {}
-  t.remove(); toast(ok ? "Copied" : "Could not copy; you can press and hold the text to select it");
+  t.remove(); toast(ok ? "Kopyalandı" : "Kopyalanamadı; metni basılı tutup seçebilirsin");
 }
 function defterAc(){
   const el = $("#defterGovde"); el.innerHTML = "";
   const nolar = Object.keys(durum.defter).filter(n => Object.keys(durum.defter[n]).length).sort((a, b) => a - b);
-  if (!nolar.length) el.innerHTML = `<p class="bos-not">The notebook is empty. The "Why?" explanation of every puzzle you solve is added here, episode by episode.</p>`;
+  if (!nolar.length) el.innerHTML = `<p class="bos-not">Defter boş. Her çözdüğün bulmacanın "Neden?" açıklaması buraya, bölüm bölüm eklenir.</p>`;
   nolar.forEach(no => {
     const b = bolumVeri(+no), sec = document.createElement("section"); sec.className = "defter-bolum";
-    sec.innerHTML = `<h3><span>Episode ${no} · ${esc(b ? b.ad : "")}</span></h3>`;
-    const kb = document.createElement("button"); kb.className = "btn"; kb.style.minHeight = "44px"; kb.textContent = "Copy episode"; kb.onclick = () => kopyala(defterMetni(no)); sec.querySelector("h3").appendChild(kb);
+    sec.innerHTML = `<h3><span>Bölüm ${no} · ${esc(b ? b.ad : "")}</span></h3>`;
+    const kb = document.createElement("button"); kb.className = "btn"; kb.style.minHeight = "44px"; kb.textContent = "Bölümü kopyala"; kb.onclick = () => kopyala(defterMetni(no)); sec.querySelector("h3").appendChild(kb);
     Object.values(durum.defter[no]).sort((a, c) => a.sira - c.sira).forEach(n => {
       const d = document.createElement("div"); d.className = "not";
-      d.innerHTML = `<h4>${esc(n.baslik)}</h4><p><em>${md(n.soru)}</em></p><p>${md(n.aciklama)}</p><span class="ref">Topic: ${esc(konuAd(n.kitapRef))}</span>`;
-      const k = document.createElement("button"); k.className = "kopya"; k.setAttribute("aria-label", "Copy this note"); k.innerHTML = `<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="9" y="9" width="11" height="11" rx="2"/><path d="M5 15V5a2 2 0 0 1 2-2h8"/></svg>`;
-      k.onclick = () => kopyala(`${n.baslik}\n${duz(n.soru)}\n${duz(n.aciklama)}\n(Topic: ${konuAd(n.kitapRef)})`); d.appendChild(k); sec.appendChild(d);
+      d.innerHTML = `<h4>${esc(n.baslik)}</h4><p><em>${md(n.soru)}</em></p><p>${md(n.aciklama)}</p><span class="ref">Konu: ${esc(konuAd(n.kitapRef))}</span>`;
+      const k = document.createElement("button"); k.className = "kopya"; k.setAttribute("aria-label", "Bu notu kopyala"); k.innerHTML = `<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="9" y="9" width="11" height="11" rx="2"/><path d="M5 15V5a2 2 0 0 1 2-2h8"/></svg>`;
+      k.onclick = () => kopyala(`${n.baslik}\n${duz(n.soru)}\n${duz(n.aciklama)}\n(Konu: ${konuAd(n.kitapRef)})`); d.appendChild(k); sec.appendChild(d);
     });
     el.appendChild(sec);
   });
   katmanAc($("#defterKatman"));
 }
 
-/* =================== AYARLAR =================== */
+/* =================== SETTINGS =================== */
 function ayarAc(){
   const hiz = durum.ayar.hiz;
-  modalAc({baslik:"Settings", metin:`<p style="margin:0 0 4px">Text speed</p><div class="ayar-satir" role="group" aria-label="Text speed">${[["yavas", "Slow"], ["normal", "Normal"], ["aninda", "Instant"]].map(([k, m]) => `<button class="btn" data-hiz="${k}" aria-pressed="${hiz === k}">${m}</button>`).join("")}</div>
-    <p style="margin:0 0 4px">Backup</p><div class="ayar-satir"><button class="btn" id="ayIndir">Download backup</button><button class="btn" id="ayYukle">Load from backup</button></div>
-    <div class="ayar-satir"><button class="btn" id="aySifirla">Reset all progress</button></div>`,
-    dugmeler:[{m:"Close", ana:true}]});
+  modalAc({baslik:"Ayarlar", metin:`<p style="margin:0 0 4px">Metin hızı</p><div class="ayar-satir" role="group" aria-label="Metin hızı">${[["yavas", "Yavaş"], ["normal", "Normal"], ["aninda", "Anında"]].map(([k, m]) => `<button class="btn" data-hiz="${k}" aria-pressed="${hiz === k}">${m}</button>`).join("")}</div>
+    <p style="margin:0 0 4px">Yedek</p><div class="ayar-satir"><button class="btn" id="ayIndir">Yedeği indir</button><button class="btn" id="ayYukle">Yedekten yükle</button></div>
+    <div class="ayar-satir"><button class="btn" id="aySifirla">Tüm ilerlemeyi sıfırla</button></div>`,
+    dugmeler:[{m:"Kapat", ana:true}]});
   $$("[data-hiz]").forEach(b => b.onclick = () => { durum.ayar.hiz = b.dataset.hiz; kaydet(); $$("[data-hiz]").forEach(x => x.setAttribute("aria-pressed", x === b)); });
-  $("#ayIndir").onclick = async () => { const veri = JSON.stringify(durum, null, 1), ad = "cSeries-backup-" + new Date().toISOString().slice(0, 10) + ".json";
-    try { const a = document.createElement("a"); a.href = URL.createObjectURL(new Blob([veri], {type:"application/json"})); a.download = ad; document.body.appendChild(a); a.click(); a.remove(); setTimeout(() => URL.revokeObjectURL(a.href), 4000); toast("Backup downloaded"); return; } catch (e) {}
+  $("#ayIndir").onclick = async () => { const veri = JSON.stringify(durum, null, 1), ad = "cDizi-yedek-" + new Date().toISOString().slice(0, 10) + ".json";
+    try { const a = document.createElement("a"); a.href = URL.createObjectURL(new Blob([veri], {type:"application/json"})); a.download = ad; document.body.appendChild(a); a.click(); a.remove(); setTimeout(() => URL.revokeObjectURL(a.href), 4000); toast("Yedek indirildi"); return; } catch (e) {}
     kopyala(veri); };
   $("#ayYukle").onclick = () => { katmanKapat($("#modal")); $("#dosyaSec").click(); };
-  $("#aySifirla").onclick = () => { katmanKapat($("#modal")); setTimeout(() => modalAc({baslik:"Reset all progress?", metin:"<p>Episode positions, puzzle results and the notebook are deleted. You may want to make a backup first.</p>", dugmeler:[{m:"Reset", ana:true, fn:() => { const h = durum.ayar.hiz; durum = bosDurum(); durum.ayar.hiz = h; kaydet(); sezonCiz(); toast("Progress reset"); }}, {m:"Cancel"}]}), 260); };
+  $("#aySifirla").onclick = () => { katmanKapat($("#modal")); setTimeout(() => modalAc({baslik:"Tüm ilerleme sıfırlansın mı?", metin:"<p>Bölüm konumları, bulmaca sonuçları ve not defteri silinir. Önce yedek almak isteyebilirsin.</p>", dugmeler:[{m:"Sıfırla", ana:true, fn:() => { const h = durum.ayar.hiz; durum = bosDurum(); durum.ayar.hiz = h; kaydet(); sezonCiz(); toast("İlerleme sıfırlandı"); }}, {m:"Vazgeç"}]}), 260); };
 }
 $("#dosyaSec").onchange = async e => {
   const f = e.target.files[0]; e.target.value = ""; if (!f) return;
   try { const d = JSON.parse(await f.text()); if (!d || d.v !== 1 || typeof d.b !== "object") throw 0;
-    modalAc({baslik:"Load the backup?", metin:"<p>The progress on this device is replaced with the one in the backup.</p>", dugmeler:[{m:"Load", ana:true, fn:() => { durum = Object.assign(bosDurum(), d); kaydet(); sezonCiz(); toast("Backup loaded"); }}, {m:"Cancel"}]});
-  } catch (x) { toast("This file doesn't look like a game backup"); }
+    modalAc({baslik:"Yedek yüklensin mi?", metin:"<p>Bu cihazdaki ilerleme, yedekteki ile değiştirilir.</p>", dugmeler:[{m:"Yükle", ana:true, fn:() => { durum = Object.assign(bosDurum(), d); kaydet(); sezonCiz(); toast("Yedek yüklendi"); }}, {m:"Vazgeç"}]});
+  } catch (x) { toast("Bu dosya bir oyun yedeği gibi görünmüyor"); }
 };
 
-/* =================== OLAYLAR =================== */
+/* =================== EVENTS =================== */
 $("#diyalog").addEventListener("click", e => { if (e.target.closest(".secim-btn")) return; const k = A && st().konum; if (k && k.faz === "secim") return; ilerle(); });
 $("#diyalog").addEventListener("keydown", e => { if ((e.key === "Enter" || e.key === " ") && e.target.id === "diyalog") { e.preventDefault(); ilerle(); } });
 $("#btnIleri").onclick = ilerle;
@@ -1611,7 +1611,7 @@ document.addEventListener("keydown", e => {
 });
 document.addEventListener("visibilitychange", () => { if (document.hidden) { try { localStorage.setItem(ANAHTAR, JSON.stringify(durum)); } catch (e) {} } });
 
-/* =================== GALERİ (test) =================== */
+/* =================== GALLERY (test) =================== */
 function galeri(){
   ekranGoster("Sezon"); const s = $("#ekranSezon"); s.innerHTML = "";
   const g = document.createElement("div"); g.className = "galeri"; s.appendChild(g);
@@ -1619,7 +1619,7 @@ function galeri(){
   Object.keys(PORTRE).forEach(k => ["notr", "sevinc", "saskin", "kizgin", "dusunceli", "gergin"].forEach((d, i) => { if ((k === "saat" || k === "sis") && i > 0) return; g.insertAdjacentHTML("beforeend", `<figure class="p"><div>${portreSvg(k, d, ["01000001", "11111111", "00011000", "10000001", "00110011", "01010101"][i])}</div><figcaption>${k} · ${d}</figcaption></figure>`); }));
 }
 
-/* =================== BAŞLAT =================== */
+/* =================== START =================== */
 $("#afisArt").outerHTML = `<div id="afisArt" aria-hidden="true">${afisSvg().replace("<svg ", '<svg class="afis-art" ')}</div>`;
 if (/[?&]galeri=1/.test(location.search)) galeri();
 else { sezonCiz(); }
